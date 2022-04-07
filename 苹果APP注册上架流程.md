@@ -6,7 +6,7 @@
 ## 2. [创建 Apple ID](https://appleid.apple.com/account) 
 
 ![image](https://user-images.githubusercontent.com/8428709/162191451-476a6314-03bd-438b-ac2e-afa8d34d2f0a.png)
-![image](https://user-images.githubusercontent.com/8428709/162191610-2b235fe1-9e7a-4c0f-acb9-740c9ff84ee2.png)
+![image](https://user-images.githubusercontent.com/8428709/162198424-79e6fc7f-a50e-45d2-8096-528d679934ed.png)
 ![image](https://user-images.githubusercontent.com/8428709/162191748-0ebc50a2-74f8-4e9d-803d-f818a34e29e8.png)
 
 输入真实负责人手机, 验证码验证
@@ -63,7 +63,7 @@
 ![image](https://user-images.githubusercontent.com/8428709/162198092-419fe3aa-e39f-4f4f-bb01-0fae537c53c4.png)
 ![image](https://user-images.githubusercontent.com/8428709/162198131-ffb8157c-481d-4e90-b14f-dc5c06c621f6.png)
 
-
+## 4. [登记付款开发者99欧](https://accounts.google.com/signup/v2/webcreateaccount?
 
 
 
