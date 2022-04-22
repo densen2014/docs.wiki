@@ -50,7 +50,7 @@ APP中心 => APP首页 => 热销
 
   | 说明 | CSSII | CSSIII | 图CSS | 文字CSS | 图片链接 | 背景颜色 | 
   |  ----  | ---- |  ---- |   ---- |   ---- |   ---- |   ---- | 
-  | 小型通知 | margin-top: -234upx;margin-bottom: 40upx;box-shadow: unset ;background:unset; | border-radius: 17px;padding: 18upx;background-color: #fff;width: 300upx;box-shadow: 1px 1px 5px rgba(0, 0, 0, .2); | width: 260upx;height: 260upx; | hide | https://freepos.es/uploads/xx/Home/bg02.jpg | https://freepos.es/uploads/xx/Home/bg02.jpg | 
+  | 小型通知 | margin-top: -234upx;margin-bottom: 40upx;box-shadow: unset ;background:unset; | border-radius: 17px;padding: 18upx;background-color: #fff;width: 300upx;box-shadow: 1px 1px 5px rgba(0, 0, 0, .2); | width: 260upx;height: 260upx; | hide | https://xxx.jpg | https://xxx.jpg | 
   | 客服图片说明条幅 | width: 100%; height: 120upx; | tel:8888888|  
   | 全页GIF广告 | width: 100%; height: 585upx; | https://xxx/Mp4/ad3.mp4 |
   | 分割条 | width: 100%; height: 70upx; |  |
