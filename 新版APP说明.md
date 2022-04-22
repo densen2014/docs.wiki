@@ -70,3 +70,5 @@ APP中心 => APP外观 => 默认配置
     |  ----  | ---- | 
     | width:0px; |  | 
 
+[App首页设置说明表.zip](https://github.com/densen2014/docs/files/8543168/App.zip)
+
