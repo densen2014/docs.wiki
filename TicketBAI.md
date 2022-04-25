@@ -1,6 +1,7 @@
 ![image](https://user-images.githubusercontent.com/8428709/165135586-b9844f61-423a-4b49-9e0a-e71fcbfd015e.png) 
 
-### TicketBAI es el sistema para el envío y certificación de las facturas emitidas de todas las actividades económicas por las Haciendas Forales
+### TicketBai
+TicketBAI es el sistema para el envío y certificación de las facturas emitidas de todas las actividades económicas por las Haciendas Forales
 
 **CALENDARIO DE IMPLANTACIÓN**
 
