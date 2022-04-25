@@ -3,8 +3,7 @@
 ### TicketBai
 TicketBAI es el sistema para el envío y certificación de las facturas emitidas de todas las actividades económicas por las Haciendas Forales
 
-**CALENDARIO DE IMPLANTACIÓN**
-
+### CALENDARIO DE IMPLANTACIÓN
 
 | 01/01/2022 | 01/04/2022 | 01/07/2022 | 01/10/2022 |
 | --- | --- | --- | --- |
