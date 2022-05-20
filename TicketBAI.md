@@ -1,5 +1,41 @@
 ![image](https://user-images.githubusercontent.com/8428709/165137501-0e071605-1d81-444e-8529-c6b10418e85d.png)
 
+### 参数
+
+| 友商功能对比 | 中讯 | Holder | 海* | 长* | 同* |
+| --- | --- | --- | --- | --- | --- |
+| 改单据 | ✔ | - | - | - | - |
+| 改客户 | ✔ | 0.06 | 0.06 | --- | --- |
+| 删除单据 | ✔ | 36 | 36 | --- | --- |
+| 退货 | ✔ | 540 | 540 | --- | --- |
+| 简易发票转完整发票 | ✔ | 540 | 540 | --- | --- |
+| 多张简易发票转完整发票 | ✔ | 540 | 540 | --- | --- |
+
+| 友商功能对比 | 中讯 | Holder | 海* | 长* | 同* |
+| --- | --- | --- | --- | --- | --- |
+| 月租€(无单据数量限制) | 29 | 192 | - | - | - |
+| 单张€(无月租/按单据数量结算) | 0.03 | 0.30 | 0.06 | --- | --- |
+| 每天20张每月费用€ | 18 | 180 | 36 | --- | --- |
+| 每天300张每月费用€ | 270 | 2700 | 540 | --- | --- |
+| 套餐价格 |  |  |  | --- | --- |
+| 每年1000张每月费用€ | 2.5 | 25 | 5 | --- | --- |
+| 每年3000张每月费用€ | 7.5 | 49 | 15 | --- | --- |
+
+![c98a832a21225b45b18fd24743db17d](https://user-images.githubusercontent.com/8428709/169576761-3ddfeed1-7b7c-4052-a60b-db2bd77624b3.png)
+![cabdcd03c3ba89cf997d3912e400710](https://user-images.githubusercontent.com/8428709/169576781-3b8435a2-99cf-4627-8fad-60aee1660e6b.png)
+
+### 必须资料和步骤 
+1. 登记税号,地址,经营项目资料, 需要向税务局注册来发送电子发票. 
+2. 电脑必须保持网络连接,每张发票结账时会直接通过网关接口传送到税务局. 针对断网,建议提前要准备USB的WIFI适配器,打开手机热点联网. 
+3. 电脑操作系统 Win7/win10/Win11 64位. 
+4. 小票打印机需具备打印二维码能力,不支持的打印机需要更换为合规格打印机. 
+
+<details><summary>Holder</summary>
+
+![0fe821e5d44aea7a85c541adca2ffe1](https://user-images.githubusercontent.com/8428709/169583129-ab3b5a7b-8bc1-4b5a-8359-8fea5c10ae98.jpg)
+
+</details>
+
 ### TicketBai
 TicketBAI es el sistema para el envío y certificación de las facturas emitidas de todas las actividades económicas por las Haciendas Forales
 
