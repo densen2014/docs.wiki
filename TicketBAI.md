@@ -86,4 +86,11 @@ Si bien el sistema TBAI es en sus fundamentos común a las tres Haciendas Forale
 [https://www.izenpe.eus/iee/es/certificados-ticketbai.shtml](https://www.izenpe.eus/iee/es/certificados-ticketbai.shtml)  
 
 
+![34f5d30fa882fdd42d3582f4304796a](https://user-images.githubusercontent.com/69247095/172132776-bfb2b783-71a6-4cfc-b74c-ebe9711c3e8f.png)
+![475dd985f5c25a55f787b3483925989](https://user-images.githubusercontent.com/69247095/172132195-bf01ff1a-8493-4357-bb0f-8d7d53214836.png)
+
+
+![563b927eba0978ecd3e28db29e5e6cd](https://user-images.githubusercontent.com/69247095/172132200-f3e920c7-c4ff-4491-828c-b6f3ba9e8f13.png)
+![a5b5c2425ed9e345e238929df8639fd](https://user-images.githubusercontent.com/69247095/172132809-0ecea560-940b-46a6-86d8-b02a74426f7d.png)
+
 
