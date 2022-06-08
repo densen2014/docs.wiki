@@ -51,6 +51,8 @@
 
 ### 我们的证书
 
+<https://www.batuz.eus/es/registro-de-software?q=densen>
+
 ![image](https://user-images.githubusercontent.com/8428709/171874249-3dd26e90-7bde-4319-ab20-2f5f832a89dd.png)
 
 ### 我们的配置
