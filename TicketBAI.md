@@ -37,9 +37,6 @@
 | 每年1000张每月费用€ | 2.5 | 25 | 5 | --- | --- |
 | 每年3000张每月费用€ | 7.5 | 49 | 15 | --- | --- |
 
-![c98a832a21225b45b18fd24743db17d](https://user-images.githubusercontent.com/8428709/169576761-3ddfeed1-7b7c-4052-a60b-db2bd77624b3.png)
-![cabdcd03c3ba89cf997d3912e400710](https://user-images.githubusercontent.com/8428709/169576781-3b8435a2-99cf-4627-8fad-60aee1660e6b.png)
-
 ### 必须资料和步骤 
 1. 登记税号,地址,经营项目资料, 需要向税务局注册来发送电子发票. 
 2. 电脑必须保持网络连接,每张发票结账时会直接通过网关接口传送到税务局. 针对断网,建议提前要准备USB的WIFI适配器,打开手机热点联网. 
@@ -52,9 +49,22 @@
 
 </details>
 
+### 我们的证书
+ 
 ![image](https://user-images.githubusercontent.com/8428709/171874368-825f3e15-d6e4-4d7e-a374-1b46853eb4ce.png)
 
 ![image](https://user-images.githubusercontent.com/8428709/171874249-3dd26e90-7bde-4319-ab20-2f5f832a89dd.png)
+
+### 我们的配置
+
+![34f5d30fa882fdd42d3582f4304796a](https://user-images.githubusercontent.com/69247095/172132776-bfb2b783-71a6-4cfc-b74c-ebe9711c3e8f.png)
+
+![475dd985f5c25a55f787b3483925989](https://user-images.githubusercontent.com/69247095/172132195-bf01ff1a-8493-4357-bb0f-8d7d53214836.png)
+
+![563b927eba0978ecd3e28db29e5e6cd](https://user-images.githubusercontent.com/69247095/172132200-f3e920c7-c4ff-4491-828c-b6f3ba9e8f13.png)
+
+![a5b5c2425ed9e345e238929df8639fd](https://user-images.githubusercontent.com/69247095/172132809-0ecea560-940b-46a6-86d8-b02a74426f7d.png)
+
 
 ### TicketBai
 TicketBAI es el sistema para el envío y certificación de las facturas emitidas de todas las actividades económicas por las Haciendas Forales
@@ -102,9 +112,5 @@ Si bien el sistema TBAI es en sus fundamentos común a las tres Haciendas Forale
 [https://www.izenpe.eus/iee/es/certificados-ticketbai.shtml](https://www.izenpe.eus/iee/es/certificados-ticketbai.shtml)  
 
 
-![34f5d30fa882fdd42d3582f4304796a](https://user-images.githubusercontent.com/69247095/172132776-bfb2b783-71a6-4cfc-b74c-ebe9711c3e8f.png)
-![475dd985f5c25a55f787b3483925989](https://user-images.githubusercontent.com/69247095/172132195-bf01ff1a-8493-4357-bb0f-8d7d53214836.png)
-![563b927eba0978ecd3e28db29e5e6cd](https://user-images.githubusercontent.com/69247095/172132200-f3e920c7-c4ff-4491-828c-b6f3ba9e8f13.png)
-![a5b5c2425ed9e345e238929df8639fd](https://user-images.githubusercontent.com/69247095/172132809-0ecea560-940b-46a6-86d8-b02a74426f7d.png)
 
 
