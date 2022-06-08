@@ -50,8 +50,6 @@
 </details>
 
 ### 我们的证书
- 
-![image](https://user-images.githubusercontent.com/8428709/171874368-825f3e15-d6e4-4d7e-a374-1b46853eb4ce.png)
 
 ![image](https://user-images.githubusercontent.com/8428709/171874249-3dd26e90-7bde-4319-ab20-2f5f832a89dd.png)
 
