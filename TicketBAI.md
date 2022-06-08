@@ -76,12 +76,12 @@
   我们现在的套餐是29欧元一个月,或者单据量少的商店就按每张发票0.03一张,无数量限制.  
   算账软件查看往日时间段打印了多少单据步骤, 查询->月报表->选时间段查询, 底下会显示**单据数量**
 
+8. **哪里可以得到帮助和在线解答?**  
+  微信交流群  
+  ![image](https://user-images.githubusercontent.com/8428709/172595394-8d4c9f26-5688-45b8-a597-d7f780ad7703.png)  
+  客服微信  
+  ![image](https://user-images.githubusercontent.com/8428709/172595558-b95c9d2d-1bf8-410a-a671-e5b05070d20c.png)
 
-<details><summary>Holder</summary>
-
-![0fe821e5d44aea7a85c541adca2ffe1](https://user-images.githubusercontent.com/8428709/169583129-ab3b5a7b-8bc1-4b5a-8359-8fea5c10ae98.jpg)
-
-</details>
 
 ### 我们的证书
 
