@@ -146,15 +146,16 @@ Si bien el sistema TBAI es en sus fundamentos común a las tres Haciendas Forale
 [https://www.izenpe.eus/iee/es/certificados-ticketbai.shtml](https://www.izenpe.eus/iee/es/certificados-ticketbai.shtml)  
 
 
-### 软件截图  
+### 软件功能
+  
+#### 含税小票  
+  ![image](https://user-images.githubusercontent.com/8428709/173089538-5c333de4-cd81-4d13-b356-6d19a4fce2de.png)
 
-#### 含税小票
+#### 附加税小票  
+![image](https://user-images.githubusercontent.com/8428709/173090739-d1c4aa1d-6772-40df-b40d-dfa2c60a572a.png)
 
-![image](https://user-images.githubusercontent.com/8428709/173089538-5c333de4-cd81-4d13-b356-6d19a4fce2de.png)
-
-#### Verificación presencial 验证
-  ![image](https://user-images.githubusercontent.com/8428709/173088514-e3fbc767-7723-4ccd-af6a-328688bc473f.png)  
-  ![image](https://user-images.githubusercontent.com/8428709/173088714-b831f9fd-85a9-4ee8-a88e-bb1fd65891db.png)
+#### Verificación presencial 验证  
+  ![image](https://user-images.githubusercontent.com/8428709/173089854-82f7dd66-1fdd-47c7-9d52-b0e0d1cc5298.png)
 
 
 
