@@ -14,3 +14,11 @@
 
 ![image](https://user-images.githubusercontent.com/8428709/163062336-d427967c-3b9d-47ba-8172-6dc8d68b383b.png)
 </details>
+
+### 2022-07-06
+添加搜索条和搜索菜使用前端匹配. 
+![image](https://user-images.githubusercontent.com/8428709/177609233-c5648676-8697-4008-89a1-eca00f292f90.png)
+![image](https://user-images.githubusercontent.com/8428709/177609254-f3350db8-44e7-4a64-a187-8a0d97dc4ba0.png)
+
+搜索条在客户>150个的时候自动显示, 给那些外卖多的客户设计的
+
