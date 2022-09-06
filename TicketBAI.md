@@ -123,9 +123,17 @@
 
 ### 我们的TicketBAI证书
 
-<https://www.batuz.eus/es/registro-de-software?q=densen>
+1. **Batuz**  
+  <https://www.batuz.eus/es/registro-de-software?q=densen>  
+  ![image](https://user-images.githubusercontent.com/8428709/171874249-3dd26e90-7bde-4319-ab20-2f5f832a89dd.png)
 
-![image](https://user-images.githubusercontent.com/8428709/171874249-3dd26e90-7bde-4319-ab20-2f5f832a89dd.png)
+2. **Gipuzkoa**  
+  <https://www.gipuzkoa.eus/es/web/ogasuna/ticketbai/listado-software>
+  ![image](https://user-images.githubusercontent.com/8428709/188662294-3bef34b8-5dd7-4c9b-9b80-f8addd4ceffd.png)
+
+3. **Araba**  
+  <https://web.araba.eus/es/hacienda/ticketbai/listado-de-software>
+  ![image](https://user-images.githubusercontent.com/8428709/188662975-58ecf290-271b-45b3-9a67-ca114028aee1.png)
 
 ### 我们的配置
 
