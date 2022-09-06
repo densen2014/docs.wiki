@@ -27,7 +27,7 @@
 | 简易发票转完整发票 | ✔ | ✘ |
 | 多张简易发票转完整发票 | ✔ | ✘ |
 
-| 价格 | 中讯 | Holder | 海* | 长* | 同* |
+| 价格 | 中讯 | Holder | H* | A* | T* |
 | --- | --- | --- | --- | --- | --- |
 | 月租€(无单据数量限制) | 29 | 192 | - | - | - |
 | 单张€(无月租/按单据数量结算) | 0.03 | 0.30 | 0.06 | --- | --- |
@@ -78,7 +78,7 @@
 
 8. **哪里可以得到帮助和在线解答?**  
   微信交流群  
-  ![image](https://user-images.githubusercontent.com/8428709/172595394-8d4c9f26-5688-45b8-a597-d7f780ad7703.png)  
+  ![image](https://user-images.githubusercontent.com/8428709/188616221-126b3843-e087-4dfd-bd5d-43d29f54ee32.png)
   客服微信  
   ![image](https://user-images.githubusercontent.com/8428709/172595558-b95c9d2d-1bf8-410a-a671-e5b05070d20c.png)
 
