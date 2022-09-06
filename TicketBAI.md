@@ -78,7 +78,7 @@
 
 8. **哪里可以得到帮助和在线解答?**  
   微信交流群  
-  ![image](https://user-images.githubusercontent.com/8428709/188616221-126b3843-e087-4dfd-bd5d-43d29f54ee32.png)
+  ![image](https://user-images.githubusercontent.com/8428709/188616506-899694ed-dad7-452f-8ee5-1a873f1f26a6.png)  
   客服微信  
   ![image](https://user-images.githubusercontent.com/8428709/172595558-b95c9d2d-1bf8-410a-a671-e5b05070d20c.png)
 
