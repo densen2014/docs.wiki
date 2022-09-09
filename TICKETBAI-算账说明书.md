@@ -1,3 +1,5 @@
+**1.正常普通小TICKET**
+
 **1.1正常普通小TICKET 输入商品的条码或者打+1 +1.5 +2 直接会出来临时商品的金额**
 
 ![5befa9ccb42523abdd29d7b90c0e16b](https://user-images.githubusercontent.com/69247095/189172900-97e764dc-dceb-420e-a7fc-fa6c0d7d2c1f.jpg)
@@ -19,3 +21,73 @@
 ![a5bbd3cc62d2300dc6a5c48839f9358](https://user-images.githubusercontent.com/69247095/189178445-ec19c555-c508-4abf-9dbf-87df38ec19d1.png)
 
 ![67a50786f33eca2d52a5581ef4ad05a](https://user-images.githubusercontent.com/69247095/189178454-d5a627a9-7444-4dcc-9de6-1fa44a5ab4e1.jpg)
+
+
+
+**2.打印正式发票带客户资料**
+
+**2.1 也是正常输入商品的号码 之后点击客户F1 选择客户**
+
+![eea2790f1b45ad59058901893c57355](https://user-images.githubusercontent.com/69247095/189360722-8a01b4ae-f041-4c42-b1b6-2eb16c25a6ef.jpg)
+
+**2.2 这里可以搜索已经添加过的客户或者点击F1新添新的客户资料**
+
+![f2fc66ec8eb29993a2d519847d1eab8](https://user-images.githubusercontent.com/69247095/189361405-e777518f-3057-4bb6-92c7-3ab9d18e6b2d.jpg)
+
+**2.3 添加好后用鼠标双击左键2下选择客户就好了**
+
+![9c9f8dd64fd9560d47c6234c5b5cda9](https://user-images.githubusercontent.com/69247095/189361598-928e0ae8-e4ab-4a37-8c69-01fb4d1f21da.jpg)
+
+**2.4 双击后客户资料就会显示在单据上**
+
+![7840dd99896208a80c07fb0aec5fab8](https://user-images.githubusercontent.com/69247095/189361746-fbdfe0fa-02f8-4210-ba31-c75739ef3395.jpg)
+
+**2.5 下一步点击F12结账付款就会来带客户资料的正式发票**
+
+![86cd69ebbda2790277d84ed8cd28518](https://user-images.githubusercontent.com/69247095/189362009-7c99806a-84fd-4bcd-9d85-8bf3627b0c0d.jpg)
+
+**2.6 打印出来的小票就会出现客户的资料 要确保税号和客户的名称或者公司是有效的 不然单据无法发送**
+
+![526cd1e817c5cda4422542c4158e718](https://user-images.githubusercontent.com/69247095/189362852-0f30685a-42cd-49ba-9652-ffb83c79da6a.jpg)
+
+**2.7 要确保税号和客户的名字或者公司名称是有效的 如果打错字了或者不对应 那么这张发票无法上传 需要纠正资料重新结账即可**
+
+![0dadb98f165f12633ea64d9e0b98834](https://user-images.githubusercontent.com/69247095/189363413-7e088373-e005-493a-a9bb-18b485b59a41.jpg)
+
+
+
+**3.断网情况下保留的发票如何再次发送**
+
+
+**3.1 如果你的店里没网络了这期间算的单据还是会保留成未发送状态 等待你有网络后会重新提示你自动发送**
+
+
+**3.2 点击查询-报表中心**
+
+![195ce7b0d999e1bc50e3df9b8a302d5](https://user-images.githubusercontent.com/69247095/189364135-17e6d183-353e-4e2e-be46-c9a47bedff06.png)
+
+**3.3 点击 其他-未发送的电子发票 这里就可以看到有哪些发票是没有准确的发送到税务局 也会显示缺少哪些资料无法发送**
+
+![326b1c2fd02bf290c7f0b3b8b09219b](https://user-images.githubusercontent.com/69247095/189364550-96d2b214-86eb-422c-9380-93201017397b.png)
+
+**3.4 这种提示就是没有网络 无法发送成功的单据**
+
+![3c8ae098fac2c2ef0eddfe99e0de730](https://user-images.githubusercontent.com/69247095/189365511-f5abbf0f-2c9a-4066-98af-b3757df578c8.jpg)
+
+**3.5 软件会每隔1小时自动检查未发送的单据**
+
+![97f827c50049940bc96252e33702b7f](https://user-images.githubusercontent.com/69247095/189365903-d72dec3e-8f88-4e0a-be49-db416f62877c.jpg)
+
+**3.6 等你有网络了 不想等待1小时 直接把软件重开就会提示你发票 点击确定就OK**
+
+![ef8216ebe4a6a0c6ec76e6dbf8418c7](https://user-images.githubusercontent.com/69247095/189366070-15bc6297-1e75-4623-9f95-881c5ed8c044.jpg)
+
+**3.7 点击另一个选项可以看到所有你已经发送的电子发票和对应的电子发票数据**
+
+![12c5d5d668f8ac118a1c7923c3e1fec](https://user-images.githubusercontent.com/69247095/189366490-87c60f69-6520-4645-905e-f8b7dcbd8445.png)
+
+
+
+
+
+
