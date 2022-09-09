@@ -54,6 +54,34 @@
 
 ![0dadb98f165f12633ea64d9e0b98834](https://user-images.githubusercontent.com/69247095/189363413-7e088373-e005-493a-a9bb-18b485b59a41.jpg)
 
+**3.客户要退货需要怎么操作**
+
+**3.1 还是一样 需要进入零售打上商品资料 然后这里数量要改成负数 -1 -2等等**
+
+![c058d9216b2d7c41cac2aac079cdb32](https://user-images.githubusercontent.com/69247095/189388707-41667faa-0e9f-4896-98dc-c4eb87ee3a6c.jpg)
+
+**3.2 点击F12 如果是退现金就按F10 退VISA按F11 退VALE单按F12 之后按OK就可以了**
+
+![6f73a8917ca82578dea04769db761fb](https://user-images.githubusercontent.com/69247095/189389102-b5855d6c-2f2f-4eb6-ba86-1104d53ca101.jpg)
+
+**3.3 结账后就会打印出带VALE的条形码和二维码**
+
+![3f2aadf06993ff18fa859e12e6c7efd](https://user-images.githubusercontent.com/69247095/189391857-515b7858-302c-493f-9aab-2416bee4f34c.jpg)
+
+
+**4.单据开错了客户资料不对,商品价格不对, 又不想打退单直接编辑单据功能**
+
+4.1 到主页点击销售S-经营记录
+
+![01ab8179280d1468d1952662140867c](https://user-images.githubusercontent.com/69247095/189396176-f6742041-e376-402c-b456-5a352543b533.png)
+
+4.2 右键打开你要编辑的单据
+
+![8be770a2b048568e8c824ea2b34bfa4](https://user-images.githubusercontent.com/69247095/189396230-2b81e1a2-8123-405e-b8fd-e87b5b61bbf9.png)
+
+4.3 点击
+
+
 
 
 **3.断网情况下保留的发票如何再次发送**
@@ -136,7 +164,7 @@
 可以导入的 联系我们中讯客服 我们会安排技术人员帮你导入到我们软件
 
 
-**我用的是老外软件可以把商品和客户资料导入吗?**
+**我用的是老外软件或者其他软件可以把商品和客户资料导入吗?**
 
 你的软件可以把数据导出EXCEL格式发给我们 那就可以导入
 
