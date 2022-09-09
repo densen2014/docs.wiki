@@ -14,7 +14,7 @@
 
 ![396bca7101eb48ced4c3880d83beb9d](https://user-images.githubusercontent.com/69247095/189178045-adfeafff-f46d-49b7-befc-a5607da0190c.jpg)
 
-**1.5 用相机扫描这个二维码自动会转到税务局的网站显示TICKET的信息**
+**1.5 用相机扫描这个二维码自动会转到税务局的网站显示TICKET的金额信息等等**
 
 ![a5bbd3cc62d2300dc6a5c48839f9358](https://user-images.githubusercontent.com/69247095/189178445-ec19c555-c508-4abf-9dbf-87df38ec19d1.png)
 
