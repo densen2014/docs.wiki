@@ -71,57 +71,66 @@
 
 **4.单据开错了客户资料不对,商品价格不对, 又不想打退单直接编辑单据功能**
 
-4.1 到主页点击销售S-经营记录
+**4.1 到主页点击销售S-经营记录**
 
 ![01ab8179280d1468d1952662140867c](https://user-images.githubusercontent.com/69247095/189396176-f6742041-e376-402c-b456-5a352543b533.png)
 
-4.2 右键打开你要编辑的单据
+**4.2 右键打开你要编辑的单据**
 
 ![8be770a2b048568e8c824ea2b34bfa4](https://user-images.githubusercontent.com/69247095/189396230-2b81e1a2-8123-405e-b8fd-e87b5b61bbf9.png)
 
-4.3 点击
+**4.3 点击编辑后会提醒你 这张单据会自动发送到税务局取消原来发送的电子发票**
+
+![ab8a62eb8093fd9fab9cc8f7b5a7b5d](https://user-images.githubusercontent.com/69247095/189396975-10199241-b1a8-4cab-8d3e-bc5fe7a97870.jpg)
+
+**4.4 编辑后 会提醒ANULADA FS6这张发票号码就在税务局自动取消了**
+
+ ![3ee62776b39a92362c9f69ed42f60e0](https://user-images.githubusercontent.com/69247095/189397215-8580b128-e858-4bbc-a43c-16674dfb347d.jpg)
+
+**4.5 接下来就是把编辑好后的单子重新结账就完成了**
+
+![e6974221deeb2d4fc6937d6164f2dae](https://user-images.githubusercontent.com/69247095/189397630-41850d77-6e91-454d-afcb-66f02e5cdfbd.jpg)
 
 
 
-
-**3.断网情况下保留的发票如何再次发送**
-
-
-**3.1 如果你的店里没网络了这期间算的单据还是会保留成未发送状态 等待你有网络后会重新提示你自动发送**
+**5.断网情况下保留的发票如何再次发送**
 
 
-**3.2 点击查询-报表中心**
+**5.1 如果你的店里没网络了这期间算的单据还是会保留成未发送状态 等待你有网络后会重新提示你自动发送**
+
+
+**5.2 点击查询-报表中心**
 
 ![195ce7b0d999e1bc50e3df9b8a302d5](https://user-images.githubusercontent.com/69247095/189364135-17e6d183-353e-4e2e-be46-c9a47bedff06.png)
 
-**3.3 点击 其他-未发送的电子发票 这里就可以看到有哪些发票是没有准确的发送到税务局 也会显示缺少哪些资料无法发送**
+**5.3 点击 其他-未发送的电子发票 这里就可以看到有哪些发票是没有准确的发送到税务局 也会显示缺少哪些资料无法发送**
 
 ![326b1c2fd02bf290c7f0b3b8b09219b](https://user-images.githubusercontent.com/69247095/189364550-96d2b214-86eb-422c-9380-93201017397b.png)
 
-**3.4 这种提示就是没有网络 无法发送成功的单据**
+**5.4 这种提示就是没有网络 无法发送成功的单据**
 
 ![3c8ae098fac2c2ef0eddfe99e0de730](https://user-images.githubusercontent.com/69247095/189365511-f5abbf0f-2c9a-4066-98af-b3757df578c8.jpg)
 
-**3.5 软件会每隔1小时自动检查未发送的单据**
+**5.5 软件会每隔1小时自动检查未发送的单据**
 
 ![97f827c50049940bc96252e33702b7f](https://user-images.githubusercontent.com/69247095/189365903-d72dec3e-8f88-4e0a-be49-db416f62877c.jpg)
 
-**3.6 等你有网络了 不想等待1小时 直接把软件重开就会提示你发票 点击确定就OK**
+**5.6 等你有网络了 不想等待1小时 直接把软件重开就会提示你发票 点击确定就OK**
 
 ![ef8216ebe4a6a0c6ec76e6dbf8418c7](https://user-images.githubusercontent.com/69247095/189366070-15bc6297-1e75-4623-9f95-881c5ed8c044.jpg)
 
-**3.7 点击另一个选项可以看到所有你已经发送的电子发票和对应的电子发票数据**
+**5.7 点击另一个选项可以看到所有你已经发送的电子发票和对应的电子发票数据**
 
 ![12c5d5d668f8ac118a1c7923c3e1fec](https://user-images.githubusercontent.com/69247095/189366490-87c60f69-6520-4645-905e-f8b7dcbd8445.png)
 
 
-**4.万一税务局来检查我的软件是否有TICKETBAI认证资料**
+**6.万一税务局来检查我的软件是否有TICKETBAI认证资料**
 
-**4.1 在零售的界面点击 单据类型-电子发票-VERIFICACION PRESENCIAL**
+**6.1 在零售的界面点击 单据类型-电子发票-VERIFICACION PRESENCIAL**
 
 ![6585d8a0ad161345a40e32fc48db909](https://user-images.githubusercontent.com/69247095/189367598-5d1db9d2-bf88-46d6-9f83-53c96d141f35.jpg)
 
-**4.2 把这个给他们看就可以了 上面就会显示软件的对应版本和你的公司资料跟我们中讯科技的资料**
+**6.2 把这个给他们看就可以了 上面就会显示软件的对应版本和你的公司资料跟我们中讯科技的资料**
 
 ![66ac655f7365b40fb7e18edefd58ac1](https://user-images.githubusercontent.com/69247095/189368090-615d64a0-b13c-4731-b111-10afacf8a73b.jpg)
 
