@@ -98,6 +98,13 @@
 ![66ac655f7365b40fb7e18edefd58ac1](https://user-images.githubusercontent.com/69247095/189368090-615d64a0-b13c-4731-b111-10afacf8a73b.jpg)
 
 
+**常见的问题**
+
+**我用了TICKETBAI不开发票可以吗?**
+不行 如果你不开发票这张单据就不会传到税务局.
+
+
+
 
 
 
