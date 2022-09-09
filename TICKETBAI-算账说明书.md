@@ -150,8 +150,7 @@
 刚打印出来的二维码需要等待1分钟税务局网站才会显示
 
 
-
-
+![ef45c2f984d9c39fc2d078abbc3b5c3](https://user-images.githubusercontent.com/69247095/189380732-2a6c3c25-6717-4819-8ef5-331481858918.jpg)
 
 
 
