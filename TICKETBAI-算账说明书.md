@@ -87,6 +87,16 @@
 ![12c5d5d668f8ac118a1c7923c3e1fec](https://user-images.githubusercontent.com/69247095/189366490-87c60f69-6520-4645-905e-f8b7dcbd8445.png)
 
 
+**4.万一税务局来检查我的软件是否有TICKETBAI认证资料**
+
+**4.1 在零售的界面点击 单据类型-电子发票-VERIFICACION PRESENCIAL**
+
+![6585d8a0ad161345a40e32fc48db909](https://user-images.githubusercontent.com/69247095/189367598-5d1db9d2-bf88-46d6-9f83-53c96d141f35.jpg)
+
+**4.2 把这个给他们看就可以了 上面就会显示软件的对应版本和你的公司资料跟我们中讯科技的资料**
+
+![66ac655f7365b40fb7e18edefd58ac1](https://user-images.githubusercontent.com/69247095/189368090-615d64a0-b13c-4731-b111-10afacf8a73b.jpg)
+
 
 
 
