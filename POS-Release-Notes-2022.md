@@ -3,12 +3,12 @@
 - TicketBAI添加客户校验接口 #583 
 - FatturaElettronica优化 意大利电子发票 欧盟电子发票新格式 
   说明：
-  1.客户国家不是IT就会使用【欧盟发票】格式
-  2.可选 使用 本地设置=》电子发票=》【意大利电子发票新版】，计算金额有些许不同
-  3.FatturaElettronica数字字段全改string, 因为要格式化两位小数
-  4.PECDestinatario , Natura , RiferimentoNormativo 无数据改为空,不序列化到xml文件
-  5.添加 意大利电子发票VISA收款方式代号,默认MP02,可选MP08
-  6.XML发票总结 DatiRiepilogo 序列化调整
+  1.客户国家不是IT就会使用【欧盟发票】格式  
+  2.可选 使用 本地设置=》电子发票=》【意大利电子发票新版】，计算金额有些许不同  
+  3.FatturaElettronica数字字段全改string, 因为要格式化两位小数  
+  4.PECDestinatario , Natura , RiferimentoNormativo 无数据改为空,不序列化到xml文件  
+  5.添加 意大利电子发票VISA收款方式代号,默认MP02,可选MP08  
+  6.XML发票总结 DatiRiepilogo 序列化调整  
 
 ### 0908
 - 修复 上一版分机没有网络,登录软件后马上会闪退
