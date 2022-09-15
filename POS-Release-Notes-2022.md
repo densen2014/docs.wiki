@@ -1,5 +1,5 @@
 ### 0915
-- TICKETBAI 打印退单 上传上去的总金额是错误的 负数带折扣就会出错  #579 原因,以前接口折扣金额也要为负数, 现在对接descuento_porcentual可以了
+- TICKETBAI 打印退单负数带折扣出错,原因,以前接口折扣金额也要为负数, 现在对接descuento_porcentual可以了
 - TicketBAI添加客户校验接口 #583 
 - FatturaElettronica优化 意大利电子发票 欧盟电子发票新格式   
   说明：  
