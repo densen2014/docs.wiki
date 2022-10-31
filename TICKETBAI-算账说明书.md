@@ -123,8 +123,12 @@
 
 ![12c5d5d668f8ac118a1c7923c3e1fec](https://user-images.githubusercontent.com/69247095/189366490-87c60f69-6520-4645-905e-f8b7dcbd8445.png)
 
+### **6.用大票A4打印机打印发票带二维码**
 
-### **6.万一税务局来检查我的软件是否有TICKETBAI认证资料**
+
+
+
+### **7.万一税务局来检查我的软件是否有TICKETBAI认证资料**
 
 **6.1 在零售的界面点击 单据类型-电子发票-VERIFICACION PRESENCIAL**
 
