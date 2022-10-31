@@ -125,18 +125,47 @@
 
 ### **6.用大票A4打印机打印发票带二维码**
 
+**6.1 正常开单的情况下点击 选项-把打印大票和打印预览 勾起来**
 
+![5f6237b998e23f1d59bbcadc35065c4](https://user-images.githubusercontent.com/69247095/199066985-4a39c932-15e0-4ea4-9681-421951237312.png)
+
+**6.2 下一步选择你的客户 然后点击F12结账**
+
+![c5ce774ea13f4787eeb6c229ba2a35b](https://user-images.githubusercontent.com/69247095/199067120-813da479-0c56-4748-9853-d8967919ecd7.jpg)
+
+**6.3 结完账后就会弹出打印预览的界面 可以直接选择打印 或者点击下方的excel或者PDF 导出发送给客户**
+
+![de002e8813b6cf25f42546b593b576f](https://user-images.githubusercontent.com/69247095/199067273-d250e8ad-6d7d-4b10-8cfe-7f8311de439d.jpg)
 
 
 ### **7.万一税务局来检查我的软件是否有TICKETBAI认证资料**
 
-**6.1 在零售的界面点击 单据类型-电子发票-VERIFICACION PRESENCIAL**
+**7.1 在零售的界面点击 单据类型-电子发票-VERIFICACION PRESENCIAL**
 
 ![6585d8a0ad161345a40e32fc48db909](https://user-images.githubusercontent.com/69247095/189367598-5d1db9d2-bf88-46d6-9f83-53c96d141f35.jpg)
 
-**6.2 把这个给他们看就可以了 上面就会显示软件的对应版本和你的公司资料跟我们中讯科技的资料**
+**7.2 把这个给他们看就可以了 上面就会显示软件的对应版本和你的公司资料跟我们中讯科技的资料**
 
 ![66ac655f7365b40fb7e18edefd58ac1](https://user-images.githubusercontent.com/69247095/189368090-615d64a0-b13c-4731-b111-10afacf8a73b.jpg)
+
+
+### **8.打印日报表给律师/会计师做账**
+
+**8.1 首先要进设置-本地设置-电子发票 勾起 单据列表显示电子发票 的选项**
+
+![31bbaaed059eba64d571652a098131d](https://user-images.githubusercontent.com/69247095/199067857-1dcc0856-a7d7-4875-8679-9a1d251c7d13.jpg)
+
+**8.2 点击报表里面就会进入日报表 这里就可以打印A4或者小票形式的营业额给律师**
+
+![8cb8eac1648a1d367809b777ecd858a](https://user-images.githubusercontent.com/69247095/199068966-57a06ddd-bec7-4f3a-a8f2-93c3dcbdc44e.jpg)
+
+**8.3 如果他们需要EXCEL格式的 就要点击客户C-发票税务详单**
+
+![179f32011178714eb319168ce5fcda6](https://user-images.githubusercontent.com/69247095/199069328-b7617b32-94bd-4440-ae59-c0d10b4de22f.png)
+
+8.4 这里点击EXCEL就可以把所有的发票带有税收和不同IVA的统计导出给律师
+
+![336b2093e00dc5f28fc76267b7ca002](https://user-images.githubusercontent.com/69247095/199069546-b6c6685d-80a4-4afa-9694-9dad8ab50dde.jpg)
 
 
 ### **常见的问题**
