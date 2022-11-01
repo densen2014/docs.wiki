@@ -168,6 +168,17 @@
 ![336b2093e00dc5f28fc76267b7ca002](https://user-images.githubusercontent.com/69247095/199069546-b6c6685d-80a4-4afa-9694-9dad8ab50dde.jpg)
 
 
+### **9.小票上出现的FS. FC. 是什么意思? **
+
+-小票上显示FS开头的就代表 FACTURA SIMPLIFICADA/简单发票 不带有客户资料的简单TICKET
+
+-小票上显示FC开头的就代表 FACTURA COMPLETA/完整发票 这个就是传统的正式发票 客户可以拿这张TICKET报税发票
+
+开FACTURA COMPLETA的一定要注意打印出来的单子显示是FC 
+
+![a09b6187ea28bb617a5c66a0493bf3d](https://user-images.githubusercontent.com/69247095/199303169-d3507898-5021-4538-9829-226660be31af.png)
+
+
 ### **常见的问题**
 
 **我在马德里需要安装TICKETBAI吗?**
