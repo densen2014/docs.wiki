@@ -170,7 +170,7 @@
 
 ### **9.小票上出现的FS. FC. 是什么意思?**
 
--小票上显示FS开头的就代表 FACTURA SIMPLIFICADA/简单发票 不带有客户资料的简单TICKET
+-小票上显示FS开头的就代表 FACTURA SIMPLIFICADA/简易发票 不带有客户资料的简单TICKET
 
 -小票上显示FC开头的就代表 FACTURA COMPLETA/完整发票 这个就是传统的正式发票 客户可以拿这张TICKET报税发票
 
@@ -178,6 +178,16 @@
 
 ![a09b6187ea28bb617a5c66a0493bf3d](https://user-images.githubusercontent.com/69247095/199303169-d3507898-5021-4538-9829-226660be31af.png)
 
+
+### **10.我有很多VIP卡号客户 在软件填写的资料不齐全怎么办?**
+
+进入设置-本地设置-电子发票-勾起TICKETBAI客户税号不全自动转简易发票
+
+![75b8ec25469c71181c413ff52618b4b](https://user-images.githubusercontent.com/69247095/199304698-556caaa5-1fd5-482f-b784-0724d9871771.jpg)
+
+
+这个设置意思就是你有些客户资料不全又不需要填上完整的资料开正式发票给客户 
+tips:开启这个设置后 只要客户没有税号的都会默认出FS/简易发票
 
 ### **常见的问题**
 
