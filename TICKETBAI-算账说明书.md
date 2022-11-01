@@ -168,7 +168,7 @@
 ![336b2093e00dc5f28fc76267b7ca002](https://user-images.githubusercontent.com/69247095/199069546-b6c6685d-80a4-4afa-9694-9dad8ab50dde.jpg)
 
 
-### **9.小票上出现的FS. FC. 是什么意思? **
+### **9.小票上出现的FS. FC. 是什么意思?**
 
 -小票上显示FS开头的就代表 FACTURA SIMPLIFICADA/简单发票 不带有客户资料的简单TICKET
 
