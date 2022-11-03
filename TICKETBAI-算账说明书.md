@@ -218,6 +218,10 @@ tips:开启这个设置后 只要客户没有税号的都会默认出FS/简易�
 
 提示你选择的客户资料税号没有填写
 
+![cce95b2db4198ddcf4fad109f2d3159](https://user-images.githubusercontent.com/69247095/199696280-d9776561-b0d9-459a-b0ea-ee967b38ad56.jpg)
+
+提示你开出的发票金额超过上限了
+
 
 
 ### **常见的问题**
