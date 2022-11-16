@@ -249,11 +249,27 @@ tips:开启这个设置后 只要客户没有税号的都会默认出FS/简易�
 
 ![63450e8b90dcd61b24040cd8059ecbf](https://user-images.githubusercontent.com/69247095/202154102-01cfdf57-0785-4b56-ad0e-d40a8b421750.png)
 
+![c601f9590988449d4655e41136791e1](https://user-images.githubusercontent.com/69247095/202164170-095298eb-332f-489d-8dbc-00197dc5da41.png)
 
+13.3 员工要点击挂单列表找到这张单据 然后打开这个单子
 
-13.2 员工要点击挂单列表找到这张单据
+![277266b41a1db3b88e1f5dc008297cf](https://user-images.githubusercontent.com/69247095/202164247-3b5fabf2-9594-4c1b-9c73-7e330fc5ad20.png)
 
+13.4 打开这个单据之后编辑 单据类型-改单据客户
 
+![49cbdfefe8df25f0f93ddc4f3356899](https://user-images.githubusercontent.com/69247095/202164434-25bcdc16-c157-42fd-9645-19206c867726.png)
+
+13.5 弹出这个窗口后需要点击 是 这张单据自动就会变成一张退单到税务局
+
+![a21e9ba51751d4df77a5025c4421de6](https://user-images.githubusercontent.com/69247095/202164694-4cbb273d-1935-4e63-bded-5b182dacd4ef.png)
+
+13.6 下一步会弹出这个客户窗口要选择客户资料 添加好客户或者搜索到老客户后 双击客户名字
+
+![bf147dc5dfb916ca69108ce22ea03e3](https://user-images.githubusercontent.com/69247095/202164894-1a11d0d7-0979-4b99-ba97-6266f597fab9.png)
+
+![a3daafe511889f43a9799a6d2e8d548](https://user-images.githubusercontent.com/69247095/202164969-3136a8ee-3fa3-44da-87c0-74ecf6a01a7c.jpg)
+
+13.7 这里自动就结账然后出单据了
 
 
 ### **每个红色的提示是什么意思? 上传不了电子发票**
