@@ -197,6 +197,43 @@ tips:开启这个设置后 只要客户没有税号的都会默认出FS/简易�
 
 ### **12.怎么查看或者编辑没有上传成功的电子发票单据**
 
+![5f14d9be1331d321a7461cad40a0a1f](https://user-images.githubusercontent.com/69247095/202147984-08e1b98b-a017-4c9d-9cba-6568c19b4924.png)
+
+12.1 如果软件里弹出这个窗口就代表你有未发送成功的电子发票
+
+![ca4a3cbb5010de0f84407044b2efc07](https://user-images.githubusercontent.com/69247095/202148301-8505b82f-ca5c-4923-aee1-5d8326240c97.png)
+
+12.2 点击 是 海是提示红色的窗口后就代表无法发送成功 需要找到这些单据根据提示的内容编辑单据
+
+![ba1742d39d8540fded152536ab507e4](https://user-images.githubusercontent.com/69247095/202148721-644448ac-88ce-473c-8fdb-386481fc5c0d.png)
+
+![a252c52a4070d505969903e6454b2d8](https://user-images.githubusercontent.com/69247095/202148826-791cd9e5-51cd-4259-ba37-d8f732a75a21.png)
+
+12.3 点击 查询-报表中心-其他-未发送的电子发票
+
+![dbaa7142c6723383f7afe276d8edefb](https://user-images.githubusercontent.com/69247095/202148953-1c37ac71-5d6a-4696-a514-290adbbb0292.png)
+
+12.4 这里改一下日期 然后点击 查询 就可以看到哪些单据是没有发送成功的和原因
+
+![03a0cf90f9e4fdc1a25d684d88e0413](https://user-images.githubusercontent.com/69247095/202149113-b782df71-77e8-4db3-92ea-cb0c83651f7e.png)
+
+12.5 比如我们现在要修正这张单据 首先要记住流水号
+
+![c3062e409f6be6fd25b7f890d9e70ac](https://user-images.githubusercontent.com/69247095/202149256-43e41524-878c-46f3-8037-7d9959999fbc.png)
+
+![da0c7599882440e2586787feb7dc604](https://user-images.githubusercontent.com/69247095/202149305-16778c99-b205-47a0-b0da-53522b6e38c3.png)
+
+12.6 点击 经营记录 在上方输入流水号后点击 查找 然后鼠标右键打开单据
+
+![1ac0e9561787aa39b0f9d5a19f23618](https://user-images.githubusercontent.com/69247095/202149813-b78a5f1a-9350-4655-8a8d-12287dc8b4de.png)
+
+12.7 打开这张单据之后需要点击上方的编辑 然后点击 是
+
+![0b2d949e4ad06cc44c040883445d7ff](https://user-images.githubusercontent.com/69247095/202150021-74134784-5da2-4638-98bf-162349354ccc.png)
+
+![e7f62b96c354d8f20f8ce4047288861](https://user-images.githubusercontent.com/69247095/202150309-9dc80598-dfeb-4796-8f78-9d6e7f39e112.png)
+
+12.8 这张单据的问题是超过了3000金额的上限 无法上传 所以现在要修改为正确的金额 然后点击结账即可
 
 
 
