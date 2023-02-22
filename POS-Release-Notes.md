@@ -1,6 +1,24 @@
 ### 0222
 1. 修复IBBE的 空箱不显示商品名称 只显示数量 #772
 2. 销售排行榜空白 #771
+3. 支持自定义翻译字段 #774
+
+软件目录下, 找到 i18n.ini.default 文件改名 i18n.ini
+编辑内容
+```
+//Language|中文名|西文名|英文|法文|加泰文
+使用自定义格式|使用自定义格式|Usar formula personalizado
+使用极速版|使用极速版|Usar version rapida
+简化版|简化版|Version simplificada
+试用网页版|试用网页版|Version web de prueba
+设置|设置|Ajustes
+名字为空自动复制编号|名字为空自动复制编号|Cuando nombre esta vacio reemplazar por codido
+自由编辑模式|自由编辑模式|Modo libre(pulsa Enter hacia abajo)
+使用自定义格式|使用自定义格式|Usar formula personalizada
+粘贴数据|粘贴数据|Pegar datos
+```
+
+就会自动应用新的翻译了
 
 ### 0220
 1. 添加打印机共享修复功能 , 1. 主菜单=>附加=>打印机共享修复 2.进入设置界面自动检测修复 #766
