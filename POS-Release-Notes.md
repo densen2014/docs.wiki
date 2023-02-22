@@ -8,14 +8,6 @@
 ```
 //Language|中文名|西文名|英文|法文|加泰文
 使用自定义格式|使用自定义格式|Usar formula personalizado
-使用极速版|使用极速版|Usar version rapida
-简化版|简化版|Version simplificada
-试用网页版|试用网页版|Version web de prueba
-设置|设置|Ajustes
-名字为空自动复制编号|名字为空自动复制编号|Cuando nombre esta vacio reemplazar por codido
-自由编辑模式|自由编辑模式|Modo libre(pulsa Enter hacia abajo)
-使用自定义格式|使用自定义格式|Usar formula personalizada
-粘贴数据|粘贴数据|Pegar datos
 ```
 
 就会自动应用新的翻译了
