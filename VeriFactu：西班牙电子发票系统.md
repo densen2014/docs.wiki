@@ -92,10 +92,10 @@
 
 Densen TPV 对接的电子发票系统包括:
 1. España - TicketBAI 
-1. Ecuador
-2. Guatemala
-3. Panama
-4. Peru 
+2. Ecuador
+3. Guatemala
+4. Panama
+5. Peru 
 
 我们的平台包括针对不同集成需求而设计的 VeriFactu 解决方案：
 
