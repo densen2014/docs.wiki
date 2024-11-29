@@ -90,6 +90,13 @@
 ### 中讯科技 Densen TPV 为企业和软件提供商提供 VeriFactu 解决方案
 作为西班牙电子发票领域的领导者，Densen TPV 为寻求可靠、合规集成方案的企业和软件提供商提供符合“VeriFactu 法规”的高级解决方案。Densen TPV 在 TicketBAI 和各国电子发票等数据集成项目方面拥有丰富的经验，提供自动化和简化财务报告的工具，使客户能够满足向 AEAT 提交账单记录的新要求。
 
+Densen TPV 对接的电子发票系统包括:
+1. España - TicketBAI 
+1. Ecuador
+2. Guatemala
+3. Panama
+4. Peru 
+
 我们的平台包括针对不同集成需求而设计的 VeriFactu 解决方案：
 
 * **VeriFactu 网站**：支持将发票手动输入 AEAT，为不需要完全自动化的客户提供灵活的选择。
