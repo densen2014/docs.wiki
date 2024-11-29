@@ -11,6 +11,14 @@
 
 中讯科技已经着手对接VeriFactu三个多月,基本原则上跟TicketBai系统差别不大. 只是VeriFactu方面API还在不断在调整,对接工作还在稳步推进,等到正式版稳定下来,就可以开放测试了.
 
+### 相关链接
+
+[小红书](https://www.xiaohongshu.com/explore/6749b72a0000000002018439?secondshare=weixin&share_from_user_hidden=true&appuid=&apptime=1732886607&share_id=711c5b5634b74297a3af26f9b0825233&xsec_source=h5_share&xsec_token=CBbb5B8O50vjJMQSbALLE_-FPQyhfxvmKntQvPZc25JsE=) 
+
+**联系方式:**
+电话 **916423330**
+微信 **m916423330**
+
 ### 西班牙第 11/2021 号法律打击财务欺诈
 [第 11/2021 号法律](https://www.boe.es/buscar/act.php?id=BOE-A-2021-11473)侧重于预防措施和打击财务欺诈，旨在阻止操纵会计数据，从而促成双重核算或更改交易记录。该法律要求生产者、贸易商和用户确保支持从事经济活动的人员的会计、发票或管理流程的计算机或电子系统和程序保证记录的完整性、保存性、可访问性、可读性、可追溯性和不可更改性，不得出现系统本身未正确记录的插入、遗漏或更改。 
 
