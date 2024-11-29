@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/5bfeb4b7-8557-443d-9220-2fee5b647f68)
 
-### 2024 年 10 月 29 日
+### 2024 年 10 月 29 日 (最新更新)
 
 新部长令为“VeriFactu”系统制定技术规范
 2024 年 10 月 28 日在西班牙央行发布的部长令[HAC/1177/2024](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-22138)概述了支持企业和专业人士使用的计费流程的 IT 系统的技术和功能要求，符合“VeriFactu 法规”。 
