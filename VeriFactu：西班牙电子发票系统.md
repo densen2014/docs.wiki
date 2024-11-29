@@ -17,7 +17,11 @@
 
 ### 相关链接
 
-[小红书](https://www.xiaohongshu.com/explore/6749b72a0000000002018439?secondshare=weixin&share_from_user_hidden=true&appuid=&apptime=1732886607&share_id=711c5b5634b74297a3af26f9b0825233&xsec_source=h5_share&xsec_token=CBbb5B8O50vjJMQSbALLE_-FPQyhfxvmKntQvPZc25JsE=) 
+[小红书](https://www.xiaohongshu.com/user/profile/67405688000000001c01a62f)
+
+[Verifactu | 还没认识的快进](https://www.xiaohongshu.com/explore/6749b72a0000000002018439?secondshare=weixin&share_from_user_hidden=true&appuid=&apptime=1732886607&share_id=711c5b5634b74297a3af26f9b0825233&xsec_source=h5_share&xsec_token=CBbb5B8O50vjJMQSbALLE_-FPQyhfxvmKntQvPZc25JsE=) 
+
+
 
 **联系方式:**
 电话 **916423330**
