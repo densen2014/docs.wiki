@@ -19,19 +19,33 @@
 
 #### 餐台设计器
 
+<details>
+
 ![image](https://github.com/user-attachments/assets/1749542b-cafa-4dc2-bf24-452c0a43b3ea)
+
+</details>
 
 #### 类别和商品
 
+<details>
+
 ![image](https://github.com/user-attachments/assets/549ed673-5315-4702-8d4d-b10d0ac22a44)
 
+</details>
+
 #### 过敏原
+
+<details>
 
 ![image](https://github.com/user-attachments/assets/cda91171-793a-405a-8894-bd7373aa0877)
 ![image](https://github.com/user-attachments/assets/b89c37a1-4bb6-415e-80b5-34f112c465da)
 ![image](https://github.com/user-attachments/assets/f913364b-13be-491b-a340-f1fe9667a2d1)
 
+</details>
+
 #### 套餐添加步骤
+
+<details>
 
 ![image](https://github.com/user-attachments/assets/92d274af-7863-4522-b9f6-f2860288ed96)
 
@@ -47,10 +61,23 @@
 ![image](https://github.com/user-attachments/assets/c298083c-8b46-4a2a-85e3-4c679eda80f4)
 ![image](https://github.com/user-attachments/assets/c318b1fe-d495-4ae3-9d69-34a7cc023315)
 
+</details>
+
+#### 过敏原功能
+
+<details>
 
 初次使用, 点商品=>过敏原=>初始化
 
 ![image](https://github.com/user-attachments/assets/0d7c4258-daf8-4f4b-a69b-b81024006e51)
 
 
+然后,找到菜品=>双击编辑
 
+![eee95a257c5ef73a38d4bb0d3cff924](https://github.com/user-attachments/assets/de534cdd-f954-4fd8-8955-9d2838e2269a)
+
+拉到底下, 点击过敏原后面的空白处或者框框处选择过敏原
+
+![d9eb2d86701e1b2d8fb2278a1a8c975](https://github.com/user-attachments/assets/a12f4ce7-9208-46c2-a188-4d085fd2bccd)
+
+</details>
