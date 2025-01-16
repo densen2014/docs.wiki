@@ -1,3 +1,15 @@
+#### 如何添加餐馆的类别和菜品
+
+<details>
+
+![dbf8bc16d417b2c73aa9e28e34f4451](https://github.com/user-attachments/assets/3e420a9b-06e1-4b78-b354-89e0034753b7)
+![45cf2313fe39213e0481eb2ad6f9c42](https://github.com/user-attachments/assets/d07d1672-db76-41c7-866f-a95a92ea47da)
+![0aa8d62de64c6849014a2109978fc85](https://github.com/user-attachments/assets/cc9d2f4a-31b9-4dbf-a9f8-670833c78916)
+![5ade86b4a653fae484ee92f3b9a0f97](https://github.com/user-attachments/assets/a24df799-4c80-43ee-af5f-4a9e88896721)
+![2b20e637d6ee14e86533b9a773b2c9c](https://github.com/user-attachments/assets/c4194984-4481-4b58-bbca-1ec292c06fa9)
+
+</details>
+
 #### [键盘版] 餐馆常用设置
 
 <details>
