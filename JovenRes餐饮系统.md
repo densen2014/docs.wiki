@@ -33,16 +33,6 @@
 
 </details>
 
-#### 过敏原
-
-<details>
-
-![image](https://github.com/user-attachments/assets/cda91171-793a-405a-8894-bd7373aa0877)
-![image](https://github.com/user-attachments/assets/b89c37a1-4bb6-415e-80b5-34f112c465da)
-![image](https://github.com/user-attachments/assets/f913364b-13be-491b-a340-f1fe9667a2d1)
-
-</details>
-
 #### 套餐添加步骤
 
 <details>
@@ -80,4 +70,34 @@
 
 ![d9eb2d86701e1b2d8fb2278a1a8c975](https://github.com/user-attachments/assets/a12f4ce7-9208-46c2-a188-4d085fd2bccd)
 
+</details>
+
+#### 厨单/结账单打印开单员工名称
+
+方便区分是谁开的单子. 扫码下单的也会显示是设备编码.
+
+<details>
+
+![e2abce2bfaf71e016cdb9f8cbdf56f0](https://github.com/user-attachments/assets/d0603eec-19af-41e9-949b-2fa5ac421a3c)
+
+配合"返回首页强制登录" 可以实现每张单都要选一下员工名称. 就可以方便管理单据关联员工了
+
+![26f935068542ce599b2bdd6b3db2fa4](https://github.com/user-attachments/assets/89898af7-9cb3-4110-8135-0d6606bce527)
+
+</details>
+
+#### 返回首页强制登录
+
+如果不需要密码登录camarero账号, 员工管理那里不设置密码就行
+
+<details>
+
+ ![26f935068542ce599b2bdd6b3db2fa4](https://github.com/user-attachments/assets/89898af7-9cb3-4110-8135-0d6606bce527)
+
+</details>
+
+#### 外卖分配和回款管理
+
+<details>
+ 
 </details>
