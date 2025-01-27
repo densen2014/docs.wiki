@@ -83,6 +83,16 @@
 
 ![d9eb2d86701e1b2d8fb2278a1a8c975](https://github.com/user-attachments/assets/a12f4ce7-9208-46c2-a188-4d085fd2bccd)
 
+其他过敏原设置
+
+![image](https://github.com/user-attachments/assets/ede24f52-1998-46ad-9977-2bcc76718f95)
+![image](https://github.com/user-attachments/assets/389dd6e6-46bd-4600-bf55-8cb6272f25d9)
+![image](https://github.com/user-attachments/assets/fab8aa5b-1fcf-4879-a844-edaed8c955ba)
+![image](https://github.com/user-attachments/assets/fa8671e4-9754-4ece-b8d9-1a4c3c32a1d2)
+![image](https://github.com/user-attachments/assets/cd39314a-5255-4c73-9894-8cab236e798a)
+![image](https://github.com/user-attachments/assets/4c2f5d4e-24d8-40e8-a792-89f1f5a84c90)
+
+
 </details>
 
 #### 厨单/结账单打印开单员工名称
