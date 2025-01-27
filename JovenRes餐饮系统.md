@@ -119,6 +119,16 @@
 
 </details>
 
+#### 外卖单不使用以下打印机
+
+<details>
+ 
+![49b5518918ac76704089f5b616c2f91](https://github.com/user-attachments/assets/088332f9-43ef-45e8-9d9a-f4bbed33643d)
+![2f8a2ed4c44e2d6a974c598c7e285c5](https://github.com/user-attachments/assets/cfb65ec5-c549-4b1a-a354-4efb76a984aa)
+![e769b568482ef7e30b68511e1fa9075](https://github.com/user-attachments/assets/57a138ee-0e2d-4e61-b647-af96fc30f8af)
+
+</details>
+
 #### 外卖分配和回款管理
 
 <details>
