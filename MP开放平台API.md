@@ -1,17 +1,17 @@
 **API说明:**
 
-1. 获取 api token
+### 获取 api token
 
 https://mp.app1.es/api/getProduct?id=thisisasamplekey
 返回一串数字token, 例如 1080384599
 
-2. 使用token获取商品资料, 缓存5分钟. 意思是5分钟内都是同一份数据.降低客户数据主机压力
+### 使用token获取商品资料, 缓存5分钟. 意思是5分钟内都是同一份数据.降低客户数据主机压力
 https://mp.app1.es/api/getProduct?id=thisisasamplekey&token=1080384599
 
 返回格式 json
-a. message: 附带信息,错误信息
-b. expiration: 数据过期时间
-c. items: 商品列表
+1. message: 附带信息,错误信息
+2. expiration: 数据过期时间
+3. items: 商品列表
 
 ```
 {
