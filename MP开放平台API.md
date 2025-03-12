@@ -25,37 +25,37 @@ token有效期截至到当前自然月,或者api更新版本等原因也会导�
 https://mp.app1.es/api/getProduct?id=YourDensenKey&token=1080384599
 
 返回格式 json
-1. message: 附带信息,错误信息
-2. expiration: 数据过期时间
-3. items: 商品列表
+1. Message: 附带信息,错误信息
+2. Expiration: 数据过期时间
+3. Items: 商品列表
 
 ```
 {
-    "message": null,
-    "expiration": "2025-03-12T00:47:56.1501146",
-    "items": [
-        {
-            "productID": 6,
-            "userCode": "1",
-            "barCode": "1",
-            "productName": "ProductName_4441",
-            "unitsInStock": -1,
-            "pricePurchase": 1.0000,
-            "unitPrice": 1.0000,
-            "tax": 0.18,
-            "discount": 0
-        },
-        {
-            "productID": 19,
-            "userCode": "8480000282644",
-            "barCode": "8480000282644",
-            "productName": "Fake redbull",
-            "unitsInStock": 0,
-            "pricePurchase": 0.0000,
-            "unitPrice": 1.9900,
-            "tax": 0.21,
-            "discount": 0
-        }
+    "Message": null,
+    "Expiration": "2025-03-12T01:42:04.1773223",
+    "Items": [
+        {
+            "ProductID": 6,
+            "UserCode": "1",
+            "BarCode": "9002490100070",
+            "ProductName": "红牛",
+            "UnitsInStock": 81,
+            "PricePurchase": 1.0000,
+            "UnitPrice": 0.0100,
+            "Tax": 0.21,
+            "Discount": 0
+        },
+        {
+            "ProductID": 10,
+            "UserCode": "5",
+            "BarCode": "8410128160319",
+            "ProductName": "矿泉水 Bezoya",
+            "UnitsInStock": 100,
+            "PricePurchase": 5.0000,
+            "UnitPrice": 5.0000,
+            "Tax": 0.21,
+            "Discount": 0
+        }
     ]
 }
 ```
