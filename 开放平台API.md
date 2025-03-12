@@ -90,3 +90,4 @@ https://mp.app1.es/api/getProduct?id={densenID}&token={token}&barcode={barcode}
 
 https://mp.app1.es/api/getProduct?id={densenID}&token={token}&barcode={barcode}&take={take}&skip={skip}
 
+返回格式 json (同上)
