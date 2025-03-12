@@ -45,32 +45,31 @@ https://mp.app1.es/api/getProduct?id={densenID}&token={token}
 
 ```
 {
-    "Message": null,
-    "Expiration": "2025-03-12T01:42:04.1773223",
-    "Items": [
+    "expiration": "2025-03-12T11:50:47.2024497",
+    "items": [
         {
-            "ProductID": 6,
-            "UserCode": "1",
-            "BarCode": "9002490100070",
-            "ProductName": "红牛",
-            "UnitsInStock": 81,
-            "PricePurchase": 1.0000,
-            "UnitPrice": 0.0100,
-            "Tax": 0.21,
-            "Discount": 0
+            "productID": 6,
+            "userCode": "1",
+            "barCode": "9002490100070",
+            "productName": "红牛",
+            "unitsInStock": 81,
+            "pricePurchase": 1.0000,
+            "unitPrice": 0.0100,
+            "tax": 0.21,
+            "discount": 0
         },
         {
-            "ProductID": 10,
-            "UserCode": "5",
-            "BarCode": "8410128160319",
-            "ProductName": "矿泉水 Bezoya",
-            "UnitsInStock": 100,
-            "PricePurchase": 5.0000,
-            "UnitPrice": 5.0000,
-            "Tax": 0.21,
-            "Discount": 0
+            "productID": 4,
+            "userCode": "18",
+            "barCode": "8410412490061",
+            "productName": "太阳油",
+            "unitsInStock": 61,
+            "pricePurchase": 0.0000,
+            "unitPrice": 10.0000,
+            "tax": 0.21,
+            "discount": 0
         }
-    ]
+    ]
 }
 ```
 
