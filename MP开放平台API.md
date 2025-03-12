@@ -3,8 +3,11 @@
 ### 获取 api token
 
 https://mp.app1.es/api/getProduct?id=thisisasamplekey
+
 返回一串数字token, 例如 1080384599
+
 token有效期截至到当前自然月,或者api更新版本等原因也会导致需要重新获取.
+
 当api返回token时,需要把token重新附加到api进行查询
 
 ```
@@ -17,6 +20,7 @@ token有效期截至到当前自然月,或者api更新版本等原因也会导�
 ```
 
 ### 使用token获取商品资料, 缓存5分钟. 意思是5分钟内都是同一份数据.降低客户数据主机压力
+
 https://mp.app1.es/api/getProduct?id=thisisasamplekey&token=1080384599
 
 返回格式 json
