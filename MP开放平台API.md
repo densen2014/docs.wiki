@@ -11,8 +11,8 @@ token有效期截至到当前自然月,或者api更新版本等原因也会导�
 当api返回token时,需要把token重新附加到api进行查询
 
 返回格式 json
-1. message: 附带信息,错误信息
-2. token: 查询令牌 
+1. Message: 附带信息,错误信息
+2. Token: 查询令牌 
 ```
 {
     "Message": "new token",
