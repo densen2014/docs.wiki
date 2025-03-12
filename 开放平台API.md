@@ -76,7 +76,7 @@ https://mp.app1.es/api/getProduct?id={densenID}&token={token}
 ```
 
 
-#### 4. 查询商品
+### 4. 查询商品
 
 https://mp.app1.es/api/getProduct/{densenID}/{token}/{barcode}
 
