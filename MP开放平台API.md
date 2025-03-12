@@ -15,8 +15,8 @@ token有效期截至到当前自然月,或者api更新版本等原因也会导�
 2. token: 查询令牌 
 ```
 {
-    "message": "new token", 
-    "token": 1080384599
+    "Message": "new token",
+    "Token": 838140214
 }
 ```
 
