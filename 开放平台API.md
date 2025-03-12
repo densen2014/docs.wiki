@@ -49,17 +49,22 @@ https://mp.app1.es/api/getProduct?id={densenID}&token={token}
 {
     "expiration": "2025-03-12T11:50:47.2024497",
     "items": [
-        {
-            "productID": 6,
-            "userCode": "1",
-            "barCode": "9002490100070",
-            "productName": "红牛",
-            "unitsInStock": 81,
-            "pricePurchase": 1.0000,
-            "unitPrice": 0.0100,
-            "tax": 0.21,
-            "discount": 0
-        },
+        {
+            "productID": 6,
+            "userCode": "1",
+            "barCode": "9002490100070",
+            "productName": "红牛",
+            "unitsInStock": 81,
+            "pricePurchase": 0,
+            "unitPrice": 0.0100,
+            "tax": 0.21,
+            "discount": 0,
+            "lastModify": "2025-03-12",
+            "storageLocation": "二楼走廊A",
+            "quantityPerUnit": 12,
+            "quantityPerUnit2nd": 240,
+            "marketingNO": "Normal"
+        },
         {
             "productID": 4,
             "userCode": "18",
@@ -73,6 +78,30 @@ https://mp.app1.es/api/getProduct?id={densenID}&token={token}
         }
     ]
 }
+```
+
+字段说明
+
+最新版直接参考链接
+
+https://mp.app1.es/api/getProduct/Field
+
+
+```
+QuantityPerUnit: 小包
+QuantityPerUnit2nd: 大包
+MarketingNO: 状态
+LastModify: 编辑日期
+StorageLocation: 存放位置
+ProductID: ID
+UserCode: 编号
+BarCode: 条码
+ProductName: 名称
+UnitsInStock: 库存
+PricePurchase: 进价
+UnitPrice: 售价
+Tax: 税%
+Discount: 折扣
 ```
 
 
