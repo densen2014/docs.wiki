@@ -1,10 +1,10 @@
 **API说明:**
 
-### 联系客服获取
+### 1. 联系客服获取
 
 densenID
 
-### 获取 api token
+### 2. 获取 api token
 
 https://mp.app1.es/api/getProduct/{densenID}
 
@@ -29,7 +29,7 @@ token有效期截至到当前自然月,或者api更新版本等原因也会导�
 }
 ```
 
-### 获取商品列表
+### 3. 获取商品列表
 
 使用token获取商品资料, 缓存5分钟. 意思是5分钟内都是同一份数据.降低客户数据主机压力
 
@@ -76,7 +76,7 @@ https://mp.app1.es/api/getProduct?id={densenID}&token={token}
 ```
 
 
-#### 查询商品
+#### 4. 查询商品
 
 https://mp.app1.es/api/getProduct/{densenID}/{token}/{barcode}
 
