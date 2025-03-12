@@ -1,5 +1,9 @@
 **API说明:**
 
+### 联系客服获取
+
+YourDensenKey
+
 ### 获取 api token
 
 https://mp.app1.es/api/getProduct?id=YourDensenKey
