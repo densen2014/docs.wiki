@@ -141,6 +141,6 @@ https://mp.app1.es/api/changeQuantity/{densenID}/{int:token}/{barcode}/{int:quan
 - 商品不存在
 - 数量未改变
 - 数量不合法
-- 进货成功 添加数量 xxx
+- 进货成功 添加数量 xxx **添加数量=现有库存-盘点后的库存**
 - 进货失败 计划添加数量 xxx
 
