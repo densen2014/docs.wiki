@@ -3,6 +3,8 @@
 tips:
 如果id包含 / 这种类似特殊符号要转义, 比如 / 为 %2F
 
+[Demo](https://github.com/densen2014/docs/tree/main/MPDemoConsole)
+
 ### 1. 联系客服获取
 
 densenID
