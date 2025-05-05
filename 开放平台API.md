@@ -148,18 +148,18 @@ https://mp.app1.es/api/changeQuantity/{densenID}/{int:token}/{barcode}/{int:quan
 - 进货成功 添加数量 xxx **添加数量=现有库存-盘点后的库存**
 - 进货失败 计划添加数量 xxx
 
-### 6. 添加商品
+### 6. 添加商品 POST
 
 https://mp.app1.es/api/addProduct/{densenID}/{int:token}
 
-form json ProductUpdateDto 
+Body json 格式提交 item
 
 https://mp.app1.es/api/help
 
 <span class='m3'>
         <div class='card' style='margin-left: 0px;'> <!-- 缩进嵌套表格 -->
             <div class='card-header bg-primary text-white'>
-                <h5 class='mb-0'>ProductUpdateDto 商品添加/编辑属性说明</h5>
+                <h5 class='mb-0'>item 商品添加/编辑属性说明</h5>
             </div>
             <div class='card-body'>
                 <table class='table table-bordered table-striped'>
@@ -191,6 +191,4 @@ https://mp.app1.es/api/help
 
 https://mp.app1.es/api/updateProduct/{densenID}/{int:token}
 
-form json ProductUpdateDto 
-
-https://mp.app1.es/api/help 
+Body json 格式提交 item (同上)
