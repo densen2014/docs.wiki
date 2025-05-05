@@ -230,4 +230,37 @@ https://mp.app1.es/api/help
 
 https://mp.app1.es/api/updateProduct/{densenID}/{int:token}
 
-Body json 格式提交 item (同上)
+Body json 格式提交 item 
+
+https://mp.app1.es/api/help
+
+<span class='m3'>
+        <div class='card' style='margin-left: 0px;'> <!-- 缩进嵌套表格 -->
+            <div class='card-header bg-primary text-white'>
+                <h5 class='mb-0'>ProductUpdateDto 商品添加/编辑属性说明</h5>
+            </div>
+            <div class='card-body'>
+                <table class='table table-bordered table-striped'>
+                        <tr><td>字段名</td><td>说明</td><td>数据类型</td></tr><tr><td>ProductID</td><td>ID</td><td>Int32</td></tr><tr><td>UserCode</td><td>编号</td><td>String</td></tr><tr><td>BarCode</td><td>条码</td><td>String</td></tr><tr><td>ProductName</td><td>名称</td><td>String</td></tr><tr><td>PricePurchase</td><td>进价</td><td>Decimal?</td></tr><tr><td>UnitPrice</td><td>售价</td><td>Decimal</td></tr><tr><td>Tax</td><td>税%</td><td>Single?</td></tr><tr><td>Discount</td><td>折扣</td><td>Int32</td></tr><tr><td>QuantityPerUnit</td><td>小包</td><td>Int32</td></tr><tr><td>QuantityPerUnit2nd</td><td>大包</td><td>Int32</td></tr>
+                </table>
+            </div>
+        </div></span><span class='m3'>
+    <div class='card mt-4'>
+        <div class='card-header bg-secondary text-white'>
+            <h5 class='mb-0'>JSON 示例</h5>
+        </div>
+        <div class='card-body'>
+            <pre class='bg-light p-3'>{
+  &quot;productID&quot;: 0,
+  &quot;userCode&quot;: &quot;001&quot;,
+  &quot;barCode&quot;: &quot;001&quot;,
+  &quot;productName&quot;: &quot;阿香婆 人头牛马炸酱面&quot;,
+  &quot;pricePurchase&quot;: 0,
+  &quot;unitPrice&quot;: 10.99,
+  &quot;tax&quot;: null,
+  &quot;discount&quot;: 0,
+  &quot;quantityPerUnit&quot;: 1,
+  &quot;quantityPerUnit2nd&quot;: 1
+}</pre>
+        </div>
+    </div></span><hr/>
