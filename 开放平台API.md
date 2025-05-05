@@ -163,7 +163,7 @@ https://mp.app1.es/api/help
             </div>
             <div class='card-body'>
                 <table class='table table-bordered table-striped'>
-                        <tr><td>字段名</td><td>说明</td><td>数据类型</td></tr><tr><td>ProductID</td><td>ID</td><td>Int32</td></tr><tr><td>UserCode</td><td>编号</td><td>String</td></tr><tr><td>BarCode</td><td>条码</td><td>String</td></tr><tr><td>ProductName</td><td>名称</td><td>String</td></tr><tr><td>PricePurchase</td><td>进价</td><td>Decimal?</td></tr><tr><td>UnitPrice</td><td>售价</td><td>Decimal</td></tr><tr><td>Tax</td><td>税%</td><td>Single?</td></tr><tr><td>Discount</td><td>折扣</td><td>Int32</td></tr><tr><td>QuantityPerUnit</td><td>小包</td><td>Int32</td></tr><tr><td>QuantityPerUnit2nd</td><td>大包</td><td>Int32</td></tr>
+                        <tr><td>字段名</td><td>说明</td><td>数据类型</td></tr><tr><td>UserCode</td><td>编号</td><td>String</td></tr><tr><td>BarCode</td><td>条码</td><td>String</td></tr><tr><td>ProductName</td><td>名称</td><td>String</td></tr><tr><td>PricePurchase</td><td>进价</td><td>Decimal?</td></tr><tr><td>UnitPrice</td><td>售价</td><td>Decimal</td></tr><tr><td>Tax</td><td>税%</td><td>Single?</td></tr><tr><td>Discount</td><td>折扣</td><td>Int32</td></tr><tr><td>QuantityPerUnit</td><td>小包</td><td>Int32</td></tr><tr><td>QuantityPerUnit2nd</td><td>大包</td><td>Int32</td></tr>
                 </table>
             </div>
         </div></span><span class='m3'>
