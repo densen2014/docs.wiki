@@ -173,7 +173,6 @@ https://mp.app1.es/api/help
         </div>
         <div class='card-body'>
             <pre class='bg-light p-3'>{
-  &quot;productID&quot;: 0,
   &quot;userCode&quot;: &quot;001&quot;,
   &quot;barCode&quot;: &quot;001&quot;,
   &quot;productName&quot;: &quot;阿香婆 人头牛马炸酱面&quot;,
