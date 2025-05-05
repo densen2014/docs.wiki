@@ -89,6 +89,8 @@ https://mp.app1.es/api/getProduct?id={densenID}&token={token}
 
 最新版直接参考链接
 
+https://mp.app1.es/api/help
+
 https://mp.app1.es/api/getProduct/Field
 
 
@@ -146,3 +148,20 @@ https://mp.app1.es/api/changeQuantity/{densenID}/{int:token}/{barcode}/{int:quan
 - 进货成功 添加数量 xxx **添加数量=现有库存-盘点后的库存**
 - 进货失败 计划添加数量 xxx
 
+### 6. 添加商品
+
+https://mp.app1.es/api/addProduct/{densenID}/{int:token}
+
+form json
+
+https://mp.app1.es/api/help
+
+### 7. 编辑商品
+
+https://mp.app1.es/api/updateProduct/{densenID}/{int:token}
+
+form json
+
+https://mp.app1.es/api/help
+
+https://mp.app1.es/api/help
