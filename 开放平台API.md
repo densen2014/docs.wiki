@@ -152,7 +152,7 @@ https://mp.app1.es/api/changeQuantity/{densenID}/{int:token}/{barcode}/{int:quan
 
 https://mp.app1.es/api/addProduct/{densenID}/{int:token}
 
-form json
+form json ProductUpdateDto 
 
 https://mp.app1.es/api/help
 
@@ -160,8 +160,6 @@ https://mp.app1.es/api/help
 
 https://mp.app1.es/api/updateProduct/{densenID}/{int:token}
 
-form json
+form json ProductUpdateDto 
 
-https://mp.app1.es/api/help
-
-https://mp.app1.es/api/help
+https://mp.app1.es/api/help 
