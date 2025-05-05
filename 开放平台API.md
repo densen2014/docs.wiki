@@ -226,7 +226,7 @@ https://mp.app1.es/api/help
         </div>
     </div></span><hr/>
 
-### 7. 编辑商品
+### 7. 编辑商品 POST
 
 https://mp.app1.es/api/updateProduct/{densenID}/{int:token}
 
