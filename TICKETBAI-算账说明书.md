@@ -283,6 +283,17 @@ tips:开启这个设置后 只要客户没有税号的都会默认出FS/简易�
 
 14.2 开正规发票的时候一定要把客户的名字和税号填写正确 如果是错误的 税务局那边不接收或者接收是无效的信息
 
+### **15.如何开发票给国外信息的客户**
+
+15.1 打开零售输入好商品然后点击F1选择客户
+![a8de650595f248fa4dec8c9081593f5](https://github.com/user-attachments/assets/c30def6a-7ad3-4c03-bc00-8ee23e2b33c5)
+
+15.2 点击F1新添客户 输入对应的资料
+![e9b93d50fc73be0b6a51953555efee4](https://github.com/user-attachments/assets/ca4a92c0-8e58-4fef-bf69-db93e581e8bb)
+
+15.3 选择对应的税收 然后结账
+![c0a58f15833a34447d9c06eab797ca1](https://github.com/user-attachments/assets/cb1c5f00-1279-4ace-a607-efc9d820a767)
+
 
 ### **每个红色的提示是什么意思? 上传不了电子发票**
 
