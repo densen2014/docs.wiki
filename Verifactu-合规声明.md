@@ -20,7 +20,7 @@ DENSEN INFORMATICA 中讯科技
 
 这两款软件已于 **2025 年 7 月 25 日** 成功对接西班牙税务局（AEAT）VeriFactu 测试平台，符合所有合规性技术要求。
 
-自 **2025 年 1 月 1 日起**，系统将自动启用 **正式模式（Real）**，所有发票将以**实时方式上传至 AEAT**，实现全程监控与不可篡改。
+自 **2026 年 1 月 1 日起**，系统将自动启用 **正式模式（Real）**，所有发票将以**实时方式上传至 AEAT**，实现全程监控与不可篡改。
 
 
 ## 2. 系统合规能力
@@ -98,7 +98,7 @@ Solicítelo contactando con nuestro equipo de soporte.
 
 ## 4. Aviso de actualización
 
-Si aún utiliza una versión anterior no compatible, debe actualizar **antes del 1 de enero de 2025** para evitar posibles sanciones o invalidez fiscal.
+Si aún utiliza una versión anterior no compatible, debe actualizar **antes del 1 de enero de 2026** para evitar posibles sanciones o invalidez fiscal.
 
 
 ## 5. Soporte
