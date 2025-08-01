@@ -16,7 +16,7 @@ DENSEN INFORMATICA 中讯科技
 
 - 餐饮管理系统  
   软件名称：JoveRes2  
-  当前版本：Ver 385
+  当前版本：Ver 0.8.0
 
 这两款软件已于 **2025 年 7 月 25 日** 成功对接西班牙税务局（AEAT）VeriFactu 测试平台，符合所有合规性技术要求。
 
@@ -75,7 +75,7 @@ Nuestros sistemas adaptados:
 
 - Sistema de hostelería  
   Nombre: JoveRes2   
-  Versión: Ver 385
+  Versión: Ver 0.8.0
 
 Ambos sistemas completaron la conexión técnica con la AEAT el **25 de julio de 2025**, cumpliendo con todos los requisitos establecidos.
 
