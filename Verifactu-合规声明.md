@@ -1,4 +1,4 @@
-<img width="1080" height="1080" alt="d23ddf12d13de929d96ad29868f9320" src="https://github.com/user-attachments/assets/f0949095-ae76-469f-88f1-bc2c9aaab9d2" />
+
 📄 VERI*FACTU 合规声明
 公司名称：
 DENSEN INFORMATICA 中讯科技
