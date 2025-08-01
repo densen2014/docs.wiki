@@ -11,7 +11,7 @@ DENSEN INFORMATICA 中讯科技
 
 我司已完成以下两款软件的 VeriFactu 合规对接：
 
-- 百货收银系统  
+- 收银系统  
   软件名称：DENSEN TPV  
   当前版本：Ver 9.7.8
 
@@ -51,8 +51,8 @@ DENSEN INFORMATICA 中讯科技
 
 ## 5. 联系方式
 
-- 客服邮箱：soporte@denseninformatica.com  
-- 官网地址：[www.denseninformatica.com](http://www.denseninformatica.com)  
+- 客服微信：m91642330  
+- 官网地址：densen.es
 - 或联系您的销售顾问或技术代表
 
 ---
@@ -116,8 +116,8 @@ Si aún utiliza una versión anterior no compatible, debe actualizar **antes del
 
 ## 5. Soporte
 
-- Email: soporte@denseninformatica.com  
-- Web: [www.denseninformatica.com](http://www.denseninformatica.com)  
+- Email: m916423330@gmail.com  
+- Web: densen.es 
 - O contacte con su asesor comercial
 
 ---
