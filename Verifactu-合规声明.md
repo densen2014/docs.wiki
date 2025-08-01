@@ -3,7 +3,6 @@
 **公司名称：**  
 DENSEN INFORMATICA 中讯科技
 
----
 
 ## 1. 合规说明
 
@@ -23,7 +22,6 @@ DENSEN INFORMATICA 中讯科技
 
 自 **2025 年 1 月 1 日起**，系统将自动启用 **正式模式（Real）**，所有发票将以**实时方式上传至 AEAT**，实现全程监控与不可篡改。
 
----
 
 ## 2. 系统合规能力
 
@@ -33,7 +31,6 @@ DENSEN INFORMATICA 中讯科技
 - 发票附带二维码和“Factura verificable en la sede de la AEAT”标识  
 - 符合《通用税法》第 29.2.j 条关于数据完整性与保存义务的要求
 
----
 
 ## 3. 合规证明文件
 
@@ -41,13 +38,11 @@ DENSEN INFORMATICA 中讯科技
 
 如需获取合规文件，请联系我司客服。
 
----
 
 ## 4. 升级提醒
 
 如您仍在使用旧版本系统（不具备 VeriFactu 功能），请务必在 **2025 年 1 月 1 日之前完成升级**，避免因系统不合规而产生的风险或处罚。
 
----
 
 ## 5. 联系方式
 
@@ -55,12 +50,10 @@ DENSEN INFORMATICA 中讯科技
 - 官网地址：densen.es
 - 或联系您的销售顾问或技术代表
 
----
 
 **DENSEN INFORMATICA 中讯科技**  
 致力于为西班牙企业提供稳定、安全、合规的税务解决方案。
 
----
 
 ---
 
@@ -69,7 +62,6 @@ DENSEN INFORMATICA 中讯科技
 **Nombre de la empresa:**  
 DENSEN INFORMATICA 中讯科技
 
----
 
 ## 1. Cumplimiento del sistema
 
@@ -89,7 +81,6 @@ Ambos sistemas completaron la conexión técnica con la AEAT el **25 de julio de
 
 A partir del **1 de enero de 2025**, el sistema cambiará automáticamente al **modo Real**, con envío **en tiempo real** de todas las facturas a la Agencia Tributaria.
 
----
 
 ## 2. Capacidades del sistema
 
@@ -99,20 +90,16 @@ A partir del **1 de enero de 2025**, el sistema cambiará automáticamente al **
 - Código QR y leyenda “Factura verificable en la sede de la AEAT”  
 - Cumplimiento con el artículo 29.2.j) de la Ley General Tributaria
 
----
-
 ## 3. Certificado de conformidad
 
 Proporcionamos certificados oficiales para su uso ante inspecciones o auditorías.  
 Solicítelo contactando con nuestro equipo de soporte.
 
----
 
 ## 4. Aviso de actualización
 
 Si aún utiliza una versión anterior no compatible, debe actualizar **antes del 1 de enero de 2025** para evitar posibles sanciones o invalidez fiscal.
 
----
 
 ## 5. Soporte
 
@@ -120,7 +107,6 @@ Si aún utiliza una versión anterior no compatible, debe actualizar **antes del
 - Web: densen.es 
 - O contacte con su asesor comercial
 
----
 
 **DENSEN INFORMATICA 中讯科技**  
 Especialistas en soluciones fiscales seguras y conformes en España.
