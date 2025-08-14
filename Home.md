@@ -4,3 +4,5 @@
 -[第一步 如何开单,打印,退货,结算](https://github.com/densen2014/docs/wiki/TICKETBAI-%E7%AE%97%E8%B4%A6%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
 -[VERI*FACTU 合规声明](https://github.com/densen2014/docs/wiki/Verifactu-%E5%90%88%E8%A7%84%E5%A3%B0%E6%98%8E)
+
+-[价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/Verifactu-%E5%90%88%E8%A7%84%E5%A3%B0%E6%98%8E)
