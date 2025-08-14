@@ -6,3 +6,5 @@
 -[VERI*FACTU 合规声明](https://github.com/densen2014/docs/wiki/Verifactu-%E5%90%88%E8%A7%84%E5%A3%B0%E6%98%8E)
 
 -[价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
+
+-[JOVENRES2 餐饮系统](https://github.com/densen2014/docs/wiki/JovenRes%E9%A4%90%E9%A5%AE%E7%B3%BB%E7%BB%9F)
