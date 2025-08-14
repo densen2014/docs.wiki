@@ -8,11 +8,11 @@
 ![d97c0616a2b3ee630277da6ddf1590b](https://github.com/user-attachments/assets/3d0e2ae4-0c7f-4667-a145-b1bc32a42581)
 
 
-</details>
+
 
 #### 如何使用价格2 TERRAZA或者单个桌号
 
-<details>
+
 
 ![1d97ed58c2d6769e5da79dba153a039](https://github.com/user-attachments/assets/6e89bee0-6740-4e3b-987c-ca86c9710fd1)
 
@@ -23,7 +23,7 @@
 ![7e5d466f9248ac94ca0ea549edb3db2](https://github.com/user-attachments/assets/58acb098-eba3-47d7-9d9a-8a7f818784fe)
 
 
-</details>
+
 
 #### [键盘版] 餐馆常用设置
 
