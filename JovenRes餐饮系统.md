@@ -1,6 +1,5 @@
 #### 如何添加餐馆的类别和菜品
 
-<details>
 
 ![45cf2313fe39213e0481eb2ad6f9c42](https://github.com/user-attachments/assets/d07d1672-db76-41c7-866f-a95a92ea47da)
 ![0aa8d62de64c6849014a2109978fc85](https://github.com/user-attachments/assets/cc9d2f4a-31b9-4dbf-a9f8-670833c78916)
