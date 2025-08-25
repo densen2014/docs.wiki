@@ -7,6 +7,8 @@
 
 - [设置小票打印机和钱箱](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AE%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA%E5%92%8C%E9%92%B1%E7%AE%B1)
 
+- [设置A4大票打印机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AEA4%E5%A4%A7%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA)
+
 - [快速录入‐批量添加新商品](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
 
 - [快速录入‐批量添加新商品(Excel版)](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81(Excel%E7%89%88))
