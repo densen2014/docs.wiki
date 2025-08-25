@@ -7,6 +7,8 @@
 
 - [设置小票打印机和钱箱](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AE%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA%E5%92%8C%E9%92%B1%E7%AE%B1)
 
+- [快速录入‐通用功能介绍](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E9%80%9A%E7%94%A8%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
+
 - [商品列表导出Excel表格](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E5%AF%BC%E5%87%BAExcel%E8%A1%A8%E6%A0%BC)
 
 - [进货界面 导出商品的Excel表格](https://github.com/densen2014/docs/wiki/%E8%BF%9B%E8%B4%A7%E7%95%8C%E9%9D%A2-%E5%AF%BC%E5%87%BA%E5%95%86%E5%93%81%E7%9A%84Excel%E8%A1%A8%E6%A0%BC)
