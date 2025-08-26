@@ -32,6 +32,8 @@
 - [价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
 - [启用触摸屏模式](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%A7%A6%E6%91%B8%E5%B1%8F%E6%A8%A1%E5%BC%8F)
+
+- [开启数量使用小位数](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
 -----------------------------------------------------------------------------------
 Jovenres2 餐饮系统操作说明书
 - [JOVENRES2 餐饮系统](https://github.com/densen2014/docs/wiki/JovenRes%E9%A4%90%E9%A5%AE%E7%B3%BB%E7%BB%9F)
