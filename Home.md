@@ -27,7 +27,7 @@
 
 - [SMART添加 自动存入商品 没有录入过系统的商品](https://github.com/densen2014/docs/wiki/%E8%87%AA%E5%8A%A8%E5%AD%98%E5%85%A5%E5%95%86%E5%93%81-%E6%B2%A1%E6%9C%89%E5%BD%95%E5%85%A5%E8%BF%87%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%95%86%E5%93%81-%E8%87%AA%E5%8A%A8%E6%B7%BB%E5%8A%A0-SMART%E6%B7%BB%E5%8A%A0)
 
-- [查看单个商品的 进货 销售记录](https://github.com/densen2014/docs/wiki/%E6%9F%A5%E7%9C%8B%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E7%9A%84-%E8%BF%9B%E8%B4%A7-%E9%94%80%E5%94%AE%E8%AE%B0%E5%BD%95)
+- [查看单个商品的 进货和销售记录](https://github.com/densen2014/docs/wiki/%E6%9F%A5%E7%9C%8B%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E7%9A%84-%E8%BF%9B%E8%B4%A7-%E9%94%80%E5%94%AE%E8%AE%B0%E5%BD%95)
 
 - [价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
