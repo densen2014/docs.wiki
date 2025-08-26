@@ -48,6 +48,8 @@
 - [开启记录客户邮编功能](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%AE%B0%E5%BD%95%E5%AE%A2%E6%88%B7%E9%82%AE%E7%BC%96%E5%8A%9F%E8%83%BD)
 
 - [开启记录员工开单删除了商品](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E8%AE%B0%E5%BD%95%E5%91%98%E5%B7%A5%E5%BC%80%E5%8D%95%E5%88%A0%E9%99%A4%E4%BA%86%E5%95%86%E5%93%81)
+
+- [开启员工无法删除商品](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E5%91%98%E5%B7%A5%E6%97%A0%E6%B3%95%E5%88%A0%E9%99%A4%E5%95%86%E5%93%81)
 -----------------------------------------------------------------------------------
 Jovenres2 餐饮系统操作说明书
 - [JOVENRES2 餐饮系统](https://github.com/densen2014/docs/wiki/JovenRes%E9%A4%90%E9%A5%AE%E7%B3%BB%E7%BB%9F)
