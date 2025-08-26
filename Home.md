@@ -7,6 +7,8 @@
 
 - [销售‐开出A4发票格式 操作流程](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%87%BAA4%E5%8F%91%E7%A5%A8%E6%A0%BC%E5%BC%8F-%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B)
 
+- [销售‐开单 小票打印机发票格式 显示客户资料 操作流程](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95-%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA%E5%BC%80%E5%8F%91%E7%A5%A8-%E6%98%BE%E7%A4%BA%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99)
+
 - [切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
 
 - [修改公司的打印信息](https://github.com/densen2014/docs/wiki/%E4%BF%AE%E6%94%B9%E5%85%AC%E5%8F%B8%E7%9A%84%E6%89%93%E5%8D%B0%E4%BF%A1%E6%81%AF)
