@@ -36,6 +36,8 @@
 - [开启数量使用小位数](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
 
 - [开启折扣使用小位数](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E6%8A%98%E6%89%A3%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
+
+- [开启记录客户邮编功能](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%AE%B0%E5%BD%95%E5%AE%A2%E6%88%B7%E9%82%AE%E7%BC%96%E5%8A%9F%E8%83%BD)
 -----------------------------------------------------------------------------------
 Jovenres2 餐饮系统操作说明书
 - [JOVENRES2 餐饮系统](https://github.com/densen2014/docs/wiki/JovenRes%E9%A4%90%E9%A5%AE%E7%B3%BB%E7%BB%9F)
