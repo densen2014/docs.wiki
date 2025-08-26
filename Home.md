@@ -19,6 +19,8 @@
 
 - [登陆账号‐添加,修改密码,权限分配,隐藏](https://github.com/densen2014/docs/wiki/%E7%99%BB%E9%99%86%E8%B4%A6%E5%8F%B7%E2%80%90%E6%B7%BB%E5%8A%A0,%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81,%E6%9D%83%E9%99%90%E5%88%86%E9%85%8D,%E9%9A%90%E8%97%8F)
 
+- [添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
+
 - [单个添加新商品](https://github.com/densen2014/docs/wiki/%E5%8D%95%E4%B8%AA%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
 
 - [快速录入‐批量添加新商品](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
