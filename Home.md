@@ -13,6 +13,8 @@
 
 - [销售‐挂单‐调单操作](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%8C%82%E5%8D%95%E2%80%90%E8%B0%83%E5%8D%95%E6%93%8D%E4%BD%9C)
 
+- [销售‐开单商品打折扣](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%95%86%E5%93%81%E6%89%93%E6%8A%98%E6%89%A3)
+
 - [销售‐启用客户价格追踪](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%90%AF%E7%94%A8%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E8%BF%BD%E8%B8%AA)
 
 - [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
