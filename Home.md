@@ -19,6 +19,8 @@
 
 - [销售‐开单界面弹出钱箱F11](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E5%BC%B9%E5%87%BA%E9%92%B1%E7%AE%B1F11)
 
+- [销售‐开单选择计税模式和附加税5.2%](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%80%89%E6%8B%A9%E8%AE%A1%E7%A8%8E%E6%A8%A1%E5%BC%8F%E5%92%8C%E9%99%84%E5%8A%A0%E7%A8%8E5.2%25)
+
 - [销售‐打印礼品单给客户(小票样式)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%89%93%E5%8D%B0%E7%A4%BC%E5%93%81%E5%8D%95%E7%BB%99%E5%AE%A2%E6%88%B7(%E5%B0%8F%E7%A5%A8%E6%A0%B7%E5%BC%8F))
 
 - [销售‐启用客户价格追踪](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%90%AF%E7%94%A8%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E8%BF%BD%E8%B8%AA)
