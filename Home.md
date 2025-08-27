@@ -47,7 +47,7 @@
 
 - [通用设置-登陆账号‐添加,修改密码,权限分配,隐藏](https://github.com/densen2014/docs/wiki/%E7%99%BB%E9%99%86%E8%B4%A6%E5%8F%B7%E2%80%90%E6%B7%BB%E5%8A%A0,%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81,%E6%9D%83%E9%99%90%E5%88%86%E9%85%8D,%E9%9A%90%E8%97%8F)
 
-- [通用设置‐开单界面输入框显示大字体](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E8%BE%93%E5%85%A5%E6%A1%86%E6%98%BE%E7%A4%BA%E5%A4%A7%E5%AD%97%E4%BD%93)
+
 
 - [商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
@@ -82,6 +82,8 @@
 - [功能性-开启记录员工开单删除了商品](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E8%AE%B0%E5%BD%95%E5%91%98%E5%B7%A5%E5%BC%80%E5%8D%95%E5%88%A0%E9%99%A4%E4%BA%86%E5%95%86%E5%93%81)
 
 - [功能性-开启员工无法删除商品](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E5%91%98%E5%B7%A5%E6%97%A0%E6%B3%95%E5%88%A0%E9%99%A4%E5%95%86%E5%93%81)
+
+- [功能性‐开单界面输入框显示大字体](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E8%BE%93%E5%85%A5%E6%A1%86%E6%98%BE%E7%A4%BA%E5%A4%A7%E5%AD%97%E4%BD%93)
 
 --------------------------------------------------------
 视频类介绍
