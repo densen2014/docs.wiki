@@ -82,3 +82,8 @@ Jovenres2 餐饮系统操作说明书
 -----------------------------------------------------------------------------------
 API接口
 - [开放平台API对接](https://github.com/densen2014/docs/wiki/%E5%BC%80%E6%94%BE%E5%B9%B3%E5%8F%B0API)
+
+-------------------------------
+其他问题可以联系我们的客服微信
+
+![8bde487ae3a3f9801eb2e90087bd0d5](https://github.com/user-attachments/assets/57fa2956-d5e8-4e1e-bf5e-e444779cb861)
