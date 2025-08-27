@@ -17,6 +17,8 @@
 
 - [销售‐挂单‐调单操作](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%8C%82%E5%8D%95%E2%80%90%E8%B0%83%E5%8D%95%E6%93%8D%E4%BD%9C)
 
+ -[销售‐开单输入临时价格商品](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E4%B8%B4%E6%97%B6%E4%BB%B7%E6%A0%BC%E5%95%86%E5%93%81)
+
 - [销售‐开单商品打折扣](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%95%86%E5%93%81%E6%89%93%E6%8A%98%E6%89%A3)
 
 - [销售‐单据更改销售员](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%8D%95%E6%8D%AE%E6%9B%B4%E6%94%B9%E9%94%80%E5%94%AE%E5%91%98)
