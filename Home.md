@@ -108,8 +108,9 @@ API接口
 -------------------------------------------------------
 电子发票声明和介绍
 
-- [TICKETBAI](https://github.com/densen2014/docs/wiki/TicketBAI)
+- [TICKETBAI 税务局认证](https://github.com/densen2014/docs/wiki/TicketBAI)
 
+- [Verifactu 合规声明](https://github.com/densen2014/docs/wiki/Verifactu-%E5%90%88%E8%A7%84%E5%A3%B0%E6%98%8E)
 -------------------------------
 其他问题可以联系我们的客服微信
 
