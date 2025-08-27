@@ -62,6 +62,8 @@
 
 - [功能性‐A4页面扫码下载excel和PDF](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90A4%E9%A1%B5%E9%9D%A2%E6%89%AB%E7%A0%81%E4%B8%8B%E8%BD%BDexcel%E5%92%8CPDF)
 
+- [设备‐客户价格查询机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E5%A4%87%E2%80%90%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E6%9F%A5%E8%AF%A2%E6%9C%BA)
+
 -----------------------------------------------------------------------------------
 Jovenres2 餐饮系统操作说明书
 - [JOVENRES2 餐饮系统](https://github.com/densen2014/docs/wiki/JovenRes%E9%A4%90%E9%A5%AE%E7%B3%BB%E7%BB%9F)
