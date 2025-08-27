@@ -105,6 +105,11 @@ Jovenres2 餐饮系统操作说明书
 API接口
 - [开放平台API对接](https://github.com/densen2014/docs/wiki/%E5%BC%80%E6%94%BE%E5%B9%B3%E5%8F%B0API)
 
+-------------------------------------------------------
+电子发票声明和介绍
+
+- [TICKETBAI](https://github.com/densen2014/docs/wiki/TicketBAI)
+
 -------------------------------
 其他问题可以联系我们的客服微信
 
