@@ -62,6 +62,8 @@
 
 - [功能性‐A4页面扫码下载excel和PDF](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90A4%E9%A1%B5%E9%9D%A2%E6%89%AB%E7%A0%81%E4%B8%8B%E8%BD%BDexcel%E5%92%8CPDF)
 
+- [功能性‐对接银行刷卡机](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E5%AF%B9%E6%8E%A5%E9%93%B6%E8%A1%8C%E5%88%B7%E5%8D%A1%E6%9C%BA)
+
 - [设备‐客户价格查询机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E5%A4%87%E2%80%90%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E6%9F%A5%E8%AF%A2%E6%9C%BA)
 
 -----------------------------------------------------------------------------------
