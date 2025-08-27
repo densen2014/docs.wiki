@@ -68,6 +68,8 @@
 
 - [设备‐电子秤自动读取公斤数](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E5%A4%87%E2%80%90%E7%94%B5%E5%AD%90%E7%A7%A4%E8%87%AA%E5%8A%A8%E8%AF%BB%E5%8F%96%E5%85%AC%E6%96%A4%E6%95%B0)
 
+- [设备‐CASHDRO自动收款机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E5%A4%87%E2%80%90CASHDRO%E8%87%AA%E5%8A%A8%E6%94%B6%E6%AC%BE%E6%9C%BA)
+
 -----------------------------------------------------------------------------------
 Jovenres2 餐饮系统操作说明书
 - [JOVENRES2 餐饮系统](https://github.com/densen2014/docs/wiki/JovenRes%E9%A4%90%E9%A5%AE%E7%B3%BB%E7%BB%9F)
