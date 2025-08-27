@@ -66,6 +66,8 @@
 
 - [设备‐客户价格查询机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E5%A4%87%E2%80%90%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E6%9F%A5%E8%AF%A2%E6%9C%BA)
 
+- [设备‐电子秤自动读取公斤数](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E5%A4%87%E2%80%90%E7%94%B5%E5%AD%90%E7%A7%A4%E8%87%AA%E5%8A%A8%E8%AF%BB%E5%8F%96%E5%85%AC%E6%96%A4%E6%95%B0)
+
 -----------------------------------------------------------------------------------
 Jovenres2 餐饮系统操作说明书
 - [JOVENRES2 餐饮系统](https://github.com/densen2014/docs/wiki/JovenRes%E9%A4%90%E9%A5%AE%E7%B3%BB%E7%BB%9F)
