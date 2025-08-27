@@ -33,6 +33,8 @@
 
 - [销售‐开单使用价格2 或者其他价格](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E4%BD%BF%E7%94%A8%E4%BB%B7%E6%A0%BC2-%E6%88%96%E8%80%85%E5%85%B6%E4%BB%96%E4%BB%B7%E6%A0%BC)
 
+- [销售‐开欠款的单据 后续再付款和查询](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E6%AC%A0%E6%AC%BE%E7%9A%84%E5%8D%95%E6%8D%AE-%E5%90%8E%E7%BB%AD%E5%86%8D%E4%BB%98%E6%AC%BE%E5%92%8C%E6%9F%A5%E8%AF%A2)
+
 - [销售‐核对开单数量进行对货](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%A0%B8%E5%AF%B9%E5%BC%80%E5%8D%95%E6%95%B0%E9%87%8F%E8%BF%9B%E8%A1%8C%E5%AF%B9%E8%B4%A7)
 
 - [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
