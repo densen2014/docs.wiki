@@ -1,7 +1,7 @@
 中讯TPV2025 操作说明书
 
 
-- [TICKETBAI 第一步 如何开单,打印,退货,结算](https://github.com/densen2014/docs/wiki/TICKETBAI-%E7%AE%97%E8%B4%A6%E8%AF%B4%E6%98%8E%E4%B9%A6)
+- [TICKETBAI-第一步 如何开单,打印,退货,结算](https://github.com/densen2014/docs/wiki/TICKETBAI-%E7%AE%97%E8%B4%A6%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
 - [销售‐开单流程(基础版)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E6%B5%81%E7%A8%8B(%E5%9F%BA%E7%A1%80%E7%89%88))
 
