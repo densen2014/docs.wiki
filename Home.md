@@ -45,7 +45,7 @@
 
 - [功能性-启用触摸屏模式](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%A7%A6%E6%91%B8%E5%B1%8F%E6%A8%A1%E5%BC%8F)
 
-- [批量导出PDF单据或者打印‐分类统计](https://github.com/densen2014/docs/wiki/%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BAPDF%E5%8D%95%E6%8D%AE%E6%88%96%E8%80%85%E6%89%93%E5%8D%B0%E2%80%90%E5%88%86%E7%B1%BB%E7%BB%9F%E8%AE%A1)
+- [报表-批量导出PDF单据或者打印‐分类统计](https://github.com/densen2014/docs/wiki/%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BAPDF%E5%8D%95%E6%8D%AE%E6%88%96%E8%80%85%E6%89%93%E5%8D%B0%E2%80%90%E5%88%86%E7%B1%BB%E7%BB%9F%E8%AE%A1)
 
 - [功能性-开启数量使用小位数](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
 
