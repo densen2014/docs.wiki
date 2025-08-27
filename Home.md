@@ -13,49 +13,49 @@
 
 - [销售‐启用客户价格追踪](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%90%AF%E7%94%A8%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E8%BF%BD%E8%B8%AA)
 
-- [切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
+- [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
 
-- [修改公司的打印信息](https://github.com/densen2014/docs/wiki/%E4%BF%AE%E6%94%B9%E5%85%AC%E5%8F%B8%E7%9A%84%E6%89%93%E5%8D%B0%E4%BF%A1%E6%81%AF)
+- [通用设置-修改公司的打印信息](https://github.com/densen2014/docs/wiki/%E4%BF%AE%E6%94%B9%E5%85%AC%E5%8F%B8%E7%9A%84%E6%89%93%E5%8D%B0%E4%BF%A1%E6%81%AF)
 
-- [设置小票打印机和钱箱](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AE%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA%E5%92%8C%E9%92%B1%E7%AE%B1)
+- [通用设置-设置小票打印机和钱箱](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AE%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA%E5%92%8C%E9%92%B1%E7%AE%B1)
 
-- [设置A4大票打印机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AEA4%E5%A4%A7%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA)
+- [通用设置-设置A4大票打印机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AEA4%E5%A4%A7%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA)
 
-- [登陆账号‐添加,修改密码,权限分配,隐藏](https://github.com/densen2014/docs/wiki/%E7%99%BB%E9%99%86%E8%B4%A6%E5%8F%B7%E2%80%90%E6%B7%BB%E5%8A%A0,%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81,%E6%9D%83%E9%99%90%E5%88%86%E9%85%8D,%E9%9A%90%E8%97%8F)
+- [通用设置-登陆账号‐添加,修改密码,权限分配,隐藏](https://github.com/densen2014/docs/wiki/%E7%99%BB%E9%99%86%E8%B4%A6%E5%8F%B7%E2%80%90%E6%B7%BB%E5%8A%A0,%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81,%E6%9D%83%E9%99%90%E5%88%86%E9%85%8D,%E9%9A%90%E8%97%8F)
 
-- [添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
+- [商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
-- [单个添加新商品](https://github.com/densen2014/docs/wiki/%E5%8D%95%E4%B8%AA%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
+- [商品-单个添加新商品](https://github.com/densen2014/docs/wiki/%E5%8D%95%E4%B8%AA%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
 
-- [快速录入‐批量添加新商品](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
+- [商品-快速录入‐批量添加新商品](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
 
-- [快速录入‐批量添加新商品(Excel版)](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81(Excel%E7%89%88))
+- [商品-快速录入‐批量添加新商品(Excel版)](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81(Excel%E7%89%88))
 
-- [快速录入‐通用功能介绍](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E9%80%9A%E7%94%A8%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
+- [商品-快速录入‐通用功能介绍](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E9%80%9A%E7%94%A8%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
 
-- [商品列表导出Excel表格](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E5%AF%BC%E5%87%BAExcel%E8%A1%A8%E6%A0%BC)
+- [商品-商品列表导出Excel表格](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E5%AF%BC%E5%87%BAExcel%E8%A1%A8%E6%A0%BC)
 
-- [进货界面 导出商品的Excel表格](https://github.com/densen2014/docs/wiki/%E8%BF%9B%E8%B4%A7%E7%95%8C%E9%9D%A2-%E5%AF%BC%E5%87%BA%E5%95%86%E5%93%81%E7%9A%84Excel%E8%A1%A8%E6%A0%BC)
+- [商品-进货界面 导出商品的Excel表格](https://github.com/densen2014/docs/wiki/%E8%BF%9B%E8%B4%A7%E7%95%8C%E9%9D%A2-%E5%AF%BC%E5%87%BA%E5%95%86%E5%93%81%E7%9A%84Excel%E8%A1%A8%E6%A0%BC)
 
-- [SMART添加 自动存入商品 没有录入过系统的商品](https://github.com/densen2014/docs/wiki/%E8%87%AA%E5%8A%A8%E5%AD%98%E5%85%A5%E5%95%86%E5%93%81-%E6%B2%A1%E6%9C%89%E5%BD%95%E5%85%A5%E8%BF%87%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%95%86%E5%93%81-%E8%87%AA%E5%8A%A8%E6%B7%BB%E5%8A%A0-SMART%E6%B7%BB%E5%8A%A0)
+- [商品-SMART添加 自动存入商品 没有录入过系统的商品](https://github.com/densen2014/docs/wiki/%E8%87%AA%E5%8A%A8%E5%AD%98%E5%85%A5%E5%95%86%E5%93%81-%E6%B2%A1%E6%9C%89%E5%BD%95%E5%85%A5%E8%BF%87%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%95%86%E5%93%81-%E8%87%AA%E5%8A%A8%E6%B7%BB%E5%8A%A0-SMART%E6%B7%BB%E5%8A%A0)
 
-- [查看单个商品的 进货和销售记录](https://github.com/densen2014/docs/wiki/%E6%9F%A5%E7%9C%8B%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E7%9A%84-%E8%BF%9B%E8%B4%A7-%E9%94%80%E5%94%AE%E8%AE%B0%E5%BD%95)
+- [商品-查看单个商品的 进货和销售记录](https://github.com/densen2014/docs/wiki/%E6%9F%A5%E7%9C%8B%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E7%9A%84-%E8%BF%9B%E8%B4%A7-%E9%94%80%E5%94%AE%E8%AE%B0%E5%BD%95)
 
-- [价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
+- [商品-价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
-- [启用触摸屏模式](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%A7%A6%E6%91%B8%E5%B1%8F%E6%A8%A1%E5%BC%8F)
+- [功能性-启用触摸屏模式](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%A7%A6%E6%91%B8%E5%B1%8F%E6%A8%A1%E5%BC%8F)
 
 - [批量导出PDF单据或者打印‐分类统计](https://github.com/densen2014/docs/wiki/%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BAPDF%E5%8D%95%E6%8D%AE%E6%88%96%E8%80%85%E6%89%93%E5%8D%B0%E2%80%90%E5%88%86%E7%B1%BB%E7%BB%9F%E8%AE%A1)
 
-- [开启数量使用小位数](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
+- [功能性-开启数量使用小位数](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
 
-- [开启折扣使用小位数](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E6%8A%98%E6%89%A3%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
+- [功能性-开启折扣使用小位数](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E6%8A%98%E6%89%A3%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
 
-- [开启记录客户邮编功能](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%AE%B0%E5%BD%95%E5%AE%A2%E6%88%B7%E9%82%AE%E7%BC%96%E5%8A%9F%E8%83%BD)
+- [功能性-开启记录客户邮编功能](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%AE%B0%E5%BD%95%E5%AE%A2%E6%88%B7%E9%82%AE%E7%BC%96%E5%8A%9F%E8%83%BD)
 
-- [开启记录员工开单删除了商品](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E8%AE%B0%E5%BD%95%E5%91%98%E5%B7%A5%E5%BC%80%E5%8D%95%E5%88%A0%E9%99%A4%E4%BA%86%E5%95%86%E5%93%81)
+- [功能性-开启记录员工开单删除了商品](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E8%AE%B0%E5%BD%95%E5%91%98%E5%B7%A5%E5%BC%80%E5%8D%95%E5%88%A0%E9%99%A4%E4%BA%86%E5%95%86%E5%93%81)
 
-- [开启员工无法删除商品](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E5%91%98%E5%B7%A5%E6%97%A0%E6%B3%95%E5%88%A0%E9%99%A4%E5%95%86%E5%93%81)
+- [功能性-开启员工无法删除商品](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E5%91%98%E5%B7%A5%E6%97%A0%E6%B3%95%E5%88%A0%E9%99%A4%E5%95%86%E5%93%81)
 -----------------------------------------------------------------------------------
 Jovenres2 餐饮系统操作说明书
 - [JOVENRES2 餐饮系统](https://github.com/densen2014/docs/wiki/JovenRes%E9%A4%90%E9%A5%AE%E7%B3%BB%E7%BB%9F)
