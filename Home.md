@@ -33,6 +33,8 @@
 
 - [销售‐输入停留在数量,价格,折扣 不打勾会往下一行](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E8%BE%93%E5%85%A5%E5%81%9C%E7%95%99%E5%9C%A8%E6%95%B0%E9%87%8F,%E4%BB%B7%E6%A0%BC,%E6%8A%98%E6%89%A3-%E4%B8%8D%E6%89%93%E5%8B%BE%E4%BC%9A%E5%BE%80%E4%B8%8B%E4%B8%80%E8%A1%8C)
 
+- [销售‐开单页面显示商品打折后的价格](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%A1%B5%E9%9D%A2%E6%98%BE%E7%A4%BA%E5%95%86%E5%93%81%E6%89%93%E6%8A%98%E5%90%8E%E7%9A%84%E4%BB%B7%E6%A0%BC)
+
 - [销售‐开单添加备注信息](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E6%B7%BB%E5%8A%A0%E5%A4%87%E6%B3%A8%E4%BF%A1%E6%81%AF)
 
 - [销售‐启用客户价格追踪](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%90%AF%E7%94%A8%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E8%BF%BD%E8%B8%AA)
