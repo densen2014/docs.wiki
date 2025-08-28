@@ -29,6 +29,8 @@
 
 - [销售‐打印礼品单给客户(小票样式)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%89%93%E5%8D%B0%E7%A4%BC%E5%93%81%E5%8D%95%E7%BB%99%E5%AE%A2%E6%88%B7(%E5%B0%8F%E7%A5%A8%E6%A0%B7%E5%BC%8F))
 
+- [销售‐开单页面显示行号](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%A1%B5%E9%9D%A2%E6%98%BE%E7%A4%BA%E8%A1%8C%E5%8F%B7)
+
 - [销售‐开单添加备注信息](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E6%B7%BB%E5%8A%A0%E5%A4%87%E6%B3%A8%E4%BF%A1%E6%81%AF)
 
 - [销售‐启用客户价格追踪](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%90%AF%E7%94%A8%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E8%BF%BD%E8%B8%AA)
