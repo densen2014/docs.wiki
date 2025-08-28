@@ -45,17 +45,9 @@
 
 - [销售‐核对开单数量进行对货](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%A0%B8%E5%AF%B9%E5%BC%80%E5%8D%95%E6%95%B0%E9%87%8F%E8%BF%9B%E8%A1%8C%E5%AF%B9%E8%B4%A7)
 
-- [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
+- [报表‐日报表 查询,打印,总结](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%97%A5%E6%8A%A5%E8%A1%A8-%E6%9F%A5%E8%AF%A2,%E6%89%93%E5%8D%B0,%E6%80%BB%E7%BB%93)
 
-- [通用设置-修改公司的打印信息](https://github.com/densen2014/docs/wiki/%E4%BF%AE%E6%94%B9%E5%85%AC%E5%8F%B8%E7%9A%84%E6%89%93%E5%8D%B0%E4%BF%A1%E6%81%AF)
-
-- [通用设置-设置小票打印机和钱箱](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AE%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA%E5%92%8C%E9%92%B1%E7%AE%B1)
-
-- [通用设置-设置A4大票打印机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AEA4%E5%A4%A7%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA)
-
-- [通用设置-登陆账号‐添加,修改密码,权限分配,隐藏](https://github.com/densen2014/docs/wiki/%E7%99%BB%E9%99%86%E8%B4%A6%E5%8F%B7%E2%80%90%E6%B7%BB%E5%8A%A0,%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81,%E6%9D%83%E9%99%90%E5%88%86%E9%85%8D,%E9%9A%90%E8%97%8F)
-
-
+- [报表-批量导出PDF单据或者打印‐分类统计](https://github.com/densen2014/docs/wiki/%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BAPDF%E5%8D%95%E6%8D%AE%E6%88%96%E8%80%85%E6%89%93%E5%8D%B0%E2%80%90%E5%88%86%E7%B1%BB%E7%BB%9F%E8%AE%A1)
 
 - [商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
@@ -77,9 +69,17 @@
 
 - [商品-价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
-- [功能性-启用触摸屏模式](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%A7%A6%E6%91%B8%E5%B1%8F%E6%A8%A1%E5%BC%8F)
+- [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
 
-- [报表-批量导出PDF单据或者打印‐分类统计](https://github.com/densen2014/docs/wiki/%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BAPDF%E5%8D%95%E6%8D%AE%E6%88%96%E8%80%85%E6%89%93%E5%8D%B0%E2%80%90%E5%88%86%E7%B1%BB%E7%BB%9F%E8%AE%A1)
+- [通用设置-修改公司的打印信息](https://github.com/densen2014/docs/wiki/%E4%BF%AE%E6%94%B9%E5%85%AC%E5%8F%B8%E7%9A%84%E6%89%93%E5%8D%B0%E4%BF%A1%E6%81%AF)
+
+- [通用设置-设置小票打印机和钱箱](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AE%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA%E5%92%8C%E9%92%B1%E7%AE%B1)
+
+- [通用设置-设置A4大票打印机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AEA4%E5%A4%A7%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA)
+
+- [通用设置-登陆账号‐添加,修改密码,权限分配,隐藏](https://github.com/densen2014/docs/wiki/%E7%99%BB%E9%99%86%E8%B4%A6%E5%8F%B7%E2%80%90%E6%B7%BB%E5%8A%A0,%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81,%E6%9D%83%E9%99%90%E5%88%86%E9%85%8D,%E9%9A%90%E8%97%8F)
+
+- [功能性-启用触摸屏模式](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%A7%A6%E6%91%B8%E5%B1%8F%E6%A8%A1%E5%BC%8F)
 
 - [功能性-开启数量使用小位数](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
 
