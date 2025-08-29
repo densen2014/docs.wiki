@@ -45,10 +45,6 @@
 
 - [销售‐核对开单数量进行对货](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%A0%B8%E5%AF%B9%E5%BC%80%E5%8D%95%E6%95%B0%E9%87%8F%E8%BF%9B%E8%A1%8C%E5%AF%B9%E8%B4%A7)
 
-- [报表‐日报表 查询,打印,总结](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%97%A5%E6%8A%A5%E8%A1%A8-%E6%9F%A5%E8%AF%A2,%E6%89%93%E5%8D%B0,%E6%80%BB%E7%BB%93)
-
-- [报表-批量导出PDF单据或者打印‐分类统计](https://github.com/densen2014/docs/wiki/%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BAPDF%E5%8D%95%E6%8D%AE%E6%88%96%E8%80%85%E6%89%93%E5%8D%B0%E2%80%90%E5%88%86%E7%B1%BB%E7%BB%9F%E8%AE%A1)
-
 - [商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
 - [商品-单个添加新商品](https://github.com/densen2014/docs/wiki/%E5%8D%95%E4%B8%AA%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
@@ -68,6 +64,12 @@
 - [商品-查看单个商品的 进货和销售记录](https://github.com/densen2014/docs/wiki/%E6%9F%A5%E7%9C%8B%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E7%9A%84-%E8%BF%9B%E8%B4%A7-%E9%94%80%E5%94%AE%E8%AE%B0%E5%BD%95)
 
 - [商品-价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
+
+- [报表‐日报表 查询,打印,总结](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%97%A5%E6%8A%A5%E8%A1%A8-%E6%9F%A5%E8%AF%A2,%E6%89%93%E5%8D%B0,%E6%80%BB%E7%BB%93)
+
+- [报表-批量导出PDF单据或者打印‐分类统计](https://github.com/densen2014/docs/wiki/%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BAPDF%E5%8D%95%E6%8D%AE%E6%88%96%E8%80%85%E6%89%93%E5%8D%B0%E2%80%90%E5%88%86%E7%B1%BB%E7%BB%9F%E8%AE%A1)
+
+- [报表‐月报表 查询,打印(https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%9C%88%E6%8A%A5%E8%A1%A8-%E6%9F%A5%E8%AF%A2,%E6%89%93%E5%8D%B0)
 
 - [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
 
