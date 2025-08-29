@@ -69,6 +69,8 @@
 
 - [报表‐月报表 查询,打印](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%9C%88%E6%8A%A5%E8%A1%A8-%E6%9F%A5%E8%AF%A2,%E6%89%93%E5%8D%B0)
 
+- [报表‐月报表显示客户的税号信息](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%9C%88%E6%8A%A5%E8%A1%A8%E6%98%BE%E7%A4%BA%E5%AE%A2%E6%88%B7%E7%9A%84%E7%A8%8E%E5%8F%B7%E4%BF%A1%E6%81%AF)
+
 - [报表-批量导出PDF单据或者打印‐分类统计](https://github.com/densen2014/docs/wiki/%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BAPDF%E5%8D%95%E6%8D%AE%E6%88%96%E8%80%85%E6%89%93%E5%8D%B0%E2%80%90%E5%88%86%E7%B1%BB%E7%BB%9F%E8%AE%A1)
 
 - [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
