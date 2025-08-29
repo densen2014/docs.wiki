@@ -79,6 +79,8 @@
 
 - [报表‐经营记录 查看日期段的单据或者单个客户的所有单据](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E7%BB%8F%E8%90%A5%E8%AE%B0%E5%BD%95-%E6%9F%A5%E7%9C%8B%E6%97%A5%E6%9C%9F%E6%AE%B5%E7%9A%84%E5%8D%95%E6%8D%AE%E6%88%96%E8%80%85%E5%8D%95%E4%B8%AA%E5%AE%A2%E6%88%B7%E7%9A%84%E6%89%80%E6%9C%89%E5%8D%95%E6%8D%AE)
 
+- [报表‐报表中心](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%8A%A5%E8%A1%A8%E4%B8%AD%E5%BF%83)
+
 - [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
 
 - [通用设置-修改公司的打印信息](https://github.com/densen2014/docs/wiki/%E4%BF%AE%E6%94%B9%E5%85%AC%E5%8F%B8%E7%9A%84%E6%89%93%E5%8D%B0%E4%BF%A1%E6%81%AF)
