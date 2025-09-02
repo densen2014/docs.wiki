@@ -67,6 +67,8 @@
 
 - [商品-进货界面 导出商品的Excel表格](https://github.com/densen2014/docs/wiki/%E8%BF%9B%E8%B4%A7%E7%95%8C%E9%9D%A2-%E5%AF%BC%E5%87%BA%E5%95%86%E5%93%81%E7%9A%84Excel%E8%A1%A8%E6%A0%BC)
 
+- [商品‐进货入库是否更新进货价模式选择](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E8%BF%9B%E8%B4%A7%E5%85%A5%E5%BA%93%E6%98%AF%E5%90%A6%E6%9B%B4%E6%96%B0%E8%BF%9B%E8%B4%A7%E4%BB%B7%E6%A8%A1%E5%BC%8F%E9%80%89%E6%8B%A9)
+
 - [商品-SMART添加 自动存入商品 没有录入过系统的商品](https://github.com/densen2014/docs/wiki/%E8%87%AA%E5%8A%A8%E5%AD%98%E5%85%A5%E5%95%86%E5%93%81-%E6%B2%A1%E6%9C%89%E5%BD%95%E5%85%A5%E8%BF%87%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%95%86%E5%93%81-%E8%87%AA%E5%8A%A8%E6%B7%BB%E5%8A%A0-SMART%E6%B7%BB%E5%8A%A0)
 
 - [商品-查看单个商品的 进货和销售记录](https://github.com/densen2014/docs/wiki/%E6%9F%A5%E7%9C%8B%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E7%9A%84-%E8%BF%9B%E8%B4%A7-%E9%94%80%E5%94%AE%E8%AE%B0%E5%BD%95)
