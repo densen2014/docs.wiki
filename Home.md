@@ -105,6 +105,8 @@
 
 - [通用设置-登陆账号‐添加,修改密码,权限分配,隐藏](https://github.com/densen2014/docs/wiki/%E7%99%BB%E9%99%86%E8%B4%A6%E5%8F%B7%E2%80%90%E6%B7%BB%E5%8A%A0,%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81,%E6%9D%83%E9%99%90%E5%88%86%E9%85%8D,%E9%9A%90%E8%97%8F)
 
+- [通用设置‐结算单据后自动导出PDF和Excel](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E7%BB%93%E7%AE%97%E5%8D%95%E6%8D%AE%E5%90%8E%E8%87%AA%E5%8A%A8%E5%AF%BC%E5%87%BAPDF%E5%92%8CExcel)
+
 - [功能性-启用触摸屏模式](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%A7%A6%E6%91%B8%E5%B1%8F%E6%A8%A1%E5%BC%8F)
 
 - [功能性-开启数量使用小位数](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
