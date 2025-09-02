@@ -1,6 +1,6 @@
 中讯TPV2025 操作说明书
 
-
+**销售开单**
 - [TICKETBAI-第一步 如何开单,打印,退货,结算](https://github.com/densen2014/docs/wiki/TICKETBAI-%E7%AE%97%E8%B4%A6%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
 - [销售‐开单流程(基础版)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E6%B5%81%E7%A8%8B(%E5%9F%BA%E7%A1%80%E7%89%88))
@@ -45,6 +45,7 @@
 
 - [销售‐核对开单数量进行对货](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%A0%B8%E5%AF%B9%E5%BC%80%E5%8D%95%E6%95%B0%E9%87%8F%E8%BF%9B%E8%A1%8C%E5%AF%B9%E8%B4%A7)
 
+**商品**
 - [商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
 - [商品-单个添加新商品](https://github.com/densen2014/docs/wiki/%E5%8D%95%E4%B8%AA%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
@@ -75,8 +76,10 @@
 
 - [商品-价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
+**客户**
 - [客户‐客户列表打开更多显示列](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E5%88%97%E8%A1%A8%E6%89%93%E5%BC%80%E6%9B%B4%E5%A4%9A%E6%98%BE%E7%A4%BA%E5%88%97)
 
+**报表**
 - [报表‐日报表 查询,打印,总结](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%97%A5%E6%8A%A5%E8%A1%A8-%E6%9F%A5%E8%AF%A2,%E6%89%93%E5%8D%B0,%E6%80%BB%E7%BB%93)
 
 - [报表‐月报表 查询,打印](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%9C%88%E6%8A%A5%E8%A1%A8-%E6%9F%A5%E8%AF%A2,%E6%89%93%E5%8D%B0)
