@@ -1,0 +1,10 @@
+
+<img width="1037" height="355" alt="7dac3d43446e8abb89c96e8ebecf260" src="https://github.com/user-attachments/assets/d5cd1894-1c49-43bf-a92b-5ed26afd81cb" />
+
+<img width="1083" height="692" alt="04397bc95777b3d302d18e898b03fd4" src="https://github.com/user-attachments/assets/ecb03617-8657-49f2-9de8-c44645bab33c" />
+
+
+
+* '''不计算'''：保留原有进货价，不做变动  
+* '''加权平均'''：根据入库数量计算加权平均进货价  
+* '''最后一次入库成本价'''：进货价更新为最近一次入库的进货价
