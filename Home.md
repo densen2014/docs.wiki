@@ -99,6 +99,8 @@
 
 - [通用设置-设置小票打印机和钱箱](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AE%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA%E5%92%8C%E9%92%B1%E7%AE%B1)
 
+- [通用设置‐修改系统的颜色显示](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E4%BF%AE%E6%94%B9%E7%B3%BB%E7%BB%9F%E7%9A%84%E9%A2%9C%E8%89%B2%E6%98%BE%E7%A4%BA)
+
 - [通用设置-设置A4大票打印机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E7%BD%AEA4%E5%A4%A7%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA)
 
 - [通用设置-登陆账号‐添加,修改密码,权限分配,隐藏](https://github.com/densen2014/docs/wiki/%E7%99%BB%E9%99%86%E8%B4%A6%E5%8F%B7%E2%80%90%E6%B7%BB%E5%8A%A0,%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81,%E6%9D%83%E9%99%90%E5%88%86%E9%85%8D,%E9%9A%90%E8%97%8F)
