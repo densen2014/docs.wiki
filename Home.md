@@ -59,6 +59,8 @@
 
 - [商品‐商品列表显示列(完整版显示列)](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E6%98%BE%E7%A4%BA%E5%88%97(%E5%AE%8C%E6%95%B4%E7%89%88%E6%98%BE%E7%A4%BA%E5%88%97))
 
+- [商品‐商品列表显示供应商列表和类别列表查询](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E6%98%BE%E7%A4%BA%E4%BE%9B%E5%BA%94%E5%95%86%E5%88%97%E8%A1%A8%E5%92%8C%E7%B1%BB%E5%88%AB%E5%88%97%E8%A1%A8%E6%9F%A5%E8%AF%A2)
+
 - [商品-商品列表导出Excel表格](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E5%AF%BC%E5%87%BAExcel%E8%A1%A8%E6%A0%BC)
 
 - [商品‐商品列表显示所有的商品(输入* 然后查询)](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E6%98%BE%E7%A4%BA%E6%89%80%E6%9C%89%E7%9A%84%E5%95%86%E5%93%81(%E8%BE%93%E5%85%A5*-%E7%84%B6%E5%90%8E%E6%9F%A5%E8%AF%A2))
