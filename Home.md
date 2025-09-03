@@ -89,6 +89,8 @@
 
 - [客户‐未使用的Vale单查询](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%9C%AA%E4%BD%BF%E7%94%A8%E7%9A%84Vale%E5%8D%95%E6%9F%A5%E8%AF%A2)
 
+- [客户‐打印客户的出货单](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%89%93%E5%8D%B0%E5%AE%A2%E6%88%B7%E7%9A%84%E5%87%BA%E8%B4%A7%E5%8D%95)
+
 **报表**
 - [报表‐日报表 查询,打印,总结](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%97%A5%E6%8A%A5%E8%A1%A8-%E6%9F%A5%E8%AF%A2,%E6%89%93%E5%8D%B0,%E6%80%BB%E7%BB%93)
 
