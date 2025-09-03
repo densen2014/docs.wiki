@@ -85,6 +85,8 @@
 
 - [客户‐客户列表导出Excel](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E5%88%97%E8%A1%A8%E5%AF%BC%E5%87%BAExcel)
 
+- [客户‐客户的服务登记表](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E7%9A%84%E6%9C%8D%E5%8A%A1%E7%99%BB%E8%AE%B0%E8%A1%A8)
+
 **报表**
 - [报表‐日报表 查询,打印,总结](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%97%A5%E6%8A%A5%E8%A1%A8-%E6%9F%A5%E8%AF%A2,%E6%89%93%E5%8D%B0,%E6%80%BB%E7%BB%93)
 
