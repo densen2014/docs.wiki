@@ -108,6 +108,8 @@
 
 - [报表‐商品销售排行榜](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E5%95%86%E5%93%81%E9%94%80%E5%94%AE%E6%8E%92%E8%A1%8C%E6%A6%9C)
 
+- [报表‐高级销售排行榜](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E9%AB%98%E7%BA%A7%E9%94%80%E5%94%AE%E6%8E%92%E8%A1%8C%E6%A6%9C)
+
 - [报表‐报表中心](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%8A%A5%E8%A1%A8%E4%B8%AD%E5%BF%83)
 
 - [报表‐进货统计](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E8%BF%9B%E8%B4%A7%E7%BB%9F%E8%AE%A1)
