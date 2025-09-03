@@ -128,7 +128,6 @@
 
 - [功能性‐开单界面输入框显示大字体](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E8%BE%93%E5%85%A5%E6%A1%86%E6%98%BE%E7%A4%BA%E5%A4%A7%E5%AD%97%E4%BD%93)
 
---------------------------------------------------------
 
 **视频类介绍**
 - [功能性‐A4页面扫码下载excel和PDF](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90A4%E9%A1%B5%E9%9D%A2%E6%89%AB%E7%A0%81%E4%B8%8B%E8%BD%BDexcel%E5%92%8CPDF)
@@ -142,14 +141,14 @@
 - [设备‐CASHDRO自动收款机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E5%A4%87%E2%80%90CASHDRO%E8%87%AA%E5%8A%A8%E6%94%B6%E6%AC%BE%E6%9C%BA)
 
 -----------------------------------------------------------------------------------
-Jovenres2 餐饮系统操作说明书
+**Jovenres2 餐饮系统操作说明书**
 - [JOVENRES2 餐饮系统](https://github.com/densen2014/docs/wiki/JovenRes%E9%A4%90%E9%A5%AE%E7%B3%BB%E7%BB%9F)
 -----------------------------------------------------------------------------------
 API接口
 - [开放平台API对接](https://github.com/densen2014/docs/wiki/%E5%BC%80%E6%94%BE%E5%B9%B3%E5%8F%B0API)
 
 -------------------------------------------------------
-电子发票声明和介绍
+**电子发票声明和介绍**
 
 - [TICKETBAI 税务局认证](https://github.com/densen2014/docs/wiki/TicketBAI)
 
