@@ -79,6 +79,8 @@
 **客户**
 - [客户‐新添客户资料](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%96%B0%E6%B7%BB%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99)
 
+- [客户‐修改客户的默认价格和折扣](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E4%BF%AE%E6%94%B9%E5%AE%A2%E6%88%B7%E7%9A%84%E9%BB%98%E8%AE%A4%E4%BB%B7%E6%A0%BC%E5%92%8C%E6%8A%98%E6%89%A3)
+
 - [客户‐客户列表打开更多显示列](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E5%88%97%E8%A1%A8%E6%89%93%E5%BC%80%E6%9B%B4%E5%A4%9A%E6%98%BE%E7%A4%BA%E5%88%97)
 
 - [客户‐客户列表导出Excel](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E5%88%97%E8%A1%A8%E5%AF%BC%E5%87%BAExcel)
