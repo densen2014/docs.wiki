@@ -98,6 +98,7 @@
 
 - [报表‐报表中心](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%8A%A5%E8%A1%A8%E4%B8%AD%E5%BF%83)
 
+**通用设置**
 - [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
 
 - [通用设置-修改公司的打印信息](https://github.com/densen2014/docs/wiki/%E4%BF%AE%E6%94%B9%E5%85%AC%E5%8F%B8%E7%9A%84%E6%89%93%E5%8D%B0%E4%BF%A1%E6%81%AF)
@@ -112,6 +113,7 @@
 
 - [通用设置‐结算单据后自动导出PDF和Excel](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E7%BB%93%E7%AE%97%E5%8D%95%E6%8D%AE%E5%90%8E%E8%87%AA%E5%8A%A8%E5%AF%BC%E5%87%BAPDF%E5%92%8CExcel)
 
+**功能性**
 - [功能性-启用触摸屏模式](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%A7%A6%E6%91%B8%E5%B1%8F%E6%A8%A1%E5%BC%8F)
 
 - [功能性-开启数量使用小位数](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0)
@@ -127,8 +129,8 @@
 - [功能性‐开单界面输入框显示大字体](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E8%BE%93%E5%85%A5%E6%A1%86%E6%98%BE%E7%A4%BA%E5%A4%A7%E5%AD%97%E4%BD%93)
 
 --------------------------------------------------------
-视频类介绍
 
+**视频类介绍**
 - [功能性‐A4页面扫码下载excel和PDF](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90A4%E9%A1%B5%E9%9D%A2%E6%89%AB%E7%A0%81%E4%B8%8B%E8%BD%BDexcel%E5%92%8CPDF)
 
 - [功能性‐对接银行刷卡机](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E5%AF%B9%E6%8E%A5%E9%93%B6%E8%A1%8C%E5%88%B7%E5%8D%A1%E6%9C%BA)
