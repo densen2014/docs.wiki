@@ -164,7 +164,7 @@
 
 - [设备‐CASHDRO自动收款机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E5%A4%87%E2%80%90CASHDRO%E8%87%AA%E5%8A%A8%E6%94%B6%E6%AC%BE%E6%9C%BA)
 
-- [更多youtube视频介绍](https://www.youtube.com/playlist?list=PLVOkCVAqGu1MUk8Q1GQJ7rFRo7Mmwhy-J)
+- [更多Youtube视频介绍](https://www.youtube.com/playlist?list=PLVOkCVAqGu1MUk8Q1GQJ7rFRo7Mmwhy-J)
 
 -----------------------------------------------------------------------------------
 **Jovenres2 餐饮系统操作说明书**
