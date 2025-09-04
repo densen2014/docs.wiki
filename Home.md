@@ -45,6 +45,8 @@
 
 - [销售‐核对开单数量进行对货](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%A0%B8%E5%AF%B9%E5%BC%80%E5%8D%95%E6%95%B0%E9%87%8F%E8%BF%9B%E8%A1%8C%E5%AF%B9%E8%B4%A7)
 
+- [销售‐销售员佣金和提成查询(包括添加开单流程)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E9%94%80%E5%94%AE%E5%91%98%E4%BD%A3%E9%87%91%E5%92%8C%E6%8F%90%E6%88%90%E6%9F%A5%E8%AF%A2(%E5%8C%85%E6%8B%AC%E6%B7%BB%E5%8A%A0%E5%BC%80%E5%8D%95%E6%B5%81%E7%A8%8B))
+
 **商品**
 - [商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
