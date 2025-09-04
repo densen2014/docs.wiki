@@ -78,6 +78,8 @@
 
 - [商品-价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
+- [商品‐商品列表视图功能](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E8%A7%86%E5%9B%BE%E5%8A%9F%E8%83%BD)
+
 **客户**
 - [客户‐新添客户资料](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%96%B0%E6%B7%BB%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99)
 
