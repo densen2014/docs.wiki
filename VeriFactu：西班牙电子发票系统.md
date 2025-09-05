@@ -123,6 +123,8 @@ Densen TPV 对接的电子发票系统包括:
 3. Guatemala
 4. Panama
 5. Peru 
+6. VeriFactu
+7. Salvador
 
 我们的平台包括针对不同集成需求而设计的 VeriFactu 解决方案：
 
