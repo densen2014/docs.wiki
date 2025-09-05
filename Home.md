@@ -139,6 +139,8 @@
 
 - [通用设置‐结算单据后自动导出PDF和Excel](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E7%BB%93%E7%AE%97%E5%8D%95%E6%8D%AE%E5%90%8E%E8%87%AA%E5%8A%A8%E5%AF%BC%E5%87%BAPDF%E5%92%8CExcel)
 
+- [通用设置‐打印小票显示商品货号](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E6%89%93%E5%8D%B0%E5%B0%8F%E7%A5%A8%E6%98%BE%E7%A4%BA%E5%95%86%E5%93%81%E8%B4%A7%E5%8F%B7)
+
 **功能性**
 - [功能性-启用触摸屏模式](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%A7%A6%E6%91%B8%E5%B1%8F%E6%A8%A1%E5%BC%8F)
 
