@@ -106,6 +106,8 @@
 
 - [报表‐年报表查询](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E5%B9%B4%E6%8A%A5%E8%A1%A8%E6%9F%A5%E8%AF%A2)
 
+- [报表‐查询每个销售员的销售金额统计](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%9F%A5%E8%AF%A2%E6%AF%8F%E4%B8%AA%E9%94%80%E5%94%AE%E5%91%98%E7%9A%84%E9%94%80%E5%94%AE%E9%87%91%E9%A2%9D%E7%BB%9F%E8%AE%A1)
+
 - [报表‐modelo 347 导出和打印](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90modelo-347-%E5%AF%BC%E5%87%BA%E5%92%8C%E6%89%93%E5%8D%B0)
 
 - [报表-分类统计 批量导出PDF单据或者打印](https://github.com/densen2014/docs/wiki/%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BAPDF%E5%8D%95%E6%8D%AE%E6%88%96%E8%80%85%E6%89%93%E5%8D%B0%E2%80%90%E5%88%86%E7%B1%BB%E7%BB%9F%E8%AE%A1)
