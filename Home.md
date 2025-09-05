@@ -118,6 +118,8 @@
 
 - [报表‐高级销售排行榜](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E9%AB%98%E7%BA%A7%E9%94%80%E5%94%AE%E6%8E%92%E8%A1%8C%E6%A6%9C)
 
+- [报表‐经营总计 查询店里的营业总金额](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E7%BB%8F%E8%90%A5%E6%80%BB%E8%AE%A1-%E6%9F%A5%E8%AF%A2%E5%BA%97%E9%87%8C%E7%9A%84%E8%90%A5%E4%B8%9A%E6%80%BB%E9%87%91%E9%A2%9D)
+
 - [报表‐报表中心](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%8A%A5%E8%A1%A8%E4%B8%AD%E5%BF%83)
 
 - [报表‐进货统计](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E8%BF%9B%E8%B4%A7%E7%BB%9F%E8%AE%A1)
