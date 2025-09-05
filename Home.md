@@ -141,6 +141,8 @@
 
 - [通用设置‐打印小票显示商品货号](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E6%89%93%E5%8D%B0%E5%B0%8F%E7%A5%A8%E6%98%BE%E7%A4%BA%E5%95%86%E5%93%81%E8%B4%A7%E5%8F%B7)
 
+- [通用设置‐修改VALE单打印的票脚信息](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E4%BF%AE%E6%94%B9VALE%E5%8D%95%E6%89%93%E5%8D%B0%E7%9A%84%E7%A5%A8%E8%84%9A%E4%BF%A1%E6%81%AF)
+
 **功能性**
 - [功能性-启用触摸屏模式](https://github.com/densen2014/docs/wiki/%E5%90%AF%E7%94%A8%E8%A7%A6%E6%91%B8%E5%B1%8F%E6%A8%A1%E5%BC%8F)
 
