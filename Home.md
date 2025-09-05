@@ -156,6 +156,8 @@
 
 - [手机APP‐中讯APP 查询每家店的营业额和商品(苹果IOS)](https://github.com/densen2014/docs/wiki/%E6%89%8B%E6%9C%BAAPP%E2%80%90%E4%B8%AD%E8%AE%AFAPP-%E6%9F%A5%E8%AF%A2%E6%AF%8F%E5%AE%B6%E5%BA%97%E7%9A%84%E8%90%A5%E4%B8%9A%E9%A2%9D%E5%92%8C%E5%95%86%E5%93%81)
 
+- [手机APP‐MI DENSEN APP查询每家店的营业额和商品(苹果IOS 安卓)](https://github.com/densen2014/docs/wiki/%E6%89%8B%E6%9C%BAAPP%E2%80%90MI-DENSEN-APP%E6%9F%A5%E8%AF%A2%E6%AF%8F%E5%AE%B6%E5%BA%97%E7%9A%84%E8%90%A5%E4%B8%9A%E9%A2%9D%E5%92%8C%E5%95%86%E5%93%81(%E8%8B%B9%E6%9E%9CIOS-%E5%AE%89%E5%8D%93))
+
 **视频类介绍**
 - [功能性‐A4页面扫码下载excel和PDF](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90A4%E9%A1%B5%E9%9D%A2%E6%89%AB%E7%A0%81%E4%B8%8B%E8%BD%BDexcel%E5%92%8CPDF)
 
