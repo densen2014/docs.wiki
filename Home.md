@@ -49,6 +49,8 @@
 
 - [销售‐销售员佣金和提成查询(包括添加开单流程)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E9%94%80%E5%94%AE%E5%91%98%E4%BD%A3%E9%87%91%E5%92%8C%E6%8F%90%E6%88%90%E6%9F%A5%E8%AF%A2(%E5%8C%85%E6%8B%AC%E6%B7%BB%E5%8A%A0%E5%BC%80%E5%8D%95%E6%B5%81%E7%A8%8B))
 
+- [销售‐开单输入第二个和第三个折扣(折后再折)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E7%AC%AC%E4%BA%8C%E4%B8%AA%E5%92%8C%E7%AC%AC%E4%B8%89%E4%B8%AA%E6%8A%98%E6%89%A3(%E6%8A%98%E5%90%8E%E5%86%8D%E6%8A%98))
+
 **商品**
 - [商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
