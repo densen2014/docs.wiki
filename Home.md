@@ -21,6 +21,8 @@
 
 - [销售‐开单输入临时价格商品](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E4%B8%B4%E6%97%B6%E4%BB%B7%E6%A0%BC%E5%95%86%E5%93%81)
 
+- [销售‐开单输入临时价格商品(不需要按＋的符号 )](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E4%B8%B4%E6%97%B6%E4%BB%B7%E6%A0%BC%E5%95%86%E5%93%81(%E4%B8%8D%E9%9C%80%E8%A6%81%E6%8C%89%EF%BC%8B%E7%9A%84%E7%AC%A6%E5%8F%B7-))
+
 - [销售‐开单商品打折扣](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%95%86%E5%93%81%E6%89%93%E6%8A%98%E6%89%A3)
 
 - [销售‐单据更改销售员](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%8D%95%E6%8D%AE%E6%9B%B4%E6%94%B9%E9%94%80%E5%94%AE%E5%91%98)
