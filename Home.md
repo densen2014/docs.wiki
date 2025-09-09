@@ -86,6 +86,8 @@
 
 - [商品‐启用库存警报 低于下限数量后会提醒补货](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%90%AF%E7%94%A8%E5%BA%93%E5%AD%98%E8%AD%A6%E6%8A%A5-%E4%BD%8E%E4%BA%8E%E4%B8%8B%E9%99%90%E6%95%B0%E9%87%8F%E5%90%8E%E4%BC%9A%E6%8F%90%E9%86%92%E8%A1%A5%E8%B4%A7)
 
+- [商品‐库存警报 提示库存上限数量进行订货](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%BA%93%E5%AD%98%E8%AD%A6%E6%8A%A5-%E6%8F%90%E7%A4%BA%E5%BA%93%E5%AD%98%E4%B8%8A%E9%99%90%E6%95%B0%E9%87%8F%E8%BF%9B%E8%A1%8C%E8%AE%A2%E8%B4%A7)
+
 - [商品-价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
 - [商品‐商品列表视图功能](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E8%A7%86%E5%9B%BE%E5%8A%9F%E8%83%BD)
