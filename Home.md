@@ -66,6 +66,8 @@
 
 - [商品-快速录入‐通用功能介绍](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E9%80%9A%E7%94%A8%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
 
+- [商品‐存入商品的图片](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%AD%98%E5%85%A5%E5%95%86%E5%93%81%E7%9A%84%E5%9B%BE%E7%89%87)
+
 - [商品‐商品列表直接批量修改价格,供应商,类别,税率,名称,折扣](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E7%9B%B4%E6%8E%A5%E6%89%B9%E9%87%8F%E4%BF%AE%E6%94%B9%E4%BB%B7%E6%A0%BC,%E4%BE%9B%E5%BA%94%E5%95%86,%E7%B1%BB%E5%88%AB,%E7%A8%8E%E7%8E%87,%E5%90%8D%E7%A7%B0,%E6%8A%98%E6%89%A3)
 
 - [商品‐商品列表显示列(完整版显示列)](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E6%98%BE%E7%A4%BA%E5%88%97(%E5%AE%8C%E6%95%B4%E7%89%88%E6%98%BE%E7%A4%BA%E5%88%97))
