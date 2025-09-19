@@ -2,13 +2,13 @@
 
 Clave que identifica el tipo de régimen del IVA o IGIC o una operación con trascendencia tributaria. L8A/L8B.
 
-RegimenGeneral : Operación de régimen general ('01').
+**RegimenGeneral**: Operación de régimen general ('01').
 
-Exportación :  ('02').
+**Exportación**:  ('02').
 
-Rebu: Operaciones a las que se aplique el régimen especial de bienes usados, objetos de arte, antigüedades y objetos de colección ('03').
+**Rebu**: Operaciones a las que se aplique el régimen especial de bienes usados, objetos de arte, antigüedades y objetos de colección ('03').
 
-OroInversion: Régimen especial del oro de inversión ('04').
+**OroInversion**: Régimen especial del oro de inversión ('04').
 
 **AgenciasViajes**: Régimen especial de las agencias de viajes ('05').
 
