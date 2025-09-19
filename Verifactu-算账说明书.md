@@ -12,6 +12,7 @@
 8. 房屋预留款发票: 预留款商品的**应税类型**要设置为 N1, 数量 -1 金额为减少的金额, 税率设置 0%
 
 <img alt="image" src="https://github.com/user-attachments/assets/b17eeb9e-fa54-4137-b08f-771fb19ec8a8" />
+
 ### 增值税方式 Tipo de régimen del IVA
 
 Clave que identifica el tipo de régimen del IVA o IGIC o una operación con trascendencia tributaria. L8A/L8B.
