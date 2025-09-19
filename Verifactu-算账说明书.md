@@ -1,4 +1,6 @@
-### Tipo de régimen
+## 商品电子发票选项
+
+### 增值税方式 Tipo de régimen del IVA
 
 Clave que identifica el tipo de régimen del IVA o IGIC o una operación con trascendencia tributaria. L8A/L8B.
 
@@ -55,3 +57,23 @@ MediadoresAgenciasViaje: Facturación de las prestaciones de servicios de agenci
 **RegimenSimplificado**: 
 > L8A: Régimen simplificado sólo para IVA ('20').  
 > L8B: Operaciones sujetas al IPSI ('20').
+
+### 免税原因 Causas de exención L10
+
+**NA**: No asignada causa exención.
+
+**E1**: Exenta por el artículo 20 (Exenciones en operaciones interiores).
+
+**E2**: Exenta por el artículo 21 (Exportaciones).
+
+**E3**: Exenta por el artículo 22 (Operaciones asimiladas a las exportaciones: Navegación marítima internacional, aeronaves...).
+
+**E4**: Exenta por los artículos 23 y 24 (Exenciones relativas a regímenes aduaneros y fiscales: Depositos aduaneros...).
+
+**E5**: Exenta por el artículo 25 (Operaciones UE).
+
+**E6**: Exenta por otros.
+
+**E7**: Reservado 1 Impuesto = “03” (IGIC)
+
+**E8**: Reservado Impuesto = “03” (IGIC)
