@@ -7,6 +7,7 @@
 3. 免税发票第 25 条 LIVA（欧盟内部交付) Factura exenta articulo 25 LIVA (Entrega intracomunitaria): 商品的**免税原因**要设置为 CausaExencion.E5
 4. 免税发票第 20 条 LIVA（国内业务免税） Factura exenta articulo 20 LIVA (Exenciones en operaciones interiores): 商品的**免税原因**要设置为 CausaExencion.E1
 5. 含耗材的发票 Factura con Suplidos: 商品名称后跟 **[suplidos]**, 或者商品的**应税类型**要设置为 CalificacionOperacion.N1
+6. 不受本地化规则约束的运营发票 Factura operación No Sujeta por Reglas de localización, 商品的**应税类型**要设置为 CalificacionOperacion.N2
 
 ### 增值税方式 Tipo de régimen del IVA
 
