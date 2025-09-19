@@ -2,14 +2,14 @@
 
 ### 组合方式
 
-1. 出口税,海岛税: 系统会直接使用出口 **增值税方式** Exportacion 和 **免税原因** 根据第21条豁免 E2
-2. 附加税Recargo de equivalencia.勾起, 直接使用 **增值税方式** RecEquivPeqEmp  
-3. 免税发票第 25 条 LIVA（欧盟内部交付) Factura exenta articulo 25 LIVA (Entrega intracomunitaria): 商品的**免税原因**要设置为 E5
-4. 免税发票第 20 条 LIVA（国内业务免税） Factura exenta articulo 20 LIVA (Exenciones en operaciones interiores): 商品的**免税原因**要设置为 E1
-5. 含耗材的发票 Factura con Suplidos: 商品名称后跟 **[suplidos]**, 或者商品的**应税类型**要设置为 N1
-6. 不受本地化规则约束的运营发票 Factura operación No Sujeta por Reglas de localización, 商品的**应税类型**要设置为 N2
-7. 向管理部门开具使用延期增值税发票 Factura a la Administración con IVA diferido **增值税方式** ObraPteDevengoAdmonPublica
-8. 房屋预留款发票: 预留款商品的**应税类型**要设置为 N1, 数量 -1 金额为减少的金额, 税率设置 0%
+1. **出口税,海岛税**: 系统会直接使用出口 **增值税方式** Exportacion 和 **免税原因** 根据第21条豁免 E2
+2. **附加税Recargo de equivalencia**.勾起, 直接使用 **增值税方式** RecEquivPeqEmp  
+3. **免税发票第 25 条** LIVA（欧盟内部交付) Factura exenta articulo 25 LIVA (Entrega intracomunitaria): 商品的**免税原因**要设置为 E5
+4. **免税发票第 20 条** LIVA（国内业务免税） Factura exenta articulo 20 LIVA (Exenciones en operaciones interiores): 商品的**免税原因**要设置为 E1
+5. **耗材的发票** Factura con Suplidos: 商品名称后跟 **[suplidos]**, 或者商品的**应税类型**要设置为 N1
+6. **不受本地化规则约束的运营发票** Factura operación No Sujeta por Reglas de localización, 商品的**应税类型**要设置为 N2
+7. **向管理部门开具使用延期增值税发票** Factura a la Administración con IVA diferido **增值税方式** ObraPteDevengoAdmonPublica
+8. **房屋预留款发票**: 预留款商品的**应税类型**要设置为 N1, 数量 -1 金额为减少的金额, 税率设置 0%
 
 <img alt="image" src="https://github.com/user-attachments/assets/b17eeb9e-fa54-4137-b08f-771fb19ec8a8" />
 
