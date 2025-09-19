@@ -2,8 +2,11 @@
 
 ### 组合方式
 
-1. 出口税,海岛税: 系统会直接使用 出口 ClaveRegimen.Exportacion 和 根据第21条豁免 CausaExencion.E2
-2. 附加税Recargo de equivalencia.勾起, 直接使用 ClaveRegimen.RecEquivPeqEmp  
+1. 出口税,海岛税: 系统会直接使用出口 **增值税方式** ClaveRegimen.Exportacion 和 **免税原因** 根据第21条豁免 CausaExencion.E2
+2. 附加税Recargo de equivalencia.勾起, 直接使用 **增值税方式** ClaveRegimen.RecEquivPeqEmp  
+3. 免税发票第 25 条 LIVA（欧盟内部交付) Factura exenta articulo 25 LIVA (Entrega intracomunitaria): 商品的**免税原因**要设置为 CausaExencion.E5
+4. 免税发票第 20 条 LIVA（国内业务免税） Factura exenta articulo 20 LIVA (Exenciones en operaciones interiores): 商品的**免税原因**要设置为 CausaExencion.E1
+5. 含耗材的发票 Factura con Suplidos: 商品的**应税类型**要设置为 CalificacionOperacion.N1
 
 ### 增值税方式 Tipo de régimen del IVA
 
