@@ -9,7 +9,7 @@
 5. 含耗材的发票 Factura con Suplidos: 商品名称后跟 **[suplidos]**, 或者商品的**应税类型**要设置为 N1
 6. 不受本地化规则约束的运营发票 Factura operación No Sujeta por Reglas de localización, 商品的**应税类型**要设置为 N2
 7. 向管理部门开具使用延期增值税发票 Factura a la Administración con IVA diferido **增值税方式** ObraPteDevengoAdmonPublica
-8. 房屋预留款发票: 商品的**应税类型**要设置为 N1
+8. 房屋预留款发票: 预留款商品的**应税类型**要设置为 N1, 数量 -1 金额为减少的金额, 税率设置 0%
 
 ### 增值税方式 Tipo de régimen del IVA
 
