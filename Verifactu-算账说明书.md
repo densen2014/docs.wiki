@@ -1,0 +1,49 @@
+### Tipo de régimen
+
+Clave que identifica el tipo de régimen del IVA o IGIC o una operación con trascendencia tributaria. L8A/L8B.
+
+RegimenGeneral : Operación de régimen general ('01').
+
+Exportación :  ('02').
+
+Rebu: Operaciones a las que se aplique el régimen especial de bienes usados, objetos de arte, antigüedades y objetos de colección ('03').
+
+OroInversion: Régimen especial del oro de inversión ('04').
+
+**AgenciasViajes**: Régimen especial de las agencias de viajes ('05').
+
+**GrupoEntidades**: Régimen especial grupo de entidades en IVA/IGIC (Nivel Avanzado) ('06').
+
+**Recc**: Régimen especial del criterio de caja ('07')
+
+**IpsiIgic**: ('08')
+> L8A: Operaciones sujetas al IPSI / IGIC (Impuesto sobre la Producción, los Servicios y la Importación / Impuesto General Indirecto Canario) 
+> L8B: Operaciones sujetas al IPSI / IVA (Impuesto sobre la Producción, los Servicios y la Importación / Impuesto sobre el Valor Añadido). 
+
+MediadoresAgenciasViaje: Facturación de las prestaciones de servicios de agencias de viaje que actúan como mediadoras en nombre y por cuenta ajena (D.A.4ª RD1619/2012) ('09').
+
+**CobroTerceros**: Cobros por cuenta de terceros de honorarios profesionales o de derechos derivados de la propiedad industrial, de autor u otros por cuenta de sus socios, asociados o colegiados efectuados por sociedades, asociaciones, colegios profesionales u otras entidades que realicen estas funciones de cobro ('10').
+
+**ArrendamientoLocalNecocio**: Operaciones de arrendamiento de local de negocio ('11').
+
+**ObraPteDevengoAdmonPublica**: ('14')
+> L8A: Factura con IVA pendiente de devengo en certificaciones de obra cuyo destinatario sea una Administración Pública.
+> L8B: Factura con IGIC pendiente de devengo en certificaciones de obra cuyo destinatario sea una Administración Pública.
+
+**TractoSucesivoPteDevengo**: ('15')
+> L8A: Factura con IVA pendiente de devengo en operaciones de tracto sucesivo.
+> L8B: Factura con IGIC pendiente de devengo en operaciones de tracto sucesivo.
+
+**IossRegEspMin**: ('17') 
+> L8A: OSS e IOSS IVA.
+> L8B: Régimen especial de comerciante minorista.
+
+**RecEquivPeqEmp**: ('18') 
+> L8A: Recargo de equivalencia.
+> L8B: Régimen especial del pequeño empresario o profesional.
+
+**RegimenEspecialAgriculturaArt25Ley19_1994**: ('19')
+> L8A: Operaciones de actividades incluidas en el Régimen Especial de Agricultura,Ganadería y Pesca (REAGYP).
+> L8B: Operaciones interiores exentas por aplicación artículo 25 Ley 19/1994. 
+
+**RegimenSimplificado**: L8A: Régimen simplificado sólo para IVA ('20'). L8B: Operaciones sujetas al IPSI ('20')
