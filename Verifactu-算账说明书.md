@@ -1,5 +1,10 @@
 ## 商品电子发票选项
 
+### 组合方式
+
+1. 出口税,海岛税: 系统会直接使用 出口 ClaveRegimen.Exportacion 和 根据第21条豁免 CausaExencion.E2
+2. 附加税Recargo de equivalencia.勾起, 直接使用 ClaveRegimen.RecEquivPeqEmp  
+
 ### 增值税方式 Tipo de régimen del IVA
 
 Clave que identifica el tipo de régimen del IVA o IGIC o una operación con trascendencia tributaria. L8A/L8B.
