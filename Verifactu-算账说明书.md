@@ -82,3 +82,14 @@ MediadoresAgenciasViaje: Facturación de las prestaciones de servicios de agenci
 **E7**: Reservado 1 Impuesto = “03” (IGIC)
 
 **E8**: Reservado Impuesto = “03” (IGIC)
+
+## 应税类型 Clave de la operación sujeta y no exenta o de la operación no sujeta. L9.
+
+**S1**: Operación Sujeta y No exenta - Sin inversión del sujeto pasivo.
+
+**S2**: Operación Sujeta y No exenta - Con Inversión del sujeto pasivo.
+
+**N1**: Operación No Sujeta artículo 7, 14, otros.
+
+**N2**: Operación No Sujeta por Reglas de localización.
+
