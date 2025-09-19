@@ -11,6 +11,8 @@
 7. 向管理部门开具使用延期增值税发票 Factura a la Administración con IVA diferido **增值税方式** ObraPteDevengoAdmonPublica
 8. 房屋预留款发票: 预留款商品的**应税类型**要设置为 N1, 数量 -1 金额为减少的金额, 税率设置 0%
 
+<img width="1582" height="1198" alt="image" src="https://github.com/user-attachments/assets/6a3d2e09-23db-44ab-9006-d377994de3e7" />
+
 ### 增值税方式 Tipo de régimen del IVA
 
 Clave que identifica el tipo de régimen del IVA o IGIC o una operación con trascendencia tributaria. L8A/L8B.
