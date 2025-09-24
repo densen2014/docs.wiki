@@ -61,6 +61,8 @@
 
 - [销售‐开单输入第二个和第三个折扣(折后再折)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E7%AC%AC%E4%BA%8C%E4%B8%AA%E5%92%8C%E7%AC%AC%E4%B8%89%E4%B8%AA%E6%8A%98%E6%89%A3(%E6%8A%98%E5%90%8E%E5%86%8D%E6%8A%98))
 
+- [销售‐开单结账后自动发送excel和PDF到客户邮箱](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%BB%93%E8%B4%A6%E5%90%8E%E5%8F%91%E9%80%81excel%E5%92%8CPDF%E5%88%B0%E5%AE%A2%E6%88%B7%E9%82%AE%E7%AE%B1)
+
 **商品**
 - [商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
@@ -100,7 +102,7 @@
 
 - [商品‐商品列表视图功能](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E8%A7%86%E5%9B%BE%E5%8A%9F%E8%83%BD)
 
-- [销售‐开单结账后自动发送excel和PDF到客户邮箱](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%BB%93%E8%B4%A6%E5%90%8E%E5%8F%91%E9%80%81excel%E5%92%8CPDF%E5%88%B0%E5%AE%A2%E6%88%B7%E9%82%AE%E7%AE%B1)
+
 
 **客户**
 - [客户‐新添客户资料](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%96%B0%E6%B7%BB%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99)
