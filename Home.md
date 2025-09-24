@@ -100,6 +100,8 @@
 
 - [商品‐商品列表视图功能](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E8%A7%86%E5%9B%BE%E5%8A%9F%E8%83%BD)
 
+- [销售‐开单结账后自动发送excel和PDF到客户邮箱](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%BB%93%E8%B4%A6%E5%90%8E%E5%8F%91%E9%80%81excel%E5%92%8CPDF%E5%88%B0%E5%AE%A2%E6%88%B7%E9%82%AE%E7%AE%B1)
+
 **客户**
 - [客户‐新添客户资料](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%96%B0%E6%B7%BB%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99)
 
