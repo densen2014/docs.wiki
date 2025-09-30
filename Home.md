@@ -68,6 +68,8 @@
 
 - [商品-单个添加新商品](https://github.com/densen2014/docs/wiki/%E5%8D%95%E4%B8%AA%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
 
+- [商品‐自动生成编号和条形码](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E8%87%AA%E5%8A%A8%E7%94%9F%E6%88%90%E7%BC%96%E5%8F%B7%E5%92%8C%E6%9D%A1%E5%BD%A2%E7%A0%81)
+
 - [商品-快速录入‐批量添加新商品](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
 
 - [商品-快速录入‐批量添加新商品(Excel版)](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81-Excel%E7%89%88)
