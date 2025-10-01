@@ -196,6 +196,8 @@
 
 - [功能性‐A4发票和ALBARAN打印固定份数](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90A4%E5%8F%91%E7%A5%A8%E5%92%8CALBARAN%E6%89%93%E5%8D%B0%E5%9B%BA%E5%AE%9A%E4%BB%BD%E6%95%B0)
 
+- [功能性‐结账禁用或者开启快捷键结算](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E7%BB%93%E8%B4%A6%E7%A6%81%E7%94%A8%E6%88%96%E8%80%85%E5%BC%80%E5%90%AF%E5%BF%AB%E6%8D%B7%E9%94%AE%E7%BB%93%E7%AE%97)
+
 **手机APP端**
 
 - [手机APP‐中讯APP 查询每家店的营业额和商品(苹果IOS)](https://github.com/densen2014/docs/wiki/%E6%89%8B%E6%9C%BAAPP%E2%80%90%E4%B8%AD%E8%AE%AFAPP-%E6%9F%A5%E8%AF%A2%E6%AF%8F%E5%AE%B6%E5%BA%97%E7%9A%84%E8%90%A5%E4%B8%9A%E9%A2%9D%E5%92%8C%E5%95%86%E5%93%81)
