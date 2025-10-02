@@ -130,7 +130,7 @@
 
 - [报表‐年报表查询](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E5%B9%B4%E6%8A%A5%E8%A1%A8%E6%9F%A5%E8%AF%A2)
 
-- [报表‐发票IVA详单 导出excel给律师](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E5%8F%91%E7%A5%A8IVA%E8%AF%A6%E5%8D%95-%E5%AF%BC%E5%87%BAexcel%E7%BB%99%E5%BE%8B%E5%B8%88)
+- [报表‐发票税务IVA详单 导出excel给律师](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E5%8F%91%E7%A5%A8IVA%E8%AF%A6%E5%8D%95-%E5%AF%BC%E5%87%BAexcel%E7%BB%99%E5%BE%8B%E5%B8%88)
 
 - [报表‐查询每个销售员的销售金额统计](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%9F%A5%E8%AF%A2%E6%AF%8F%E4%B8%AA%E9%94%80%E5%94%AE%E5%91%98%E7%9A%84%E9%94%80%E5%94%AE%E9%87%91%E9%A2%9D%E7%BB%9F%E8%AE%A1)
 
