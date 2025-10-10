@@ -1,4 +1,4 @@
-**JOVENRES 餐馆软件 算账说明书 **
+JOVENRES 餐馆软件 算账说明书
 
 - [添加餐馆的类别和菜品](https://github.com/densen2014/docs/wiki/JOVENRES-%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E9%A4%90%E9%A6%86%E7%9A%84%E7%B1%BB%E5%88%AB%E5%92%8C%E8%8F%9C%E5%93%81)
 
