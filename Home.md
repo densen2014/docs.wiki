@@ -1,33 +1,33 @@
 中讯TPV2025 操作说明书
 
 **销售开单**
-- 1. [TICKETBAI-第一步 如何开单,打印,退货,结算](https://github.com/densen2014/docs/wiki/TICKETBAI-%E7%AE%97%E8%B4%A6%E8%AF%B4%E6%98%8E%E4%B9%A6)
+- 1.[TICKETBAI-第一步 如何开单,打印,退货,结算](https://github.com/densen2014/docs/wiki/TICKETBAI-%E7%AE%97%E8%B4%A6%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
-- 2. [销售‐开单流程(基础版)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E6%B5%81%E7%A8%8B(%E5%9F%BA%E7%A1%80%E7%89%88))
+- 2.[销售‐开单流程(基础版)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E6%B5%81%E7%A8%8B(%E5%9F%BA%E7%A1%80%E7%89%88))
 
-- 3. [销售‐开单退货](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%80%80%E8%B4%A7)
+- 3.[销售‐开单退货](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%80%80%E8%B4%A7)
 
-- 4. [销售‐删除一行商品](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%88%A0%E9%99%A4%E4%B8%80%E8%A1%8C%E5%95%86%E5%93%81)
+- 4.[销售‐删除一行商品](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%88%A0%E9%99%A4%E4%B8%80%E8%A1%8C%E5%95%86%E5%93%81)
 
-- 5. [销售‐开单界面显示图片](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E6%98%BE%E7%A4%BA%E5%9B%BE%E7%89%87)
+- 5.[销售‐开单界面显示图片](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E6%98%BE%E7%A4%BA%E5%9B%BE%E7%89%87)
 
-- 6. [销售‐开出A4发票格式 操作流程](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%87%BAA4%E5%8F%91%E7%A5%A8%E6%A0%BC%E5%BC%8F-%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B)
+- 6.[销售‐开出A4发票格式 操作流程](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%87%BAA4%E5%8F%91%E7%A5%A8%E6%A0%BC%E5%BC%8F-%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B)
 
-- 7. [销售‐开单 小票打印机发票格式 显示客户资料 操作流程](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95-%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA%E5%BC%80%E5%8F%91%E7%A5%A8-%E6%98%BE%E7%A4%BA%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99)
+- 7.[销售‐开单 小票打印机发票格式 显示客户资料 操作流程](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95-%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0%E6%9C%BA%E5%BC%80%E5%8F%91%E7%A5%A8-%E6%98%BE%E7%A4%BA%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99)
 
-- 8. [销售‐开单启用银行收款选项](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%90%AF%E7%94%A8%E9%93%B6%E8%A1%8C%E6%94%B6%E6%AC%BE%E9%80%89%E9%A1%B9)
+- 8.[销售‐开单启用银行收款选项](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%90%AF%E7%94%A8%E9%93%B6%E8%A1%8C%E6%94%B6%E6%AC%BE%E9%80%89%E9%A1%B9)
 
-- 9. [销售‐挂单‐调单操作](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%8C%82%E5%8D%95%E2%80%90%E8%B0%83%E5%8D%95%E6%93%8D%E4%BD%9C)
+- 9.[销售‐挂单‐调单操作](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%8C%82%E5%8D%95%E2%80%90%E8%B0%83%E5%8D%95%E6%93%8D%E4%BD%9C)
 
-- 10. [销售‐新单 自动挂单创建新单](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%96%B0%E5%8D%95-%E8%87%AA%E5%8A%A8%E6%8C%82%E5%8D%95%E5%88%9B%E5%BB%BA%E6%96%B0%E5%8D%95)
+- 10.[销售‐新单 自动挂单创建新单](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%96%B0%E5%8D%95-%E8%87%AA%E5%8A%A8%E6%8C%82%E5%8D%95%E5%88%9B%E5%BB%BA%E6%96%B0%E5%8D%95)
 
-- 11. [销售‐开单输入临时价格商品](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E4%B8%B4%E6%97%B6%E4%BB%B7%E6%A0%BC%E5%95%86%E5%93%81)
+- 11.[销售‐开单输入临时价格商品](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E4%B8%B4%E6%97%B6%E4%BB%B7%E6%A0%BC%E5%95%86%E5%93%81)
 
-- 12. [销售‐开单输入临时价格商品(不需要按＋的符号 )](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E4%B8%B4%E6%97%B6%E4%BB%B7%E6%A0%BC%E5%95%86%E5%93%81(%E4%B8%8D%E9%9C%80%E8%A6%81%E6%8C%89%EF%BC%8B%E7%9A%84%E7%AC%A6%E5%8F%B7-))
+- 12.[销售‐开单输入临时价格商品(不需要按＋的符号 )](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E4%B8%B4%E6%97%B6%E4%BB%B7%E6%A0%BC%E5%95%86%E5%93%81(%E4%B8%8D%E9%9C%80%E8%A6%81%E6%8C%89%EF%BC%8B%E7%9A%84%E7%AC%A6%E5%8F%B7-))
 
-- 13. [销售‐开单商品打折扣](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%95%86%E5%93%81%E6%89%93%E6%8A%98%E6%89%A3)
+- 13.[销售‐开单商品打折扣](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%95%86%E5%93%81%E6%89%93%E6%8A%98%E6%89%A3)
 
-- 14. [销售‐单据更改销售员](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%8D%95%E6%8D%AE%E6%9B%B4%E6%94%B9%E9%94%80%E5%94%AE%E5%91%98)
+- 14.[销售‐单据更改销售员](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%8D%95%E6%8D%AE%E6%9B%B4%E6%94%B9%E9%94%80%E5%94%AE%E5%91%98)
 
 - 15. [销售‐开单界面修改单据日期](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E4%BF%AE%E6%94%B9%E5%8D%95%E6%8D%AE%E6%97%A5%E6%9C%9F)
 
