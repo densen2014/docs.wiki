@@ -23,7 +23,9 @@
 ![7e5d466f9248ac94ca0ea549edb3db2](https://github.com/user-attachments/assets/58acb098-eba3-47d7-9d9a-8a7f818784fe)
 
 
+说明书 
 
+[JovenRes 开启数量使用小位数 麻辣烫,按斤称食材的门店](https://github.com/densen2014/docs/wiki/JovenRes-%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0-%E9%BA%BB%E8%BE%A3%E7%83%AB,%E6%8C%89%E6%96%A4%E7%A7%B0%E9%A3%9F%E6%9D%90%E7%9A%84%E9%97%A8%E5%BA%97)
 
 #### [键盘版] 餐馆常用设置
 
