@@ -1,0 +1,13 @@
+1. 显示更多的餐台: 首页餐台地下设置按钮=>餐台按钮宽度=>60
+2. 键盘输入台号/客户电话号码: 设置=>功能=>模块=>启用外卖输入模块
+3. 键盘输入菜号:  开单设置=>输入=>启用快捷键
+4. 类别按钮外观: 开单设置=>类别=>类别固定/滚动模式
+5. 类别按钮风格: 开单设置=>类别=>类别按钮风格=>图片铺满,文字居中
+6. 类别按钮宽度: 开单设置=>类别=>类别按钮宽度=>60
+7. 显示所有功能按钮,不显示菜品 :  开单设置=>外观=>功能布局=>独立功能布局,不显示菜品
+8. 菜单按钮缩小显示: 开单设置=>外观=>功能布局=>下单按钮宽度 =>100
+9. 功能按钮缩小: 开单设置=>外观=>功能布局=>功能按钮高宽 =>50
+
+<img width="1068" height="716" alt="image" src="https://github.com/user-attachments/assets/9eee56a7-ecb2-49ee-ba6b-ed5d7aab7e84" />
+<img width="1075" height="1364" alt="image" src="https://github.com/user-attachments/assets/60fe1b11-d0b7-41ab-a7bd-05e3b4508008" />
+<img width="1075" height="1364" alt="image" src="https://github.com/user-attachments/assets/956273ae-2566-4814-b981-6e4c4ca01df2" />
