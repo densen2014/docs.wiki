@@ -1,14 +1,14 @@
 JOVENRES 餐馆软件 算账说明书 
 
-[添加餐馆的类别和菜品](https://github.com/densen2014/docs/wiki/JOVENRES-%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E9%A4%90%E9%A6%86%E7%9A%84%E7%B1%BB%E5%88%AB%E5%92%8C%E8%8F%9C%E5%93%81)
+- [添加餐馆的类别和菜品](https://github.com/densen2014/docs/wiki/JOVENRES-%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E9%A4%90%E9%A6%86%E7%9A%84%E7%B1%BB%E5%88%AB%E5%92%8C%E8%8F%9C%E5%93%81)
 
-[如何使用价格2 TERRAZA或者单个桌号](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E4%BB%B7%E6%A0%BC2-TERRAZA%E6%88%96%E8%80%85%E5%8D%95%E4%B8%AA%E6%A1%8C%E5%8F%B7)
+- [如何使用价格2 TERRAZA或者单个桌号](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E4%BB%B7%E6%A0%BC2-TERRAZA%E6%88%96%E8%80%85%E5%8D%95%E4%B8%AA%E6%A1%8C%E5%8F%B7)
 
-[开启数量使用小位数 麻辣烫,按斤称食材的门店](https://github.com/densen2014/docs/wiki/JovenRes-%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0-%E9%BA%BB%E8%BE%A3%E7%83%AB,%E6%8C%89%E6%96%A4%E7%A7%B0%E9%A3%9F%E6%9D%90%E7%9A%84%E9%97%A8%E5%BA%97)
+- [开启数量使用小位数 麻辣烫,按斤称食材的门店](https://github.com/densen2014/docs/wiki/JovenRes-%E5%BC%80%E5%90%AF%E6%95%B0%E9%87%8F%E4%BD%BF%E7%94%A8%E5%B0%8F%E4%BD%8D%E6%95%B0-%E9%BA%BB%E8%BE%A3%E7%83%AB,%E6%8C%89%E6%96%A4%E7%A7%B0%E9%A3%9F%E6%9D%90%E7%9A%84%E9%97%A8%E5%BA%97)
 
-[键盘版 餐馆常用设置](https://github.com/densen2014/docs/wiki/%E9%94%AE%E7%9B%98%E7%89%88-%E9%A4%90%E9%A6%86%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
+- [键盘版 餐馆常用设置](https://github.com/densen2014/docs/wiki/%E9%94%AE%E7%9B%98%E7%89%88-%E9%A4%90%E9%A6%86%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
 
-[餐台地图自定义设计器](https://github.com/densen2014/docs/wiki/%E9%A4%90%E5%8F%B0%E5%9C%B0%E5%9B%BE%E8%87%AA%E5%AE%9A%E4%B9%89%E8%AE%BE%E8%AE%A1%E5%99%A8)
+- [餐台地图自定义设计器](https://github.com/densen2014/docs/wiki/%E9%A4%90%E5%8F%B0%E5%9C%B0%E5%9B%BE%E8%87%AA%E5%AE%9A%E4%B9%89%E8%AE%BE%E8%AE%A1%E5%99%A8)
 
 </details>
 
