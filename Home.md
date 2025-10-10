@@ -29,39 +29,39 @@
 
 - 14.[销售‐单据更改销售员](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%8D%95%E6%8D%AE%E6%9B%B4%E6%94%B9%E9%94%80%E5%94%AE%E5%91%98)
 
-- 15. [销售‐开单界面修改单据日期](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E4%BF%AE%E6%94%B9%E5%8D%95%E6%8D%AE%E6%97%A5%E6%9C%9F)
+- 15.[销售‐开单界面修改单据日期](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E4%BF%AE%E6%94%B9%E5%8D%95%E6%8D%AE%E6%97%A5%E6%9C%9F)
 
-- 16. [销售‐开单界面弹出钱箱F11](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E5%BC%B9%E5%87%BA%E9%92%B1%E7%AE%B1F11)
+- 16.[销售‐开单界面弹出钱箱F11](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E5%BC%B9%E5%87%BA%E9%92%B1%E7%AE%B1F11)
 
-- 17. [销售‐开单选择计税模式和附加税5.2%](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%80%89%E6%8B%A9%E8%AE%A1%E7%A8%8E%E6%A8%A1%E5%BC%8F%E5%92%8C%E9%99%84%E5%8A%A0%E7%A8%8E5.2%25)
+- 17.[销售‐开单选择计税模式和附加税5.2%](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%80%89%E6%8B%A9%E8%AE%A1%E7%A8%8E%E6%A8%A1%E5%BC%8F%E5%92%8C%E9%99%84%E5%8A%A0%E7%A8%8E5.2%25)
 
-- 18. [销售‐打印礼品单给客户(小票样式)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%89%93%E5%8D%B0%E7%A4%BC%E5%93%81%E5%8D%95%E7%BB%99%E5%AE%A2%E6%88%B7(%E5%B0%8F%E7%A5%A8%E6%A0%B7%E5%BC%8F))
+- 18.[销售‐打印礼品单给客户(小票样式)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%89%93%E5%8D%B0%E7%A4%BC%E5%93%81%E5%8D%95%E7%BB%99%E5%AE%A2%E6%88%B7(%E5%B0%8F%E7%A5%A8%E6%A0%B7%E5%BC%8F))
 
-- 19. [销售‐开单页面显示行号](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%A1%B5%E9%9D%A2%E6%98%BE%E7%A4%BA%E8%A1%8C%E5%8F%B7)
+- 19.[销售‐开单页面显示行号](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%A1%B5%E9%9D%A2%E6%98%BE%E7%A4%BA%E8%A1%8C%E5%8F%B7)
 
-- 20. [销售‐输入停留在数量,价格,折扣 不打勾会往下一行](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E8%BE%93%E5%85%A5%E5%81%9C%E7%95%99%E5%9C%A8%E6%95%B0%E9%87%8F,%E4%BB%B7%E6%A0%BC,%E6%8A%98%E6%89%A3-%E4%B8%8D%E6%89%93%E5%8B%BE%E4%BC%9A%E5%BE%80%E4%B8%8B%E4%B8%80%E8%A1%8C)
+- 20.[销售‐输入停留在数量,价格,折扣 不打勾会往下一行](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E8%BE%93%E5%85%A5%E5%81%9C%E7%95%99%E5%9C%A8%E6%95%B0%E9%87%8F,%E4%BB%B7%E6%A0%BC,%E6%8A%98%E6%89%A3-%E4%B8%8D%E6%89%93%E5%8B%BE%E4%BC%9A%E5%BE%80%E4%B8%8B%E4%B8%80%E8%A1%8C)
 
-- 21. [销售‐开单页面显示商品打折后的价格](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%A1%B5%E9%9D%A2%E6%98%BE%E7%A4%BA%E5%95%86%E5%93%81%E6%89%93%E6%8A%98%E5%90%8E%E7%9A%84%E4%BB%B7%E6%A0%BC)
+- 21.[销售‐开单页面显示商品打折后的价格](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E9%A1%B5%E9%9D%A2%E6%98%BE%E7%A4%BA%E5%95%86%E5%93%81%E6%89%93%E6%8A%98%E5%90%8E%E7%9A%84%E4%BB%B7%E6%A0%BC)
 
-- 22. [销售‐开单添加备注信息](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E6%B7%BB%E5%8A%A0%E5%A4%87%E6%B3%A8%E4%BF%A1%E6%81%AF)
+- 22.[销售‐开单添加备注信息](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E6%B7%BB%E5%8A%A0%E5%A4%87%E6%B3%A8%E4%BF%A1%E6%81%AF)
 
-- 23. [销售‐开单启用 包数 功能](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%90%AF%E7%94%A8-%E5%8C%85%E6%95%B0--%E5%8A%9F%E8%83%BD)
+- 23.[销售‐开单启用 包数 功能](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%90%AF%E7%94%A8-%E5%8C%85%E6%95%B0--%E5%8A%9F%E8%83%BD)
 
-- 24. [销售‐开单启用 箱数 功能](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%90%AF%E7%94%A8-%E7%AE%B1%E6%95%B0-%E5%8A%9F%E8%83%BD)
+- 24.[销售‐开单启用 箱数 功能](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%90%AF%E7%94%A8-%E7%AE%B1%E6%95%B0-%E5%8A%9F%E8%83%BD)
 
-- 25. [销售‐启用客户价格追踪](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%90%AF%E7%94%A8%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E8%BF%BD%E8%B8%AA)
+- 25.[销售‐启用客户价格追踪](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%90%AF%E7%94%A8%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E8%BF%BD%E8%B8%AA)
 
-- 26. [销售‐开单使用价格2 或者其他价格](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E4%BD%BF%E7%94%A8%E4%BB%B7%E6%A0%BC2-%E6%88%96%E8%80%85%E5%85%B6%E4%BB%96%E4%BB%B7%E6%A0%BC)
+- 26.[销售‐开单使用价格2 或者其他价格](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E4%BD%BF%E7%94%A8%E4%BB%B7%E6%A0%BC2-%E6%88%96%E8%80%85%E5%85%B6%E4%BB%96%E4%BB%B7%E6%A0%BC)
 
-- 27. [销售‐开欠款的单据 后续再付款和查询](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E6%AC%A0%E6%AC%BE%E7%9A%84%E5%8D%95%E6%8D%AE-%E5%90%8E%E7%BB%AD%E5%86%8D%E4%BB%98%E6%AC%BE%E5%92%8C%E6%9F%A5%E8%AF%A2)
+- 27.[销售‐开欠款的单据 后续再付款和查询](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E6%AC%A0%E6%AC%BE%E7%9A%84%E5%8D%95%E6%8D%AE-%E5%90%8E%E7%BB%AD%E5%86%8D%E4%BB%98%E6%AC%BE%E5%92%8C%E6%9F%A5%E8%AF%A2)
 
-- 28. [销售‐核对开单数量进行对货](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%A0%B8%E5%AF%B9%E5%BC%80%E5%8D%95%E6%95%B0%E9%87%8F%E8%BF%9B%E8%A1%8C%E5%AF%B9%E8%B4%A7)
+- 28.[销售‐核对开单数量进行对货](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%A0%B8%E5%AF%B9%E5%BC%80%E5%8D%95%E6%95%B0%E9%87%8F%E8%BF%9B%E8%A1%8C%E5%AF%B9%E8%B4%A7)
 
-- 29. [销售‐销售员佣金和提成查询(包括添加开单流程)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E9%94%80%E5%94%AE%E5%91%98%E4%BD%A3%E9%87%91%E5%92%8C%E6%8F%90%E6%88%90%E6%9F%A5%E8%AF%A2(%E5%8C%85%E6%8B%AC%E6%B7%BB%E5%8A%A0%E5%BC%80%E5%8D%95%E6%B5%81%E7%A8%8B))
+- 29.[销售‐销售员佣金和提成查询(包括添加开单流程)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E9%94%80%E5%94%AE%E5%91%98%E4%BD%A3%E9%87%91%E5%92%8C%E6%8F%90%E6%88%90%E6%9F%A5%E8%AF%A2(%E5%8C%85%E6%8B%AC%E6%B7%BB%E5%8A%A0%E5%BC%80%E5%8D%95%E6%B5%81%E7%A8%8B))
 
-- 30. [销售‐开单输入第二个和第三个折扣(折后再折)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E7%AC%AC%E4%BA%8C%E4%B8%AA%E5%92%8C%E7%AC%AC%E4%B8%89%E4%B8%AA%E6%8A%98%E6%89%A3-%E6%8A%98%E5%90%8E%E5%86%8D%E6%8A%98)
+- 30.[销售‐开单输入第二个和第三个折扣(折后再折)](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E8%BE%93%E5%85%A5%E7%AC%AC%E4%BA%8C%E4%B8%AA%E5%92%8C%E7%AC%AC%E4%B8%89%E4%B8%AA%E6%8A%98%E6%89%A3-%E6%8A%98%E5%90%8E%E5%86%8D%E6%8A%98)
 
-- 31. [销售‐开单结账后自动发送excel和PDF到客户邮箱](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%BB%93%E8%B4%A6%E5%90%8E%E5%8F%91%E9%80%81excel%E5%92%8CPDF%E5%88%B0%E5%AE%A2%E6%88%B7%E9%82%AE%E7%AE%B1)
+- 31.[销售‐开单结账后自动发送excel和PDF到客户邮箱](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%BB%93%E8%B4%A6%E5%90%8E%E5%8F%91%E9%80%81excel%E5%92%8CPDF%E5%88%B0%E5%AE%A2%E6%88%B7%E9%82%AE%E7%AE%B1)
 
 **商品**
 - [商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
