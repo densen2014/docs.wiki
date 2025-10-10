@@ -8,14 +8,7 @@ JOVENRES 餐馆软件 算账说明书
 
 [键盘版 餐馆常用设置](https://github.com/densen2014/docs/wiki/%E9%94%AE%E7%9B%98%E7%89%88-%E9%A4%90%E9%A6%86%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE)
 
-
-</details>
-
-#### 餐台设计器
-
-<details>
-
-![image](https://github.com/user-attachments/assets/1749542b-cafa-4dc2-bf24-452c0a43b3ea)
+[餐台地图自定义设计器](https://github.com/densen2014/docs/wiki/%E9%A4%90%E5%8F%B0%E5%9C%B0%E5%9B%BE%E8%87%AA%E5%AE%9A%E4%B9%89%E8%AE%BE%E8%AE%A1%E5%99%A8)
 
 </details>
 
