@@ -64,62 +64,62 @@
 - 31.[销售‐开单结账后自动发送excel和PDF到客户邮箱](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%BB%93%E8%B4%A6%E5%90%8E%E5%8F%91%E9%80%81excel%E5%92%8CPDF%E5%88%B0%E5%AE%A2%E6%88%B7%E9%82%AE%E7%AE%B1)
 
 **商品**
-- [商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
+- S1.[商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
-- [商品-单个添加新商品](https://github.com/densen2014/docs/wiki/%E5%8D%95%E4%B8%AA%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
+- S2.[商品-单个添加新商品](https://github.com/densen2014/docs/wiki/%E5%8D%95%E4%B8%AA%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
 
-- [商品‐自动生成编号和条形码](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E8%87%AA%E5%8A%A8%E7%94%9F%E6%88%90%E7%BC%96%E5%8F%B7%E5%92%8C%E6%9D%A1%E5%BD%A2%E7%A0%81)
+- S3.[商品‐自动生成编号和条形码](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E8%87%AA%E5%8A%A8%E7%94%9F%E6%88%90%E7%BC%96%E5%8F%B7%E5%92%8C%E6%9D%A1%E5%BD%A2%E7%A0%81)
 
-- [商品-快速录入‐批量添加新商品](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
+- S4.[商品-快速录入‐批量添加新商品](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
 
-- [商品-快速录入‐批量添加新商品(Excel版)](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81-Excel%E7%89%88)
+- S5.[商品-快速录入‐批量添加新商品(Excel版)](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81-Excel%E7%89%88)
 
-- [商品-快速录入‐通用功能介绍](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E9%80%9A%E7%94%A8%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
+- S6.[商品-快速录入‐通用功能介绍](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E9%80%9A%E7%94%A8%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
 
-- [商品‐存入商品的图片](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%AD%98%E5%85%A5%E5%95%86%E5%93%81%E7%9A%84%E5%9B%BE%E7%89%87)
+- S7.[商品‐存入商品的图片](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%AD%98%E5%85%A5%E5%95%86%E5%93%81%E7%9A%84%E5%9B%BE%E7%89%87)
 
-- [商品‐商品列表直接批量修改价格,供应商,类别,税率,名称,折扣](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E7%9B%B4%E6%8E%A5%E6%89%B9%E9%87%8F%E4%BF%AE%E6%94%B9%E4%BB%B7%E6%A0%BC,%E4%BE%9B%E5%BA%94%E5%95%86,%E7%B1%BB%E5%88%AB,%E7%A8%8E%E7%8E%87,%E5%90%8D%E7%A7%B0,%E6%8A%98%E6%89%A3)
+- S8.[商品‐商品列表直接批量修改价格,供应商,类别,税率,名称,折扣](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E7%9B%B4%E6%8E%A5%E6%89%B9%E9%87%8F%E4%BF%AE%E6%94%B9%E4%BB%B7%E6%A0%BC,%E4%BE%9B%E5%BA%94%E5%95%86,%E7%B1%BB%E5%88%AB,%E7%A8%8E%E7%8E%87,%E5%90%8D%E7%A7%B0,%E6%8A%98%E6%89%A3)
 
-- [商品‐商品列表显示列(完整版显示列)](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E6%98%BE%E7%A4%BA%E5%88%97(%E5%AE%8C%E6%95%B4%E7%89%88%E6%98%BE%E7%A4%BA%E5%88%97))
+- S9.[商品‐商品列表显示列(完整版显示列)](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E6%98%BE%E7%A4%BA%E5%88%97(%E5%AE%8C%E6%95%B4%E7%89%88%E6%98%BE%E7%A4%BA%E5%88%97))
 
-- [商品‐商品列表显示供应商列表和类别列表查询](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E6%98%BE%E7%A4%BA%E4%BE%9B%E5%BA%94%E5%95%86%E5%88%97%E8%A1%A8%E5%92%8C%E7%B1%BB%E5%88%AB%E5%88%97%E8%A1%A8%E6%9F%A5%E8%AF%A2)
+- S10.[商品‐商品列表显示供应商列表和类别列表查询](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E6%98%BE%E7%A4%BA%E4%BE%9B%E5%BA%94%E5%95%86%E5%88%97%E8%A1%A8%E5%92%8C%E7%B1%BB%E5%88%AB%E5%88%97%E8%A1%A8%E6%9F%A5%E8%AF%A2)
 
-- [商品-商品列表导出Excel表格](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E5%AF%BC%E5%87%BAExcel%E8%A1%A8%E6%A0%BC)
+- S11.[商品-商品列表导出Excel表格](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E5%AF%BC%E5%87%BAExcel%E8%A1%A8%E6%A0%BC)
 
-- [商品‐商品列表显示所有的商品(输入* 然后查询)](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E6%98%BE%E7%A4%BA%E6%89%80%E6%9C%89%E7%9A%84%E5%95%86%E5%93%81(%E8%BE%93%E5%85%A5*-%E7%84%B6%E5%90%8E%E6%9F%A5%E8%AF%A2))
+- S12.[商品‐商品列表显示所有的商品(输入* 然后查询)](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E6%98%BE%E7%A4%BA%E6%89%80%E6%9C%89%E7%9A%84%E5%95%86%E5%93%81(%E8%BE%93%E5%85%A5*-%E7%84%B6%E5%90%8E%E6%9F%A5%E8%AF%A2))
 
-- [商品-进货界面 导出商品的Excel表格](https://github.com/densen2014/docs/wiki/%E8%BF%9B%E8%B4%A7%E7%95%8C%E9%9D%A2-%E5%AF%BC%E5%87%BA%E5%95%86%E5%93%81%E7%9A%84Excel%E8%A1%A8%E6%A0%BC)
+- S13.[商品-进货界面 导出商品的Excel表格](https://github.com/densen2014/docs/wiki/%E8%BF%9B%E8%B4%A7%E7%95%8C%E9%9D%A2-%E5%AF%BC%E5%87%BA%E5%95%86%E5%93%81%E7%9A%84Excel%E8%A1%A8%E6%A0%BC)
 
-- [商品‐进货入库是否更新进货价模式选择](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E8%BF%9B%E8%B4%A7%E5%85%A5%E5%BA%93%E6%98%AF%E5%90%A6%E6%9B%B4%E6%96%B0%E8%BF%9B%E8%B4%A7%E4%BB%B7%E6%A8%A1%E5%BC%8F%E9%80%89%E6%8B%A9)
+- S14.[商品‐进货入库是否更新进货价模式选择](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E8%BF%9B%E8%B4%A7%E5%85%A5%E5%BA%93%E6%98%AF%E5%90%A6%E6%9B%B4%E6%96%B0%E8%BF%9B%E8%B4%A7%E4%BB%B7%E6%A8%A1%E5%BC%8F%E9%80%89%E6%8B%A9)
 
-- [商品-SMART添加 自动存入商品 没有录入过系统的商品](https://github.com/densen2014/docs/wiki/%E8%87%AA%E5%8A%A8%E5%AD%98%E5%85%A5%E5%95%86%E5%93%81-%E6%B2%A1%E6%9C%89%E5%BD%95%E5%85%A5%E8%BF%87%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%95%86%E5%93%81-%E8%87%AA%E5%8A%A8%E6%B7%BB%E5%8A%A0-SMART%E6%B7%BB%E5%8A%A0)
+- S15.[商品-SMART添加 自动存入商品 没有录入过系统的商品](https://github.com/densen2014/docs/wiki/%E8%87%AA%E5%8A%A8%E5%AD%98%E5%85%A5%E5%95%86%E5%93%81-%E6%B2%A1%E6%9C%89%E5%BD%95%E5%85%A5%E8%BF%87%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%95%86%E5%93%81-%E8%87%AA%E5%8A%A8%E6%B7%BB%E5%8A%A0-SMART%E6%B7%BB%E5%8A%A0)
 
-- [商品-查看单个商品的 进货和销售记录](https://github.com/densen2014/docs/wiki/%E6%9F%A5%E7%9C%8B%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E7%9A%84-%E8%BF%9B%E8%B4%A7-%E9%94%80%E5%94%AE%E8%AE%B0%E5%BD%95)
+- S16.[商品-查看单个商品的 进货和销售记录](https://github.com/densen2014/docs/wiki/%E6%9F%A5%E7%9C%8B%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E7%9A%84-%E8%BF%9B%E8%B4%A7-%E9%94%80%E5%94%AE%E8%AE%B0%E5%BD%95)
 
-- [商品‐启用库存警报 低于下限数量后会提醒补货](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%90%AF%E7%94%A8%E5%BA%93%E5%AD%98%E8%AD%A6%E6%8A%A5-%E4%BD%8E%E4%BA%8E%E4%B8%8B%E9%99%90%E6%95%B0%E9%87%8F%E5%90%8E%E4%BC%9A%E6%8F%90%E9%86%92%E8%A1%A5%E8%B4%A7)
+- S17.[商品‐启用库存警报 低于下限数量后会提醒补货](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%90%AF%E7%94%A8%E5%BA%93%E5%AD%98%E8%AD%A6%E6%8A%A5-%E4%BD%8E%E4%BA%8E%E4%B8%8B%E9%99%90%E6%95%B0%E9%87%8F%E5%90%8E%E4%BC%9A%E6%8F%90%E9%86%92%E8%A1%A5%E8%B4%A7)
 
-- [商品‐库存警报 提示库存上限数量进行订货](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%BA%93%E5%AD%98%E8%AD%A6%E6%8A%A5-%E6%8F%90%E7%A4%BA%E5%BA%93%E5%AD%98%E4%B8%8A%E9%99%90%E6%95%B0%E9%87%8F%E8%BF%9B%E8%A1%8C%E8%AE%A2%E8%B4%A7)
+- S18.[商品‐库存警报 提示库存上限数量进行订货](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%BA%93%E5%AD%98%E8%AD%A6%E6%8A%A5-%E6%8F%90%E7%A4%BA%E5%BA%93%E5%AD%98%E4%B8%8A%E9%99%90%E6%95%B0%E9%87%8F%E8%BF%9B%E8%A1%8C%E8%AE%A2%E8%B4%A7)
 
-- [商品-价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
+- S19.[商品-价格对比 对比老的进货价/销售价和新的进货价/销售价 说明书](https://github.com/densen2014/docs/wiki/%E4%BB%B7%E6%A0%BC%E5%AF%B9%E6%AF%94-%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
-- [商品‐商品列表视图功能](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E8%A7%86%E5%9B%BE%E5%8A%9F%E8%83%BD)
+- S20.[商品‐商品列表视图功能](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E8%A7%86%E5%9B%BE%E5%8A%9F%E8%83%BD)
 
 
 
 **客户**
-- [客户‐新添客户资料](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%96%B0%E6%B7%BB%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99)
+- K1.[客户‐新添客户资料](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%96%B0%E6%B7%BB%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99)
 
-- [客户‐修改客户的默认价格和折扣](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E4%BF%AE%E6%94%B9%E5%AE%A2%E6%88%B7%E7%9A%84%E9%BB%98%E8%AE%A4%E4%BB%B7%E6%A0%BC%E5%92%8C%E6%8A%98%E6%89%A3)
+- K2.[客户‐修改客户的默认价格和折扣](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E4%BF%AE%E6%94%B9%E5%AE%A2%E6%88%B7%E7%9A%84%E9%BB%98%E8%AE%A4%E4%BB%B7%E6%A0%BC%E5%92%8C%E6%8A%98%E6%89%A3)
 
-- [客户‐客户列表打开更多显示列](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E5%88%97%E8%A1%A8%E6%89%93%E5%BC%80%E6%9B%B4%E5%A4%9A%E6%98%BE%E7%A4%BA%E5%88%97)
+- K3.[客户‐客户列表打开更多显示列](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E5%88%97%E8%A1%A8%E6%89%93%E5%BC%80%E6%9B%B4%E5%A4%9A%E6%98%BE%E7%A4%BA%E5%88%97)
 
-- [客户‐客户列表导出Excel](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E5%88%97%E8%A1%A8%E5%AF%BC%E5%87%BAExcel)
+- K4.[客户‐客户列表导出Excel](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E5%88%97%E8%A1%A8%E5%AF%BC%E5%87%BAExcel)
 
-- [客户‐客户的服务登记表](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E7%9A%84%E6%9C%8D%E5%8A%A1%E7%99%BB%E8%AE%B0%E8%A1%A8)
+- K5.[客户‐客户的服务登记表](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E5%AE%A2%E6%88%B7%E7%9A%84%E6%9C%8D%E5%8A%A1%E7%99%BB%E8%AE%B0%E8%A1%A8)
 
-- [客户‐未使用的Vale单查询](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%9C%AA%E4%BD%BF%E7%94%A8%E7%9A%84Vale%E5%8D%95%E6%9F%A5%E8%AF%A2)
+- K6.[客户‐未使用的Vale单查询](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%9C%AA%E4%BD%BF%E7%94%A8%E7%9A%84Vale%E5%8D%95%E6%9F%A5%E8%AF%A2)
 
-- [客户‐打印客户的出货单](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%89%93%E5%8D%B0%E5%AE%A2%E6%88%B7%E7%9A%84%E5%87%BA%E8%B4%A7%E5%8D%95)
+- K7.[客户‐打印客户的出货单](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%89%93%E5%8D%B0%E5%AE%A2%E6%88%B7%E7%9A%84%E5%87%BA%E8%B4%A7%E5%8D%95)
 
 **报表**
 - [报表‐日报表 查询,打印,总结](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%97%A5%E6%8A%A5%E8%A1%A8-%E6%9F%A5%E8%AF%A2,%E6%89%93%E5%8D%B0,%E6%80%BB%E7%BB%93)
