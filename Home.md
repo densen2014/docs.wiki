@@ -67,6 +67,8 @@
 
 - [开单上传verifactu流程](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%8D%95%E4%B8%8A%E4%BC%A0verifactu%E6%B5%81%E7%A8%8B)
 
+- [Verifactu 开正式发票 带客户资料的发票](https://github.com/densen2014/docs/wiki/Verifactu-%E5%BC%80%E6%AD%A3%E5%BC%8F%E5%8F%91%E7%A5%A8-%E5%B8%A6%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99%E7%9A%84%E5%8F%91%E7%A5%A8)
+
 - [如何开启和关闭Verifactu上传按钮](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
 
 **商品**
