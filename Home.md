@@ -65,6 +65,8 @@
 
 **Verifactu 说明书**
 
+- [如何开启和关闭Verifactu上传按钮](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
+
 - [开单上传verifactu流程](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%8D%95%E4%B8%8A%E4%BC%A0verifactu%E6%B5%81%E7%A8%8B)
 
 - [Verifactu 打印退货单](https://github.com/densen2014/docs/wiki/Verifactu-%E6%89%93%E5%8D%B0%E9%80%80%E8%B4%A7%E5%8D%95)
@@ -73,7 +75,7 @@
 
 - [Verifactu 普通小票转成带客户资料发票](https://github.com/densen2014/docs/wiki/Verifactu-%E6%99%AE%E9%80%9A%E5%B0%8F%E7%A5%A8%E8%BD%AC%E6%88%90%E5%B8%A6%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99%E5%8F%91%E7%A5%A8)
 
-- [如何开启和关闭Verifactu上传按钮](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
+
 
 - [verifactu 批量去除客户资料税号栏里面带 ‐ 的符号](https://github.com/densen2014/docs/wiki/verifactu-%E5%8E%BB%E9%99%A4%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99%E7%A8%8E%E5%8F%B7%E6%A0%8F%E9%87%8C%E9%9D%A2%E5%B8%A6-%E2%80%90-%E7%9A%84%E7%AC%A6%E5%8F%B7)
 
