@@ -77,7 +77,7 @@
 
 - [Verifactu 给客户开附加税 5.2%](https://github.com/densen2014/docs/wiki/Verifactu-%E7%BB%99%E5%AE%A2%E6%88%B7%E5%BC%80%E9%99%84%E5%8A%A0%E7%A8%8E-5.2%25)
 
-
+- [Verifactu 选择税收模式 不含税 海岛税 出口税](https://github.com/densen2014/docs/wiki/Verifactu-%E9%80%89%E6%8B%A9%E7%A8%8E%E6%94%B6%E6%A8%A1%E5%BC%8F-%E4%B8%8D%E5%90%AB%E7%A8%8E-%E6%B5%B7%E5%B2%9B%E7%A8%8E-%E5%87%BA%E5%8F%A3%E7%A8%8E)
 
 - [verifactu 批量去除客户资料税号栏里面带 ‐ 的符号](https://github.com/densen2014/docs/wiki/verifactu-%E5%8E%BB%E9%99%A4%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99%E7%A8%8E%E5%8F%B7%E6%A0%8F%E9%87%8C%E9%9D%A2%E5%B8%A6-%E2%80%90-%E7%9A%84%E7%AC%A6%E5%8F%B7)
 
