@@ -202,7 +202,7 @@
 
 - [功能性‐开单界面输入框显示大字体](https://github.com/densen2014/docs/wiki/%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E8%BE%93%E5%85%A5%E6%A1%86%E6%98%BE%E7%A4%BA%E5%A4%A7%E5%AD%97%E4%BD%93)
 
-- [功能性‐结账打印百分比VALE单送给客户(做活动)](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E7%BB%93%E8%B4%A6%E6%89%93%E5%8D%B0%E7%99%BE%E5%88%86%E6%AF%94VALE%E5%8D%95%E9%80%81%E7%BB%99%E5%AE%A2%E6%88%B7(%E5%81%9A%E6%B4%BB%E5%8A%A8))
+- [功能性‐结账打印百分比VALE单送给客户(做活动)](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E7%BB%93%E8%B4%A6%E6%89%93%E5%8D%B0%E7%99%BE%E5%88%86%E6%AF%94VALE%E5%8D%95%E9%80%81%E7%BB%99%E5%AE%A2%E6%88%B7-%E5%81%9A%E6%B4%BB%E5%8A%A8)
 
 - [功能性‐A4发票和ALBARAN打印固定份数](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90A4%E5%8F%91%E7%A5%A8%E5%92%8CALBARAN%E6%89%93%E5%8D%B0%E5%9B%BA%E5%AE%9A%E4%BB%BD%E6%95%B0)
 
