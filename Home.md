@@ -73,6 +73,8 @@
 
 - [如何开启和关闭Verifactu上传按钮](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
 
+- [verifactu 去除客户资料税号栏里面带 ‐ 的符号](https://github.com/densen2014/docs/wiki/verifactu-%E5%8E%BB%E9%99%A4%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99%E7%A8%8E%E5%8F%B7%E6%A0%8F%E9%87%8C%E9%9D%A2%E5%B8%A6-%E2%80%90-%E7%9A%84%E7%AC%A6%E5%8F%B7)
+
 **商品**
 - S1.[商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
