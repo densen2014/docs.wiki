@@ -65,7 +65,7 @@
 
 **Verifactu 说明书**
 
-- [如何开启和关闭Verifactu上传按钮](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
+- [如何开启和关闭Verifactu上传按钮 在2026年1月1号打开](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
 
 - [开单上传verifactu流程](https://github.com/densen2014/docs/wiki/%E5%BC%80%E5%8D%95%E4%B8%8A%E4%BC%A0verifactu%E6%B5%81%E7%A8%8B)
 
