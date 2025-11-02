@@ -89,6 +89,8 @@
 
 - [Verifactu 断网未上传的发票 重新一键上传](https://github.com/densen2014/docs/wiki/Verifactu-%E6%96%AD%E7%BD%91%E6%9C%AA%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%8F%91%E7%A5%A8-%E9%87%8D%E6%96%B0%E4%B8%80%E9%94%AE%E4%B8%8A%E4%BC%A0)
 
+- [Verifactu 免税商品,耗材的发票.房屋预留款发票,延期增值税发票等等...](https://github.com/densen2014/docs/wiki/Verifactu-%E7%AE%97%E8%B4%A6%E8%AF%B4%E6%98%8E%E4%B9%A6#%E5%95%86%E5%93%81%E7%94%B5%E5%AD%90%E5%8F%91%E7%A5%A8%E9%80%89%E9%A1%B9)
+
 **商品**
 - S1.[商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
 
