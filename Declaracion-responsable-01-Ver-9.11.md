@@ -1,3 +1,4 @@
+Densen TPV 01
 
 ![Declaracion responsable Verifactu 01 ver9 11 conv 1](https://github.com/user-attachments/assets/a269a8c4-d34a-4844-bbad-1b62209a4123)
 ![Declaracion responsable Verifactu 01 ver9 11 conv 2](https://github.com/user-attachments/assets/0d976594-8d75-4ba9-8ad8-ea4e3a8c760c)
