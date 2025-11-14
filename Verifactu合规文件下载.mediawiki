@@ -3,4 +3,4 @@
 <img width="2502" height="1075" alt="4db34ff3ab44209c8ac42dfdca004a4f" src="https://github.com/user-attachments/assets/bd103ede-b19d-4236-99a7-6c4cd5d38f7d" />
 
 
-[下载PDF通道](https://github.com/densen2014/docs/wiki/Declaracion-historico-responsable-del-sistema-informatico-de-facturacion-Verifactu)
+下载PDF通道: https://github.com/densen2014/docs/wiki/Declaracion-historico-responsable-del-sistema-informatico-de-facturacion-Verifactu
