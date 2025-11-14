@@ -91,7 +91,7 @@
 
 - [Verifactu 免税商品,耗材的发票.房屋预留款发票,延期增值税发票等等...](https://github.com/densen2014/docs/wiki/Verifactu-%E7%AE%97%E8%B4%A6%E8%AF%B4%E6%98%8E%E4%B9%A6#%E5%95%86%E5%93%81%E7%94%B5%E5%AD%90%E5%8F%91%E7%A5%A8%E9%80%89%E9%A1%B9)
 
-- [Verifactu合规文件下载](https://github.com/densen2014/docs/wiki/Verifactu%E5%90%88%E8%A7%84%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD)
+- [Verifactu合规文件下载 税务局来店里检查需要出示的证明](https://github.com/densen2014/docs/wiki/Verifactu%E5%90%88%E8%A7%84%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD)
 
 **商品**
 - S1.[商品-添加新的商品类别](https://github.com/densen2014/docs/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%95%86%E5%93%81%E7%B1%BB%E5%88%AB)
