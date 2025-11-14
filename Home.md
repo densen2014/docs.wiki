@@ -259,7 +259,9 @@
 
 - [TICKETBAI 税务局认证](https://github.com/densen2014/docs/wiki/TicketBAI)
 
-- [Verifactu 合规声明](https://github.com/densen2014/docs/wiki/Verifactu-%E5%90%88%E8%A7%84%E5%A3%B0%E6%98%8E)
+- [Verifactu 声明](https://github.com/densen2014/docs/wiki/Verifactu-%E5%90%88%E8%A7%84%E5%A3%B0%E6%98%8E)
+
+- [Verifactu 合规声明PDF 历史版本合集](https://github.com/densen2014/docs/wiki/Declaracion-historico-responsable-del-sistema-informatico-de-facturacion-Verifactu)
 -------------------------------
 其他问题可以联系我们的客服微信
 
