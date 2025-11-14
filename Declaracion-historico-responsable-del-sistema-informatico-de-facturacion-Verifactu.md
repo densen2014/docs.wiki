@@ -11,6 +11,8 @@ Densen tpv codigo: 01
 
 
 Jovenres: 02
+<img width="74" height="86" alt="fa9388253eb1831339b43ed278c74980" src="https://github.com/user-attachments/assets/6e1e4086-b0dd-410e-a6cc-58d81663aa67" />
+
 
 - Declaracion responsable Jovenres 02 Ver 0.11 : [Declaracion responsable Verifactu 02 ver 0.11.pdf](https://github.com/user-attachments/files/23547507/Declaracion.responsable.Verifactu.02.ver.0.11.pdf)
 
