@@ -62,6 +62,13 @@ https://mp.app1.es/api/getProduct?id={densenID}&token={token}
             "unitsInStock": 81,
             "pricePurchase": 0,
             "unitPrice": 0.0100,
+            "unitPrice2": 0.0100,
+            "unitPrice3": 0.0100,
+            "unitPrice4": 0.0100,
+            "unitPrice5": 0.0100,
+            "unitPrice6": 0.0100,
+            "unitPrice7": 0.0100,
+            "unitPrice8": 0.0100, 
             "tax": 0.21,
             "discount": 0,
             "lastModify": "2025-03-12",
@@ -78,6 +85,13 @@ https://mp.app1.es/api/getProduct?id={densenID}&token={token}
             "unitsInStock": 61,
             "pricePurchase": 0.0000,
             "unitPrice": 10.0000,
+            "unitPrice2": 0.0100,
+            "unitPrice3": 0.0100,
+            "unitPrice4": 0.0100,
+            "unitPrice5": 0.0100,
+            "unitPrice6": 0.0100,
+            "unitPrice7": 0.0100,
+            "unitPrice8": 0.0100, 
             "tax": 0.21,
             "discount": 0
         }
@@ -147,6 +161,13 @@ ProductName: 名称
 UnitsInStock: 库存
 PricePurchase: 进价
 UnitPrice: 售价
+UnitPrice2: 售价2
+UnitPrice3: 售价3
+UnitPrice4: 售价4
+UnitPrice5: 售价5
+UnitPrice6: 售价6
+UnitPrice7: 售价7
+UnitPrice8: 售价8
 Tax: 税%
 Discount: 折扣
 ```
@@ -218,6 +239,13 @@ https://mp.app1.es/api/help
   &quot;productName&quot;: &quot;阿香婆 人头牛马炸酱面&quot;,
   &quot;pricePurchase&quot;: 0,
   &quot;unitPrice&quot;: 10.99,
+  &quot;unitPrice2&quot;: 10.99,
+  &quot;unitPrice3&quot;: 10.99,
+  &quot;unitPrice4&quot;: 10.99,
+  &quot;unitPrice5&quot;: 10.99,
+  &quot;unitPrice6&quot;: 10.99,
+  &quot;unitPrice7&quot;: 10.99,
+  &quot;unitPrice8&quot;: 10.99,
   &quot;tax&quot;: null,
   &quot;discount&quot;: 0,
   &quot;quantityPerUnit&quot;: 1,
@@ -257,6 +285,13 @@ https://mp.app1.es/api/help
   &quot;productName&quot;: &quot;阿香婆 人头牛马炸酱面&quot;,
   &quot;pricePurchase&quot;: 0,
   &quot;unitPrice&quot;: 10.99,
+  &quot;unitPrice2&quot;: 10.99,
+  &quot;unitPrice3&quot;: 10.99,
+  &quot;unitPrice4&quot;: 10.99,
+  &quot;unitPrice5&quot;: 10.99,
+  &quot;unitPrice6&quot;: 10.99,
+  &quot;unitPrice7&quot;: 10.99,
+  &quot;unitPrice8&quot;: 10.99,
   &quot;tax&quot;: null,
   &quot;discount&quot;: 0,
   &quot;quantityPerUnit&quot;: 1,
