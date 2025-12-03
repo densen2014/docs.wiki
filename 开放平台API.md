@@ -260,6 +260,8 @@ https://mp.app1.es/api/updateProduct/{densenID}/{int:token}
 
 Body json 格式提交 item, 当 ProductID 不提交, 系统会根据 BarCode 关联商品更新资料
 
+价格2-价格8为可选(可空,非必须提交)字段.
+
 https://mp.app1.es/api/help
 
 <span class='m3'>
