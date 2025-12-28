@@ -10,6 +10,8 @@ JOVENRES 餐馆软件 算账说明书
 
 - [餐台地图自定义设计器](https://github.com/densen2014/docs/wiki/%E9%A4%90%E5%8F%B0%E5%9C%B0%E5%9B%BE%E8%87%AA%E5%AE%9A%E4%B9%89%E8%AE%BE%E8%AE%A1%E5%99%A8)
 
+- [餐饮 小费功能](https://github.com/densen2014/docs/wiki/%E9%A4%90%E9%A5%AE-%E5%B0%8F%E8%B4%B9%E5%8A%9F%E8%83%BD)
+
 </details>
 
 #### 类别和商品
