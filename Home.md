@@ -65,6 +65,8 @@
 
 - 32.[销售‐编辑单据 编辑已经结账过的单据](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E7%BC%96%E8%BE%91%E5%B7%B2%E7%BB%8F%E5%BC%80%E8%BF%87%E7%9A%84%E5%8D%95%E6%8D%AE)
 
+- 33.[销售‐在经营记录选择欠款单据直接付款](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%9C%A8%E7%BB%8F%E8%90%A5%E8%AE%B0%E5%BD%95%E9%80%89%E6%8B%A9%E6%AC%A0%E6%AC%BE%E5%8D%95%E6%8D%AE%E7%9B%B4%E6%8E%A5%E4%BB%98%E6%AC%BE)
+
 **Verifactu 说明书**
 
 - [如何开启和关闭Verifactu上传按钮 在2026年1月1号打开](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
