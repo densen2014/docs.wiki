@@ -63,7 +63,7 @@
 
 - 31.[销售‐开单结账后自动发送excel和PDF到客户邮箱](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E7%BB%93%E8%B4%A6%E5%90%8E%E5%8F%91%E9%80%81excel%E5%92%8CPDF%E5%88%B0%E5%AE%A2%E6%88%B7%E9%82%AE%E7%AE%B1)
 
-- 32.[销售‐编辑已经结账过的单据](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E7%BC%96%E8%BE%91%E5%B7%B2%E7%BB%8F%E5%BC%80%E8%BF%87%E7%9A%84%E5%8D%95%E6%8D%AE)
+- 32.[销售‐编辑单据 编辑已经结账过的单据](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E7%BC%96%E8%BE%91%E5%B7%B2%E7%BB%8F%E5%BC%80%E8%BF%87%E7%9A%84%E5%8D%95%E6%8D%AE)
 
 **Verifactu 说明书**
 
