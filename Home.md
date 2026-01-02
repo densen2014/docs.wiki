@@ -192,9 +192,9 @@
 
 - B13.[报表‐经营总计 查询店里的营业总金额](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E7%BB%8F%E8%90%A5%E6%80%BB%E8%AE%A1-%E6%9F%A5%E8%AF%A2%E5%BA%97%E9%87%8C%E7%9A%84%E8%90%A5%E4%B8%9A%E6%80%BB%E9%87%91%E9%A2%9D)
 
-- B14.[报表‐报表中心](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%8A%A5%E8%A1%A8%E4%B8%AD%E5%BF%83)
+- B14.[报表‐进货统计](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E8%BF%9B%E8%B4%A7%E7%BB%9F%E8%AE%A1)
 
-- B15.[报表‐进货统计](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E8%BF%9B%E8%B4%A7%E7%BB%9F%E8%AE%A1)
+- B15.[报表‐报表中心](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%8A%A5%E8%A1%A8%E4%B8%AD%E5%BF%83)
 
 **通用设置**
 - [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
