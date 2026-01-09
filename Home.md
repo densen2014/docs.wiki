@@ -71,6 +71,8 @@
 
 - 35.[销售‐单据导出PDF或者Excel格式](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%8D%95%E6%8D%AE%E5%AF%BC%E5%87%BAPDF%E6%88%96%E8%80%85Excel%E6%A0%BC%E5%BC%8F)
 
+- 36.[销售‐打印A4发票或者ALBARAN显示3位小数](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%89%93%E5%8D%B0A4%E5%8F%91%E7%A5%A8%E6%88%96%E8%80%85ALBARAN%E6%98%BE%E7%A4%BA3%E4%BD%8D%E5%B0%8F%E6%95%B0)
+
 **Verifactu 说明书**
 
 - [如何开启和关闭Verifactu上传按钮 在2026年1月1号打开](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
