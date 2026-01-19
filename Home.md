@@ -75,6 +75,8 @@
 
 - 37.[销售‐打开挂单后 保持挂单列表不关闭](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%89%93%E5%BC%80%E6%8C%82%E5%8D%95%E5%90%8E-%E4%BF%9D%E6%8C%81%E6%8C%82%E5%8D%95%E5%88%97%E8%A1%A8%E4%B8%8D%E5%85%B3%E9%97%AD)
 
+- 38.[销售‐删除一行商品显示确认对话框 防止误删](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%88%A0%E9%99%A4%E4%B8%80%E8%A1%8C%E5%95%86%E5%93%81%E6%98%BE%E7%A4%BA%E7%A1%AE%E8%AE%A4%E5%AF%B9%E8%AF%9D%E6%A1%86-%E9%98%B2%E6%AD%A2%E8%AF%AF%E5%88%A0)
+
 
 **Verifactu 说明书**
 
