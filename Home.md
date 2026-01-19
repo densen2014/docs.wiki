@@ -77,6 +77,7 @@
 
 - 38.[销售‐删除一行商品显示确认对话框 防止误删](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%88%A0%E9%99%A4%E4%B8%80%E8%A1%8C%E5%95%86%E5%93%81%E6%98%BE%E7%A4%BA%E7%A1%AE%E8%AE%A4%E5%AF%B9%E8%AF%9D%E6%A1%86-%E9%98%B2%E6%AD%A2%E8%AF%AF%E5%88%A0)
 
+- 39.[销售‐Excel快速导入订单到开单界面 自动读取商品信息](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90Excel%E5%BF%AB%E9%80%9F%E5%AF%BC%E5%85%A5%E8%AE%A2%E5%8D%95%E5%88%B0%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2-%E8%87%AA%E5%8A%A8%E8%AF%BB%E5%8F%96%E5%95%86%E5%93%81%E4%BF%A1%E6%81%AF)
 
 **Verifactu 说明书**
 
