@@ -49,7 +49,7 @@
 
 - 24.[销售‐开单启用 箱数 功能](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E5%90%AF%E7%94%A8-%E7%AE%B1%E6%95%B0-%E5%8A%9F%E8%83%BD)
 
-- 25.[销售‐启用客户价格追踪](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%90%AF%E7%94%A8%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E8%BF%BD%E8%B8%AA)
+- 25.[销售‐启用客户价格追踪 显示给指定上一次销售的专属卖价](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%90%AF%E7%94%A8%E5%AE%A2%E6%88%B7%E4%BB%B7%E6%A0%BC%E8%BF%BD%E8%B8%AA)
 
 - 26.[销售‐开单使用价格2 或者其他价格](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E5%BC%80%E5%8D%95%E4%BD%BF%E7%94%A8%E4%BB%B7%E6%A0%BC2-%E6%88%96%E8%80%85%E5%85%B6%E4%BB%96%E4%BB%B7%E6%A0%BC)
 
