@@ -73,6 +73,9 @@
 
 - 36.[销售‐打印A4发票或者ALBARAN显示3位小数](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%89%93%E5%8D%B0A4%E5%8F%91%E7%A5%A8%E6%88%96%E8%80%85ALBARAN%E6%98%BE%E7%A4%BA3%E4%BD%8D%E5%B0%8F%E6%95%B0)
 
+- 37.[销售‐打开挂单后 保持挂单列表不关闭](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E6%89%93%E5%BC%80%E6%8C%82%E5%8D%95%E5%90%8E-%E4%BF%9D%E6%8C%81%E6%8C%82%E5%8D%95%E5%88%97%E8%A1%A8%E4%B8%8D%E5%85%B3%E9%97%AD)
+
+
 **Verifactu 说明书**
 
 - [如何开启和关闭Verifactu上传按钮 在2026年1月1号打开](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
