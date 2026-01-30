@@ -1,3 +1,5 @@
+## 商品‐商品列表显示所有的商品(输入* 然后查询)
+
 <img width="1032" height="388" alt="2e546817a39b9ae33913f6a4a13cc38" src="https://github.com/user-attachments/assets/40d53671-d431-4b37-9d8c-84bc089ed102" />
 <img width="1179" height="632" alt="86f509c8a05c3c93ce265432a52d3ac" src="https://github.com/user-attachments/assets/3336c8e0-97d5-4ad1-a2d6-52c5def176ab" />
 <img width="1329" height="1092" alt="f6061912a9894eae5a5bb384f6c5795" src="https://github.com/user-attachments/assets/ffebb2ea-702a-4cff-ba23-5d54a8fd0f96" />
