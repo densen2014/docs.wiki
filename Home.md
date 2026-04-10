@@ -258,6 +258,7 @@
 
 - [功能性‐小票打印TICKET 显示LOGO图片](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0TICKET-%E6%98%BE%E7%A4%BALOGO%E5%9B%BE%E7%89%87)
 
+- [功能性‐经营记录 客户界面 独立窗口 更直观的去查看客户单据](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E7%BB%8F%E8%90%A5%E8%AE%B0%E5%BD%95-%E5%AE%A2%E6%88%B7%E7%95%8C%E9%9D%A2-%E7%8B%AC%E7%AB%8B%E7%AA%97%E5%8F%A3-%E6%9B%B4%E7%9B%B4%E8%A7%82%E7%9A%84%E5%8E%BB%E6%9F%A5%E7%9C%8B%E5%AE%A2%E6%88%B7%E5%8D%95%E6%8D%AE)
 
 **特别功能**
 
