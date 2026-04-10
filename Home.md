@@ -258,7 +258,16 @@
 
 - [功能性‐小票打印TICKET 显示LOGO图片](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E5%B0%8F%E7%A5%A8%E6%89%93%E5%8D%B0TICKET-%E6%98%BE%E7%A4%BALOGO%E5%9B%BE%E7%89%87)
 
+
+**特别功能**
+
 - [功能性‐软件升级到最新版本beta](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E8%BD%AF%E4%BB%B6%E5%8D%87%E7%BA%A7%E5%88%B0%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%ACbeta)
+
+- [单据税率iva纠正 商品的税率错误导致iva统计出错](https://github.com/densen2014/docs/wiki/%E5%8D%95%E6%8D%AE%E7%A8%8E%E7%8E%87iva%E7%BA%A0%E6%AD%A3--%E5%95%86%E5%93%81%E7%9A%84%E7%A8%8E%E7%8E%87%E9%94%99%E8%AF%AF%E5%AF%BC%E8%87%B4iva%E7%BB%9F%E8%AE%A1%E5%87%BA%E9%94%99)
+
+
+
+
 
 **手机APP端**
 
