@@ -1,0 +1,9 @@
+***店里跳闸或者直接断电导致软件开着电脑没有正常关机会有几率导致软件的文件损坏 需要还原配置文件***
+
+<img width="1121" height="720" alt="d8698ceb35c5570269f7706ac1c906e6" src="https://github.com/user-attachments/assets/3f5cad7a-659d-4e57-a00b-43e0ba469725" />
+<img width="965" height="300" alt="ca7966b4d6f0d93b03682e43eccb1aa1" src="https://github.com/user-attachments/assets/743bad58-5eaa-4617-b0f2-55ca779935dd" />
+<img width="936" height="385" alt="e195ad33d62b32a9133b3c2894c5fc22" src="https://github.com/user-attachments/assets/b5a1c420-9329-4ebe-b8d3-be6694d8a36b" />
+<img width="922" height="659" alt="b08a244b65011a7771cfc487082454f1" src="https://github.com/user-attachments/assets/a8e0fcc6-7ef1-4729-9bab-c3f8c72dcb0c" />
+<img width="965" height="589" alt="e88f4738ae81d456697058488450b6ed" src="https://github.com/user-attachments/assets/20b2c7fc-7f81-4e09-8170-c71cb1311873" />
+
+
