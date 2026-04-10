@@ -265,7 +265,7 @@
 
 - [单据税率iva纠正 商品的税率错误导致iva统计出错](https://github.com/densen2014/docs/wiki/%E5%8D%95%E6%8D%AE%E7%A8%8E%E7%8E%87iva%E7%BA%A0%E6%AD%A3--%E5%95%86%E5%93%81%E7%9A%84%E7%A8%8E%E7%8E%87%E9%94%99%E8%AF%AF%E5%AF%BC%E8%87%B4iva%E7%BB%9F%E8%AE%A1%E5%87%BA%E9%94%99)
 
--[软件启动不了或者软件打不开 还原配置文件步骤](https://github.com/densen2014/docs/wiki/%E8%BD%AF%E4%BB%B6%E5%90%AF%E5%8A%A8%E4%B8%8D%E4%BA%86%E6%88%96%E8%80%85%E8%BD%AF%E4%BB%B6%E6%89%93%E4%B8%8D%E5%BC%80-%E8%BF%98%E5%8E%9F%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%AD%A5%E9%AA%A4)
+- [软件启动不了或者软件打不开 还原配置文件步骤](https://github.com/densen2014/docs/wiki/%E8%BD%AF%E4%BB%B6%E5%90%AF%E5%8A%A8%E4%B8%8D%E4%BA%86%E6%88%96%E8%80%85%E8%BD%AF%E4%BB%B6%E6%89%93%E4%B8%8D%E5%BC%80-%E8%BF%98%E5%8E%9F%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%AD%A5%E9%AA%A4)
 
 
 
