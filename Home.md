@@ -290,6 +290,8 @@
 
 - [设备‐CASHDRO自动收款机](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E5%A4%87%E2%80%90CASHDRO%E8%87%AA%E5%8A%A8%E6%94%B6%E6%AC%BE%E6%9C%BA)
 
+- [设备‐中讯盘点机 盘点库存 打印标签 开单 对货](https://github.com/densen2014/docs/wiki/%E8%AE%BE%E5%A4%87%E2%80%90%E4%B8%AD%E8%AE%AF%E7%9B%98%E7%82%B9%E6%9C%BA-%E7%9B%98%E7%82%B9%E5%BA%93%E5%AD%98-%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE-%E5%BC%80%E5%8D%95-%E5%AF%B9%E8%B4%A7)
+
 - [更多Youtube视频介绍](https://www.youtube.com/playlist?list=PLVOkCVAqGu1MUk8Q1GQJ7rFRo7Mmwhy-J)
 
 -----------------------------------------------------------------------------------
