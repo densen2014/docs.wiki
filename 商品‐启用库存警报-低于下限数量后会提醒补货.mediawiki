@@ -1,6 +1,8 @@
 <img width="1077" height="192" alt="62ee497a11e1ffac63c425dcb4b06413" src="https://github.com/user-attachments/assets/58eb1522-6353-4e97-b229-bb791c5ecedf" />
 <img width="1091" height="708" alt="9c4f989883874d2b756db9e1b6296468" src="https://github.com/user-attachments/assets/fcf59480-ff43-4032-8926-9b5b5930c47f" />
 <img width="1336" height="793" alt="f69b2c6bc5d0072e82786caed0ef303d" src="https://github.com/user-attachments/assets/c44355ec-70a3-4862-a542-48b90d91a024" />
+<img width="1584" height="1041" alt="image" src="https://github.com/user-attachments/assets/9a3dbd32-29f1-40cc-ad0c-e0a5c1f0b239" />
+
 
 每次打开软件会在右下角提示 然后鼠标左键 双击
 <img width="379" height="467" alt="8150e223656dc1eff02cb77bfd6835ad" src="https://github.com/user-attachments/assets/e0344b9b-993c-493b-8398-ff8ab8c3c234" />
