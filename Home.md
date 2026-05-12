@@ -263,6 +263,8 @@
 
 - [功能性‐记录销售员在开单界面删除了哪些商品](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E8%AE%B0%E5%BD%95%E9%94%80%E5%94%AE%E5%91%98%E5%9C%A8%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2%E5%88%A0%E9%99%A4%E4%BA%86%E5%93%AA%E4%BA%9B%E5%95%86%E5%93%81)
 
+- [功能性‐新版打印模板 自定义打印格式](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E6%96%B0%E7%89%88%E6%89%93%E5%8D%B0%E6%A8%A1%E6%9D%BF-%E8%87%AA%E5%AE%9A%E4%B9%89%E6%89%93%E5%8D%B0)
+
 **特别功能 疑难杂症 软件修复**
 
 - [功能性‐软件升级到最新版本beta](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E8%BD%AF%E4%BB%B6%E5%8D%87%E7%BA%A7%E5%88%B0%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%ACbeta)
