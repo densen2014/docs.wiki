@@ -1,3 +1,8 @@
 <img width="1081" height="694" alt="f1fe9ee2c8d71828f027db78da732e3c" src="https://github.com/user-attachments/assets/cd1f0c36-0518-478f-be9b-db2951f69144" />
 <img width="849" height="826" alt="87e95fb1b945a849a1ef08d55d803d46" src="https://github.com/user-attachments/assets/569ec7bf-753b-433c-a7cd-6be0faca3bf5" />
 <img width="718" height="597" alt="bc999e1d15eb2c9a31d917a0c66c1164" src="https://github.com/user-attachments/assets/3fc8b736-370d-4530-8cbf-a882d708aad0" />
+
+1. 中讯里的商品会以编号为主 全部上传到fx 如果fx已经存在了同一个编号那就是修改里面的内容 如果fx不存这个编号 就会自动新添一个商品
+2.fx里面的图片的名称需要保持和中讯商品里面的编号一致 不然就对应不了图片
+3.中讯软件会自动每隔1小时同步到fx 或者手动点击同步
+4.中讯的商品同步到fx后 需要你们手动添加图片或者修改图片名称 再进入fx的 后台更新程序 点击全部更新 才会同步到平板上
