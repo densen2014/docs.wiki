@@ -265,6 +265,8 @@
 
 - [功能性‐新版打印模板 自定义打印格式](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E6%96%B0%E7%89%88%E6%89%93%E5%8D%B0%E6%A8%A1%E6%9D%BF-%E8%87%AA%E5%AE%9A%E4%B9%89%E6%89%93%E5%8D%B0)
 
+- [功能性‐商品数据自动同步到FX友购](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E5%95%86%E5%93%81%E6%95%B0%E6%8D%AE%E8%87%AA%E5%8A%A8%E5%90%8C%E6%AD%A5%E5%88%B0FX%E5%8F%8B%E8%B4%AD)
+
 **特别功能 疑难杂症 软件修复**
 
 - [功能性‐软件升级到最新版本beta](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E8%BD%AF%E4%BB%B6%E5%8D%87%E7%BA%A7%E5%88%B0%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%ACbeta)
