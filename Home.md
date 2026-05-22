@@ -211,6 +211,7 @@
 
 - B17.[报表‐经营记录 显示付款方式和IVA金额](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E7%BB%8F%E8%90%A5%E8%AE%B0%E5%BD%95-%E6%98%BE%E7%A4%BA%E4%BB%98%E6%AC%BE%E6%96%B9%E5%BC%8F%E5%92%8CIVA%E9%87%91%E9%A2%9D)
 
+- B18.[报表‐日报表查看AM早上 PM下午时间段的金额和单据](https://github.com/densen2014/docs/wiki/%E6%8A%A5%E8%A1%A8%E2%80%90%E6%97%A5%E6%8A%A5%E8%A1%A8%E6%9F%A5%E7%9C%8BAM%E6%97%A9%E4%B8%8A-PM%E4%B8%8B%E5%8D%88%E6%97%B6%E9%97%B4%E6%AE%B5%E7%9A%84%E9%87%91%E9%A2%9D%E5%92%8C%E5%8D%95%E6%8D%AE)
 **通用设置**
 - [通用设置-切换软件的操作页面语言](https://github.com/densen2014/docs/wiki/%E5%88%87%E6%8D%A2%E8%BD%AF%E4%BB%B6%E7%9A%84%E6%93%8D%E4%BD%9C%E9%A1%B5%E9%9D%A2%E8%AF%AD%E8%A8%80)
 
