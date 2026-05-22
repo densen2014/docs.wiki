@@ -282,6 +282,8 @@
 
 - [恢复被删除的供应商 客户 商品 类别 ID号码](https://github.com/densen2014/docs/wiki/%E6%81%A2%E5%A4%8D%E8%A2%AB%E5%88%A0%E9%99%A4%E7%9A%84%E4%BE%9B%E5%BA%94%E5%95%86-%E5%AE%A2%E6%88%B7-%E5%95%86%E5%93%81-%E7%B1%BB%E5%88%AB-ID%E5%8F%B7%E7%A0%81)
 
+- [AI助手 读取图片中的文字](https://github.com/densen2014/docs/wiki/AI%E5%8A%A9%E6%89%8B-%E8%AF%BB%E5%8F%96%E5%9B%BE%E7%89%87%E4%B8%AD%E7%9A%84%E6%96%87%E5%AD%97)
+
 
 **手机APP端**
 
