@@ -79,6 +79,8 @@
 
 - 39.[销售‐Excel快速导入订单到开单界面 自动读取商品信息](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90Excel%E5%BF%AB%E9%80%9F%E5%AF%BC%E5%85%A5%E8%AE%A2%E5%8D%95%E5%88%B0%E5%BC%80%E5%8D%95%E7%95%8C%E9%9D%A2-%E8%87%AA%E5%8A%A8%E8%AF%BB%E5%8F%96%E5%95%86%E5%93%81%E4%BF%A1%E6%81%AF)
 
+- 40.[销售‐自定义新的发票号码序列](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E8%87%AA%E5%AE%9A%E4%B9%89%E6%96%B0%E7%9A%84%E5%8F%91%E7%A5%A8%E5%8F%B7%E7%A0%81%E5%BA%8F%E5%88%97)
+
 **Verifactu 说明书**
 
 - [如何开启和关闭Verifactu上传按钮 在2026年1月1号打开](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
