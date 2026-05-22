@@ -280,7 +280,7 @@
 
 - [升级软件后提示商品信息出错 升级商品表步骤](https://github.com/densen2014/docs/wiki/%E5%8D%87%E7%BA%A7%E8%BD%AF%E4%BB%B6%E5%90%8E%E6%8F%90%E7%A4%BA%E5%95%86%E5%93%81%E4%BF%A1%E6%81%AF%E5%87%BA%E9%94%99-%E5%8D%87%E7%BA%A7%E5%95%86%E5%93%81%E8%A1%A8%E6%AD%A5%E9%AA%A4)
 
-
+- [恢复被删除的供应商 客户 商品 类别 ID号码](https://github.com/densen2014/docs/wiki/%E6%81%A2%E5%A4%8D%E8%A2%AB%E5%88%A0%E9%99%A4%E7%9A%84%E4%BE%9B%E5%BA%94%E5%95%86-%E5%AE%A2%E6%88%B7-%E5%95%86%E5%93%81-%E7%B1%BB%E5%88%AB-ID%E5%8F%B7%E7%A0%81)
 
 
 **手机APP端**
