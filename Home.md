@@ -81,6 +81,8 @@
 
 - 40.[销售‐自定义新的发票号码序列](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E8%87%AA%E5%AE%9A%E4%B9%89%E6%96%B0%E7%9A%84%E5%8F%91%E7%A5%A8%E5%8F%B7%E7%A0%81%E5%BA%8F%E5%88%97)
 
+- 41.[销售‐结账F12界面照入条形码超过13位数 无法结算](https://github.com/densen2014/docs/wiki/%E9%94%80%E5%94%AE%E2%80%90%E7%BB%93%E8%B4%A6F12%E7%95%8C%E9%9D%A2%E7%85%A7%E5%85%A5%E6%9D%A1%E5%BD%A2%E7%A0%81%E8%B6%85%E8%BF%8713%E4%BD%8D%E6%95%B0-%E6%97%A0%E6%B3%95%E7%BB%93%E7%AE%97)
+
 **Verifactu 说明书**
 
 - [如何开启和关闭Verifactu上传按钮 在2026年1月1号打开](https://github.com/densen2014/docs/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E5%92%8C%E5%85%B3%E9%97%ADVerifactu%E4%B8%8A%E4%BC%A0%E6%8C%89%E9%92%AE)
