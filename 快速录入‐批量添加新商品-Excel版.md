@@ -13,3 +13,7 @@
 
 ### **选择供应商 点击F12 入库**
 <img width="1171" height="920" alt="164bd45276dcdce06544dec2e344d62" src="https://github.com/user-attachments/assets/e41d160b-acfe-4f1e-9ebc-acccc50ced19" />
+
+
+更多关于excel导入功能点击这里:
+[快速录入多功能介绍](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E9%80%9A%E7%94%A8%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
