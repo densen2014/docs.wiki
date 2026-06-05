@@ -4,6 +4,7 @@
 - [Declaracion responsable Verifactu 01 ver9.11.pdf](https://github.com/user-attachments/files/23547493/Declaracion.responsable.Verifactu.01.ver9.11.pdf)
 
 
+- [Declaracion responsable Verifactu 01 ver10.6.0.pdf](https://github.com/user-attachments/files/28635062/Declaracion.responsable.Verifactu.01.ver10.6.0.pdf)
 
 -------------------------------
 
