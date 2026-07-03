@@ -162,6 +162,8 @@
 
 - S22.[商品‐商品列表创建新商品进行复制资料 条码为新](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E5%95%86%E5%93%81%E5%88%97%E8%A1%A8%E5%88%9B%E5%BB%BA%E6%96%B0%E5%95%86%E5%93%81%E8%BF%9B%E8%A1%8C%E5%A4%8D%E5%88%B6%E8%B5%84%E6%96%99-%E6%9D%A1%E7%A0%81%E4%B8%BA%E6%96%B0)
 
+-S23.[商品‐新商品默认使用税率设置](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90%E6%96%B0%E5%95%86%E5%93%81%E9%BB%98%E8%AE%A4%E4%BD%BF%E7%94%A8%E7%A8%8E%E7%8E%87%E8%AE%BE%E7%BD%AE)
+
 
 **客户**
 - K1.[客户‐新添客户资料](https://github.com/densen2014/docs/wiki/%E5%AE%A2%E6%88%B7%E2%80%90%E6%96%B0%E6%B7%BB%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99)
