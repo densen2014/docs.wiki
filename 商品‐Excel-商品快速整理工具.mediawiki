@@ -1,0 +1,15 @@
+工具地址： https://docs.densen.es/excel/
+
+<img width="1327" height="936" alt="8f2eb13227c8bc1f1daf6165e2a4f1be" src="https://github.com/user-attachments/assets/02f40328-5f0b-4686-81f8-e4094d2d2d95" />
+<img width="1266" height="932" alt="49fdd81f1dc75359b8b161e55e6f24e2" src="https://github.com/user-attachments/assets/426e65de-2e87-42cc-bf08-d963fb2149de" />
+<img width="1238" height="1041" alt="dbdbb7e435480894a45fa928fba4ff8d" src="https://github.com/user-attachments/assets/202d4256-e5df-4d2e-9ed6-92ac98d7cf70" />
+<img width="1157" height="831" alt="397c7075cb3e3f20e6a1051736f45801" src="https://github.com/user-attachments/assets/b086dc92-28d1-4f83-b502-b05dd75dc139" />
+
+操作步骤
+
+1️⃣ 上传 Excel 文件
+2️⃣ 自动识别数据
+3️⃣ 点击“复制 Excel”
+4️⃣ 粘贴到中讯软件
+5️⃣ 点击“执行添加”
+工具地址： https://docs.densen.es/excel/
