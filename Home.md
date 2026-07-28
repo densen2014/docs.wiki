@@ -126,6 +126,8 @@
 
 - S4.[商品-快速录入‐批量添加新商品](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81)
 
+- S5.[商品‐Excel 商品快速整理工具](https://github.com/densen2014/docs/wiki/%E5%95%86%E5%93%81%E2%80%90Excel-%E5%95%86%E5%93%81%E5%BF%AB%E9%80%9F%E6%95%B4%E7%90%86%E5%B7%A5%E5%85%B7)
+
 - S5.[商品-快速录入‐批量添加新商品(Excel版)](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E6%89%B9%E9%87%8F%E6%B7%BB%E5%8A%A0%E6%96%B0%E5%95%86%E5%93%81-Excel%E7%89%88)
 
 - S6.[商品-快速录入‐通用功能介绍](https://github.com/densen2014/docs/wiki/%E5%BF%AB%E9%80%9F%E5%BD%95%E5%85%A5%E2%80%90%E9%80%9A%E7%94%A8%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
