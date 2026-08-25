@@ -281,6 +281,8 @@
 
 - [功能性‐商品数据自动同步到FX友购](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E5%95%86%E5%93%81%E6%95%B0%E6%8D%AE%E8%87%AA%E5%8A%A8%E5%90%8C%E6%AD%A5%E5%88%B0FX%E5%8F%8B%E8%B4%AD)
 
++ [功能性‐自动读取友购FX的订单导入到中讯](https://github.com/densen2014/docs/wiki/%E8%87%AA%E5%8A%A8%E8%AF%BB%E5%8F%96%E5%8F%8B%E8%B4%AD%E7%9A%84%E8%AE%A2%E5%8D%95%E5%AF%BC%E5%85%A5%E5%88%B0%E4%B8%AD%E8%AE%AF)
+
 **特别功能 疑难杂症 软件修复**
 
 - [功能性‐软件升级到最新版本beta](https://github.com/densen2014/docs/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E2%80%90%E8%BD%AF%E4%BB%B6%E5%8D%87%E7%BA%A7%E5%88%B0%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%ACbeta)
