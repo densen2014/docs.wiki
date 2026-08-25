@@ -1,0 +1,7 @@
+<img width="642" height="501" alt="c1bd077d7778e2644c64817f8e4a0d59" src="https://github.com/user-attachments/assets/19b0538b-81fe-473e-a40c-a107ddc1628c" />
+<img width="1896" height="1012" alt="8dc6c858340363da477295d10254a311" src="https://github.com/user-attachments/assets/13b1b66a-1db7-45c7-af25-8bd1317bec1b" />
+<img width="1910" height="1009" alt="dde62ef8c6ce285921b28d1a824a81b6" src="https://github.com/user-attachments/assets/fb2bfdef-bd33-4352-955e-3694514a6065" />
+
+1.每隔10分钟会自动读取友购FX的订单
+2.点击按钮手动导入订单
+3.只会导入友购的新订单 导入完成后标记为 已导入
