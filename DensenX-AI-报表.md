@@ -1,6 +1,6 @@
 # DensenX AI 原生 SQL 报表
 
-面向客户的可查范围、问法示例及错误提示，见 [DensenX AI 报表客户指南](./DensenX-AI-报表客户指南.md)。
+面向客户的可查范围、问法示例及错误提示，见 [DensenX-AI-报表客户指南](./DensenX-AI-%E6%8A%A5%E8%A1%A8%E5%AE%A2%E6%88%B7%E6%8C%87%E5%8D%97)。
 
 在报表中心打开「AI 查报表」。功能默认关闭，需要设置 `ReportAssistant__Enabled`、`ReportAssistant__Model` 和 `ReportAssistant__ApiKey`；使用支持 Responses API 结构化输出的模型。API 密钥只配置在服务端。
 
